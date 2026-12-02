@@ -51,7 +51,7 @@ Both do the same basic job. Engadget puts it simply: smart TVs and standalone st
 
 <h2 id="test">How do you know if your smart TV is good enough?</h2>
 
-Test the TV for a few evenings before you buy anything. The four checks below are our own method, built from the points the sources in this guide raise; together they take about ten minutes.
+Test the TV for a few evenings before you buy anything. The four checks below are our own method, built from the points the sources in this guide raise.
 
 1. **Are the apps quick?** Open the apps you use most from a cold start. If menus lag, apps take a long time to open or crash, the TV's processor or memory is the likely limit. Tom's Guide suggests a streaming device when the TV is too slow but you are happy with its picture.
 2. **Is the software still updated?** In the TV's settings, look for the software or firmware update screen and run a check. Then look up your model year against the maker's update policy (see [how long smart TVs get updates](#updates)). A TV that no longer gets updates can lose apps over time.
@@ -68,7 +68,7 @@ How to read the result:
 
 A dedicated streaming device often has a quicker chip for its job and does nothing else. Tom's Guide writes that "the processors built into TVs are often a little underpowered", particularly in budget and mid-range sets, and that mid-range and high-end streamers "should feel a whole lot snappier than budget TVs".
 
-Engadget explains why. A TV's processor handles many tasks at once, which can cause hiccups when memory runs low, while a streaming box "only does one thing, and that's stream content". Engadget also notes that performance varies widely between TVs, because TV makers license their software from different companies and some sets are sluggish.
+Engadget explains why. A TV's processor handles many tasks at once, which can cause hiccups when memory runs low, while a streaming box "only does one thing, and that's stream content". Engadget also notes that companies such as Amazon, Google and Roku license their software to many different TV makers, and that some of those sets run it sluggishly.
 
 Speed is not only about menus. A slow app can take longer to start a live channel and may need to be closed and reopened more often, which is the first step in our [buffering checklist](/guides/fix-buffering/).
 
@@ -79,11 +79,11 @@ It depends on the maker and the model year, and it is worth checking before you 
 | TV maker | What the maker says | Which TVs |
 |---|---|---|
 | Samsung | "One UI Tizen will support Tizen OS upgrades for the next seven years" | Products released from 2023, for up to 7 years from the product release year (Samsung Canada footnote) |
-| LG | The webOS Re:New program provides "new software updates and version upgrades for 5 years" | LG's webOS page does not list the models; LG's January 2024 announcement named its 2022 OLED range and the 2022 QNED Mini LED 8K series as the first |
+| LG | The webOS Re:New program provides "new software updates and version upgrades for 5 years" | LG's webOS page does not list the models; LG's January 2024 announcement brought the upgrade to its 2022 OLED range and the 2022 QNED Mini LED 8K series |
 
 Samsung's footnote adds that the upgrades do not cover hardware-related performance. In other words, new software does not make an old processor faster. For other brands, look on the maker's support page for your exact model.
 
-Why this matters: apps depend on the TV's software. Netflix's help centre says: "If a device can no longer get necessary updates from its manufacturer or support new features, we may end support for it." Its suggested fix is a supported device, such as a streaming stick connected to the TV by HDMI. Best Buy Canada makes the same point from the other side: "Your smart TV may become out of date much quicker than a media streamer." Engadget adds that TV software updates taper off after several years.
+Why this matters: apps depend on the TV's software. Netflix's help centre says: "If a device can no longer get necessary updates from its manufacturer or support new features, we may end support for it." Its first suggestion is to check whether a streaming stick, cable box or game console connected to the TV by HDMI has its own Netflix app. Best Buy Canada makes the same point from the other side: "Your smart TV may become out of date much quicker than a media streamer." Engadget adds that TV software updates taper off after several years.
 
 A stick avoids this because, as Samsung's newsroom notes, sticks "receive software updates independently of your TV". When the stick itself stops getting updates, you replace a small device, not the TV.
 
@@ -105,7 +105,7 @@ Boxes usually have a port built in. Three examples from the makers' own specific
 |---|---|---|
 | Roku Ultra | 10/100 Base-T Ethernet | Wi-Fi 6, dual-band (2.4 GHz / 5 GHz) |
 | Google TV Streamer | Ethernet 10/100/1,000 Mbps | Wi-Fi 802.11ac (2.4 GHz / 5 GHz) |
-| Apple TV 4K | Gigabit Ethernet | Wi-Fi 7 (802.11be) |
+| Apple TV 4K (4th generation) | Gigabit Ethernet | Wi-Fi 7 (802.11be) |
 
 These are examples, not recommendations, and they are not a list of devices tested with any particular service. A 100 Mbps port is still four times the 25 Mbps that the Apollo Group TV Canada FAQ lists for 4K, so the faster ports matter less for one stream than having a port at all.
 
@@ -121,7 +121,7 @@ Ads are the other difference. Engadget notes that many smart TVs show ads in the
 
 The Apollo Group TV Canada website names smart TVs, phones, tablets, laptops and desktop computers, and every plan allows use on up to 5 devices per account. See [using one account on up to 5 devices](/guides/five-devices-one-account/) for how that works in a busy household.
 
-If you are thinking of buying a streaming stick or box for Apollo Group TV Canada, write to [support@apollogrouptv.ca](mailto:support@apollogrouptv.ca) with the exact model before you buy, and keep the answer. A stick plugged into the TV counts as the device you watch on.
+If you are thinking of buying a streaming stick or box for Apollo Group TV Canada, write to [support@apollogrouptv.ca](mailto:support@apollogrouptv.ca) with the exact model before you buy, and keep the answer.
 
 <h2 id="mistakes">What are the most common mistakes?</h2>
 
