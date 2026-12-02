@@ -23,7 +23,7 @@ For streaming, steadiness matters more than top speed. A connection that briefly
 - You watch in 4K.
 - Several people stream at once and the main TV is taking most of the Wi-Fi.
 
-Many smart TVs and streaming boxes have an Ethernet port. Some streaming sticks need a small adapter, sold by the device maker.
+Many smart TVs and streaming boxes have an Ethernet port. Some streaming sticks need a small adapter, sold by the device maker. Our [smart TV or streaming stick guide](/guides/smart-tv-vs-streaming-stick/) compares which devices have a network port.
 
 ## Getting more from Wi-Fi
 

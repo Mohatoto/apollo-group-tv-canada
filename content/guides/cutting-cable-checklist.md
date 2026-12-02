@@ -14,7 +14,7 @@ Some Canadian internet plans have a monthly data limit. Video uses a lot of data
 
 ## 3. Check your devices
 
-Make a list of the screens you watch on and confirm each one is supported. The Apollo Group TV Canada website names smart TVs, phones, tablets, laptops and desktops. An older TV without apps usually needs a streaming stick or box.
+Make a list of the screens you watch on and confirm each one is supported. The Apollo Group TV Canada website names smart TVs, phones, tablets, laptops and desktops. An older TV without apps usually needs a streaming stick or box; our guide to [choosing between a smart TV and a streaming stick](/guides/smart-tv-vs-streaming-stick/) shows how to test the TV you have.
 
 ## 4. Check your cable contract
 
