@@ -40,7 +40,7 @@ Both send video over the internet. The term IPTV is usually used for services bu
 
 ### Do I need a special box for IPTV?
 
-No. Most services run as an app on a smart TV, streaming stick, phone, tablet or computer. Your provider tells you which devices are supported.
+No. Most services run as an app on a smart TV, streaming stick, phone, tablet or computer. Your provider tells you which devices are supported. If you are unsure whether your TV's own apps are enough, see [smart TV or streaming stick](/guides/smart-tv-vs-streaming-stick/).
 
 ### Does IPTV use my internet data?
 
