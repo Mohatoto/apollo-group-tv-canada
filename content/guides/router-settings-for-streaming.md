@@ -82,7 +82,7 @@ Most routers broadcast on two bands, 2.4 GHz and 5 GHz, and newer ones add 6 GHz
 |---|---|---|---|
 | 2.4 GHz | Reaches further through walls and floors | Slower and more crowded; only 3 channels that do not overlap | Far rooms, smart plugs, cameras |
 | 5 GHz | Faster at short range; many more channels that do not overlap | Shorter reach than 2.4 GHz | A TV in the same room as the router or the next one |
-| 6 GHz | Up to 14 channels of 80 MHz or 7 of 160 MHz, according to NETGEAR | Only devices that support Wi-Fi 6E or later can connect | Newer TVs and boxes close to a router that supports Wi-Fi 6E |
+| 6 GHz | Up to 14 channels of 80 MHz or 7 of 160 MHz, according to NETGEAR | Only devices that support Wi-Fi 6E or later can connect ([how to check](/guides/new-router-for-streaming/#device)) | Newer TVs and boxes close to a router that supports Wi-Fi 6E |
 
 **One network name or two?** Many routers combine all bands under one name and pick the band for each device automatically. NETGEAR calls this Smart Connect and says it "automatically chooses the best WiFi band for your device". This works well for most homes. If your TV keeps landing on 2.4 GHz even though it sits close to the router, you can turn the feature off (on NETGEAR, under Wireless, clear "Enable Smart Connect") and give each band its own name. Then connect the TV to the 5 GHz name and leave phones and gadgets on whichever they prefer.
 
@@ -165,7 +165,7 @@ Changing DNS servers, turning every setting to maximum, restarting the router ev
 
 <h2 id="isp-router">What if your router came from your internet provider?</h2>
 
-A modem-router supplied by your internet provider usually has the same settings, but some are moved into the provider's app or locked. Look in the provider's app first under Wi-Fi or Advanced settings, and check the provider's help pages for your model before changing anything. If a setting such as the channel or band split is not available, a separate router or mesh system connected to the provider's equipment is the usual way around it; ask your provider how to set their equipment for that.
+A modem-router supplied by your internet provider usually has the same settings, but some are moved into the provider's app or locked. Look in the provider's app first under Wi-Fi or Advanced settings, and check the provider's help pages for your model before changing anything. If a setting such as the channel or band split is not available, a separate router or mesh system connected to the provider's equipment is the usual way around it; ask your provider how to set their equipment for that. Before buying a new router, check whether your TV can use it: see [Wi-Fi 6, 6E or 7: will a new router help your TV?](/guides/new-router-for-streaming/).
 
 <h2 id="order">In what order should you change the settings?</h2>
 
