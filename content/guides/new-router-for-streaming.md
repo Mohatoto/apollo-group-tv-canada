@@ -3,6 +3,9 @@ title: Wi-Fi 6, 6E or 7: Will a New Router Help Your TV?
 description: A Wi-Fi 6, 6E or 7 router only helps if your TV or stick supports it and Wi-Fi is the weak link. How to check both before you buy, and what to watch for.
 published: 2026-12-04
 updated: 2026-12-04
+image: guides/new-router-for-streaming/router-and-tv-wifi.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 A new Wi-Fi 6, 6E or 7 router helps a TV only when two things are true: the TV or streaming stick supports that Wi-Fi generation, and Wi-Fi, not your internet plan, is what holds the picture back. The Wi-Fi Alliance says you need both a Wi-Fi 7 router and a Wi-Fi 7 device to get Wi-Fi 7's benefits; the same logic applies to Wi-Fi 6 and 6E.
 
@@ -46,6 +49,8 @@ Each generation adds ways to share the air more efficiently, and the newer two a
 For one TV, these features matter less than they sound. Netflix asks for 15 Mbps for 4K, 5 Mbps for Full HD and 3 Mbps for HD. Even an older Wi-Fi connection can carry that when the signal is good; the newer generations shine when many devices compete for the same Wi-Fi or the signal is marginal.
 
 <h2 id="device">Does your TV or stick support the new Wi-Fi?</h2>
+
+<figure><img src="/guides/new-router-for-streaming/router-and-tv-wifi.webp" width="1200" height="675" alt="Three examples of a router and a TV with different Wi-Fi generations: the TV always connects at the newest generation both support, so a Wi-Fi 7 router gives a Wi-Fi 5 TV only Wi-Fi 5" loading="lazy" decoding="async"><figcaption>Your TV gets the newest Wi-Fi generation that both it and the router support. Original diagram by Apollo Group TV Canada, based on the Wi-Fi Alliance information listed in the sources.</figcaption></figure>
 
 Check before you buy anything. The Wi-Fi Alliance says Wi-Fi 7's benefits need a Wi-Fi 7 device as well as a Wi-Fi 7 router, and Amazon's product description for the Fire TV Stick 4K Max (2nd generation), as carried by retailers, says you need a compatible router to use Wi-Fi 6E and that the stick works with earlier routers too.
 
