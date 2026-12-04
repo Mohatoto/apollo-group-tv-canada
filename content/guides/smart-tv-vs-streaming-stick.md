@@ -107,6 +107,8 @@ Boxes usually have a port built in. Three examples from the makers' own specific
 | Google TV Streamer | Ethernet 10/100/1,000 Mbps | Wi-Fi 802.11ac (2.4 GHz / 5 GHz) |
 | Apple TV 4K (4th generation) | Gigabit Ethernet | Wi-Fi 7 (802.11be) |
 
+The Wi-Fi column matters only if your router supports the same generation; see [Wi-Fi 6, 6E or 7: will a new router help your TV?](/guides/new-router-for-streaming/).
+
 These are examples, not recommendations, and they are not a list of devices tested with any particular service. A 100 Mbps port is still four times the 25 Mbps that the Apollo Group TV Canada FAQ lists for 4K, so the faster ports matter less for one stream than having a port at all.
 
 If your smart TV already has an Ethernet port and its apps pass the [checks above](#test), plug the cable into the TV; you do not need a box to get a wired connection.
