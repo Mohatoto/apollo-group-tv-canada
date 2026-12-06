@@ -11,3 +11,9 @@
 - Sources (opened 2026-12-02): Best Buy Canada, Best Buy, Tom's Guide, Engadget, Samsung Newsroom ZA, Samsung Canada, LG USA (2 pages), Netflix Help, Roku (2 pages), Google Store Canada, Apple Canada.
 - Original diagram (1200x800, jpg + webp). Sitemap and llms.txt entries added; contextual links from what-is-iptv, cutting-cable-checklist, wifi-vs-ethernet, fix-buffering. Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Regression suite: 1127/1127 passed. Status: PR open, NOT merged.
+
+## 2026-12-06
+- Published guide "TV App Slow or Crashing? How to Clear the Cache" (/guides/tv-app-slow-or-crashing/), ordered by the owner for 2026-12-06.
+- Sources (opened 2026-12-06): Google TV Help (2 pages), Android Help, Sony Canada, Samsung Canada and Australia, LG Canada and USA, Amazon Fire TV help (read via Amazon's help mirror digprjsurvey.amazon.com, same node GJZBJS5B8VBCGQ48; amazon.com blocks automated reads), Roku Support Canada (2 pages), Apple Support.
+- Original diagram (1200x675, jpg + webp). Sitemap and llms.txt entries added; contextual links from fix-buffering (step 1) and smart-tv-vs-streaming-stick (apps check). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
+- Regression suite: 1246/1246 passed.

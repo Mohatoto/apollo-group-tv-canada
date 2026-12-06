@@ -53,7 +53,7 @@ Both do the same basic job. Engadget puts it simply: smart TVs and standalone st
 
 Test the TV for a few evenings before you buy anything. The four checks below are our own method, built from the points the sources in this guide raise.
 
-1. **Are the apps quick?** Open the apps you use most from a cold start. If menus lag, apps take a long time to open or crash, the TV's processor or memory is the likely limit. Tom's Guide suggests a streaming device when the TV is too slow but you are happy with its picture.
+1. **Are the apps quick?** Open the apps you use most from a cold start. If menus lag, apps take a long time to open or crash, the TV's processor or memory is the likely limit; first rule out a single misbehaving app with our steps for a [TV app that is slow or crashing](/guides/tv-app-slow-or-crashing/). Tom's Guide suggests a streaming device when the TV is too slow but you are happy with its picture.
 2. **Is the software still updated?** In the TV's settings, look for the software or firmware update screen and run a check. Then look up your model year against the maker's update policy (see [how long smart TVs get updates](#updates)). A TV that no longer gets updates can lose apps over time.
 3. **Does it have every app you need?** Search the TV's app store for each app your household uses. Best Buy notes that smart TVs may not support some content providers or streaming services, which a stick can solve.
 4. **Is the speed good where the TV sits?** Run a speed test on the TV, or on a phone held next to it. The Apollo Group TV Canada [FAQ](/faq/) lists 10 Mbps or more for HD and 25 Mbps or more for 4K.

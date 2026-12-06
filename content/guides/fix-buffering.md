@@ -6,7 +6,7 @@ Most buffering comes from the connection between your router and your device, no
 
 ## 1. Restart the app and the device
 
-Close the app completely and open it again. If that does not help, switch the device off, unplug it for 30 seconds and start it again. This clears temporary faults and is the fix that works most often. If apps on an older smart TV are slow or crash every day, read [smart TV or streaming stick](/guides/smart-tv-vs-streaming-stick/).
+Close the app completely and open it again. If that does not help, switch the device off, unplug it for 30 seconds and start it again. This clears temporary faults and is the fix that works most often. If the app itself stays slow or keeps closing, see [how to fix a slow or crashing TV app](/guides/tv-app-slow-or-crashing/). If apps on an older smart TV are slow or crash every day, read [smart TV or streaming stick](/guides/smart-tv-vs-streaming-stick/).
 
 ## 2. Restart your modem and router
 

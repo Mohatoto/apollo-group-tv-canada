@@ -7,5 +7,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [x] 2026-12-04 Wi-Fi 6, 6E or 7: Will a New Router Help Your TV? (/guides/new-router-for-streaming/). Written in chat (scheduled writer ended early). Overlap with router-settings-for-streaming checked: that guide is about settings on the router you have; this one is about whether to buy a new one. Sources: Wi-Fi Alliance, CableLabs, Netflix, Fire TV Stick 4K Max listing.
 
+- [x] 2026-12-06 TV App Slow or Crashing? How to Clear the Cache (/guides/tv-app-slow-or-crashing/). From the candidate list. Overlap with fix-buffering checked: that guide is about video pausing to load (connection); this one is about the app itself (force stop, cache, data, reinstall) per platform. Results read 2026-12-06 for "how to clear app cache on smart TV": Sony, Samsung AU, Tom's Guide (2025-06-25), Asurion, Android Central; none puts the fix order, what each option erases and all six platforms (incl. LG/Roku/Apple TV having no per-app cache option) on one page.
+
 ## Candidates (check that no page already serves them before writing)
-- [ ] Why a TV app is slow or crashes, and how to clear it (check overlap with fix-buffering first).
