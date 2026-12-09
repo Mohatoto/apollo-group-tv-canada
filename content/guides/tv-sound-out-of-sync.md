@@ -64,7 +64,7 @@ Every maker names and places the setting differently. These paths come from each
 | --- | --- | --- |
 | Samsung (2022 and newer) | Digital Output Audio Delay (HDMI eARC or optical only) | Settings › All Settings › Sound › Expert Settings |
 | Samsung (2021 and older) | Auto Delay (optical only) | Settings › Sound › Expert Settings |
-| LG | Match Screen and Sound / AV Sync Adjustment | Settings › Sound › Advanced Settings (Additional Settings on some menus) |
+| LG | Match Screen and Sound (AV Sync Adjustment on 2020 and older) | Settings › Sound › Advanced Settings (Additional Settings on 2020 and older) |
 | Sony Google TV and Android TV | A/V sync; Digital audio out | Settings › Display & Sound › Audio output |
 | Fire TV | AV Sync Tuning | Settings › Display & Sounds › Audio › AV Sync Tuning |
 | Apple TV | Audio Format; Wireless Audio Sync | Settings › Video and Audio |
@@ -72,15 +72,15 @@ Every maker names and places the setting differently. These paths come from each
 
 ### Samsung
 
-Samsung's Canadian page lists Digital Output Audio Delay under Settings › All Settings › Sound › Expert Settings on 2022 and newer TVs, and says it is available only with HDMI eARC or optical (SPDIF) connections. On 2021 and older models the equivalent is Auto Delay, which works only over optical. Samsung's Australian help page adds that if the sound plays ahead of the picture, you move the slider to the right to increase the delay. The same Expert Settings menu has Reset Sound if you want to undo your changes.
+Samsung's Canadian page lists Digital Output Audio Delay under Settings › All Settings › Sound › Expert Settings on 2022 and newer TVs, and says it is available only with HDMI eARC or optical (SPDIF) connections. On 2021 and older models the equivalent is Auto Delay, which works only over an optical (SPDIF) connection. Samsung's Australian help page adds that if the sound plays ahead of the picture, you move the slider to the right to increase the delay. The same Expert Settings menu has Reset Sound if you want to undo your changes.
 
 ### LG
 
-LG's Canadian help page gives Settings › Sound › Advanced Settings › Match Screen and Sound. Choose the output you use (TV Speaker or External Speaker), then move toward minus to bring the sound forward or toward plus to delay it. LG says the closer the value gets to 60, the more the sound is held back. The Bypass option applies no delay, and LG notes the sound may then run slightly ahead of the picture. For a connected device, LG suggests setting that device's audio output to PCM, or the TV's HDMI Input Audio Format to PCM if the device cannot be changed.
+LG's Canadian help page gives Settings › Sound › Advanced Settings › Match Screen and Sound. Choose the output you use (TV Speaker or External Speaker), then move toward minus to bring the sound forward or toward plus to delay it. LG says the closer the value gets to 60, the more the sound is held back. On TVs from 2020 and earlier (webOS 5.0 or earlier), another LG help page gives Settings › All Settings › Sound › Additional Settings › AV Sync Adjustment instead. The Bypass option applies no delay, and LG notes the sound may then run slightly ahead of the picture. For a connected device, LG suggests setting that device's audio output to PCM, or the TV's HDMI Input Audio Format to PCM if the device cannot be changed.
 
 ### Sony Google TV and Android TV
 
-Sony's page separates the two cases. When a connected audio system plays the sound before the video, Sony lists setting A/V sync to Off, Pass through mode to Auto, eARC to Off and digital audio out to PCM, one at a time. When the sound comes after the video, it lists Digital audio out set to PCM and A/V sync set to Auto or On. On the TV's own speakers, Sony suggests changing the source's audio format to PCM and choosing a sound mode other than Dolby Audio.
+Sony's page separates the two cases. When the sound plays before the video, Sony lists setting A/V sync to Off, Pass through mode to Auto, eARC to Off and digital audio out to PCM, one at a time. When the sound comes after the video, it lists Digital audio out set to PCM and A/V sync set to Auto or On. On the TV's own speakers, Sony suggests changing the source's audio format to PCM and choosing a sound mode other than Dolby Audio.
 
 ### Fire TV
 
@@ -92,14 +92,14 @@ Netflix's help page for Apple TV 4 and Apple TV 4K suggests Settings › Video a
 
 ### Roku
 
-Roku's help page for this problem tells you to look in your TV's audio settings for an A/V sync, Audio delay or Lip-sync option, and to apply the before-or-after fixes above. If only one streaming device is affected, Roku suggests restarting it.
+Roku's help page on out-of-sync sound tells you to look in your TV's audio settings for an A/V sync, Audio delay or Lip-sync option, and to apply the before-or-after fixes above. If only one streaming device is affected, Roku suggests restarting it.
 
 <h2 id="soundbar">What if you use a soundbar, receiver or Bluetooth?</h2>
 
 External audio is the most common reason for a gap. Sony notes that when a soundbar or home theatre is connected, the delay comes from processing in that equipment, not from the TV speakers, and that the A/V sync or audio delay setting on a home theatre or soundbar typically runs from 0 ms to about 250 ms.
 
 - **Adjust the soundbar, not only the TV.** Samsung's soundbar page says to press Sound Control or Audio Sync on the soundbar remote and adjust until the sound matches; it adds that the sync feature does not work when the soundbar's source is Bluetooth or USB.
-- **Check the cables.** Netflix suggests checking that HDMI or optical cables are firmly plugged in at both ends, reversing the cable ends or trying a different cable.
+- **Check the cables.** Netflix suggests checking that HDMI or optical cables are fully plugged in, reversing the cable ends or trying a different cable.
 - **Plug the source into the soundbar.** If your soundbar has an HDMI input, Sony suggests connecting the external device to the soundbar instead of the TV, so the sound no longer makes a round trip.
 - **Treat Bluetooth with caution.** Samsung says no setting fixes sync with Bluetooth or wireless speakers. Compare with the TV speakers: if the gap disappears, the wireless link is the cause.
 
@@ -141,12 +141,12 @@ It can change the audio format, so you may lose surround sound. If PCM does not 
 
 All sources were opened on 9 December 2026.
 
-- Sony Canada: [The audio and video on my TV are out of sync or there's an audio delay](https://www.sony.ca/en/electronics/support/audio-video/articles/00026069) (shown as last modified 11/08/2026)
+- Sony Canada: [There is an audio delay on my TV, or the audio and video are out of sync](https://www.sony.ca/en/electronics/support/audio-video/articles/00026069)
 - Roku Support Canada: [Why is sound from my Roku Streambar out of sync with the picture?](https://support.roku.com/en-ca/article/360037246034) (last updated 18 June 2026)
 - Samsung Canada: [Discover the available sound settings for your Samsung TV](https://www.samsung.com/ca/support/tv-audio-video/sound-settings-for-your-samsung-tv/) (updated 13 November 2025) and Samsung Australia: [Audio Delays on your Samsung TV](https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv) (8 December 2025)
-- Samsung US: [Samsung soundbar is out of sync with the TV](https://www.samsung.com/us/support/troubleshoot/TSG10002313/) (no date shown)
-- LG Canada: [Lip Sync Issues (asynchronous sound)](https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098005-1399374324873) (18 April 2024)
-- Amazon: [Audio Is Out of Sync on Your Fire TV Device](https://www.amazon.com/gp/help/customer/display.html?nodeId=GRZKUFGWX49Z6SWC) (read via Amazon's help mirror, same node; no date shown)
+- Samsung US: [Samsung soundbar is out of sync with the TV](https://www.samsung.com/us/support/troubleshoot/TSG10002313/) (page dated 23 May 2024)
+- LG Canada: [Lip Sync Issues (asynchronous sound)](https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098005-1399374324873) (18 April 2024) and LG: [If the video and audio are not syncing on particular channels](https://www.lg.com/ae/support/product-help/CT20076005-20153218948902) (no date shown)
+- Amazon: [Audio Is Out of Sync on Your Fire TV Device](https://www.amazon.com/gp/help/customer/display.html?nodeId=GRZKUFGWX49Z6SWC) (read via Amazon's help mirror at digprjsurvey.amazon.com, same node; no date shown)
 - Apple Support: [Use Apple TV to play audio throughout your home](https://support.apple.com/en-ca/guide/tv/atvb50fb1c50/15.0) (no date shown)
 - Netflix Help: [Netflix audio is out of sync](https://help.netflix.com/node/100780) (no date shown)
 - Popular Science: [How to fix the annoying audio delay on your soundbar](https://www.popsci.com/story/diy/fix-audio-delay-soundbar-tv/) (published 25 August 2020, updated 2 November 2022)

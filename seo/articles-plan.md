@@ -9,6 +9,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [x] 2026-12-06 TV App Slow or Crashing? How to Clear the Cache (/guides/tv-app-slow-or-crashing/). From the candidate list. Overlap with fix-buffering checked: that guide is about video pausing to load (connection); this one is about the app itself (force stop, cache, data, reinstall) per platform. Results read 2026-12-06 for "how to clear app cache on smart TV": Sony, Samsung AU, Tom's Guide (2025-06-25), Asurion, Android Central; none puts the fix order, what each option erases and all six platforms (incl. LG/Roku/Apple TV having no per-app cache option) on one page.
 
-- [x] 2026-12-09 TV Sound Out of Sync? How to Fix Audio Delay (/guides/tv-sound-out-of-sync/). SimoLife ORDER-20261209, branch article/tv-sound-out-of-sync (not merged). No existing guide covers audio sync; overlap with tv-app-slow-or-crashing and fix-buffering checked. Brief: seo/briefs/tv-sound-out-of-sync.md.
+- [x] 2026-12-09 TV Sound Out of Sync? How to Fix Audio Delay (/guides/tv-sound-out-of-sync/). SimoLife ORDER-20261209, reviewed and merged 2026-12-09. No existing guide covers audio sync; overlap with tv-app-slow-or-crashing and fix-buffering checked. Brief: seo/briefs/tv-sound-out-of-sync.md.
 
 ## Candidates (check that no page already serves them before writing)

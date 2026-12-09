@@ -22,4 +22,5 @@
 - Drafted guide "TV Sound Out of Sync? How to Fix Audio Delay" (/guides/tv-sound-out-of-sync/), SimoLife ORDER-20261209. Brief: seo/briefs/tv-sound-out-of-sync.md.
 - Sources (opened 2026-12-09): Sony Canada, Roku Support (en-ca and global), Samsung Canada, Samsung Australia, Samsung US (soundbar), LG Canada, Amazon Fire TV help (via Amazon's help mirror digprjsurvey.amazon.com, node GRZKUFGWX49Z6SWC), Apple Support, Netflix Help, Popular Science.
 - Original diagram (1200x675, jpg + webp). Sitemap and llms.txt entries added; reverse link from tv-app-slow-or-crashing (app-or-network section). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
-- Regression suite: 1304/1304 passed. Status: branch article/tv-sound-out-of-sync pushed, NOT merged.
+- Regression suite: 1304/1304 passed. Status: reviewed and merged (see review line below).
+- SimoLife review (2026-12-09): all sources re-opened (Samsung CA/AU live; Samsung US, LG AE via stored copies). Fixed Sony source title and dropped its ambiguous "11/08/2026" date; Samsung Auto Delay wording to "optical (SPDIF)"; LG path confirmed as on-screen "Advanced Settings" (webOS 6+) and older "Additional Settings › AV Sync Adjustment" added with LG source; Netflix cable wording; Samsung US source date. Score 96/100. Regression 1304/1304. Merged to main.
