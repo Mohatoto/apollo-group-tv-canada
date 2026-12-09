@@ -102,6 +102,8 @@ A slow or crashing app and a slow connection can look alike. LG notes that an ap
 | Every app on the TV has trouble at the same time | The network or the device | Restart the router and the TV, then test your speed |
 | Only one title or channel fails while others play | The service side | Contact support with the details below |
 
+If the app plays but the sound runs ahead of or behind the picture, that is a sync problem rather than an app problem: see [TV sound out of sync](/guides/tv-sound-out-of-sync/).
+
 Apollo Group TV Canada lists 10 Mbps or more for HD and 25 Mbps or more for 4K, for each stream. If a speed test at the TV is below that, clearing caches will not help; see [Wi-Fi or Ethernet for streaming](/guides/wifi-vs-ethernet/).
 
 <h2 id="before">What should you have ready before you clear data or reinstall?</h2>

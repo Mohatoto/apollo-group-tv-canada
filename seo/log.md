@@ -17,3 +17,9 @@
 - Sources (opened 2026-12-06): Google TV Help (2 pages), Android Help, Sony Canada, Samsung Canada and Australia, LG Canada and USA, Amazon Fire TV help (read via Amazon's help mirror digprjsurvey.amazon.com, same node GJZBJS5B8VBCGQ48; amazon.com blocks automated reads), Roku Support Canada (2 pages), Apple Support.
 - Original diagram (1200x675, jpg + webp). Sitemap and llms.txt entries added; contextual links from fix-buffering (step 1) and smart-tv-vs-streaming-stick (apps check). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Regression suite: 1246/1246 passed.
+
+## 2026-12-09
+- Drafted guide "TV Sound Out of Sync? How to Fix Audio Delay" (/guides/tv-sound-out-of-sync/), SimoLife ORDER-20261209. Brief: seo/briefs/tv-sound-out-of-sync.md.
+- Sources (opened 2026-12-09): Sony Canada, Roku Support (en-ca and global), Samsung Canada, Samsung Australia, Samsung US (soundbar), LG Canada, Amazon Fire TV help (via Amazon's help mirror digprjsurvey.amazon.com, node GRZKUFGWX49Z6SWC), Apple Support, Netflix Help, Popular Science.
+- Original diagram (1200x675, jpg + webp). Sitemap and llms.txt entries added; reverse link from tv-app-slow-or-crashing (app-or-network section). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
+- Regression suite: 1304/1304 passed. Status: branch article/tv-sound-out-of-sync pushed, NOT merged.
