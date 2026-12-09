@@ -1,12 +1,13 @@
 ---
 title: How to Fix Buffering and Freezing When Streaming
 description: A step-by-step checklist for buffering, freezing and low picture quality, starting with the fixes that solve most problems.
+updated: 2026-12-09
 ---
 Most buffering comes from the connection between your router and your device, not from the service itself. Work through these steps in order, and test again after each one.
 
 ## 1. Restart the app and the device
 
-Close the app completely and open it again. If that does not help, switch the device off, unplug it for 30 seconds and start it again. This clears temporary faults and is the fix that works most often. If the app itself stays slow or keeps closing, see [how to fix a slow or crashing TV app](/guides/tv-app-slow-or-crashing/). If apps on an older smart TV are slow or crash every day, read [smart TV or streaming stick](/guides/smart-tv-vs-streaming-stick/).
+Close the app completely and open it again. If that does not help, switch the device off, unplug it for 30 seconds and start it again. This clears temporary faults and is the fix that works most often. If the app itself stays slow or keeps closing, see [how to fix a slow or crashing TV app](/guides/tv-app-slow-or-crashing/). If apps on an older smart TV are slow or crash every day, read [smart TV or streaming stick](/guides/smart-tv-vs-streaming-stick/). If the picture plays but the sound runs ahead or behind it, see [TV sound out of sync](/guides/tv-sound-out-of-sync/).
 
 ## 2. Restart your modem and router
 

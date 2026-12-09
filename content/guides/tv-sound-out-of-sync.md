@@ -7,7 +7,7 @@ image: guides/tv-sound-out-of-sync/sound-sync-which-way.jpg
 imageWidth: 1200
 imageHeight: 675
 ---
-When the sound on your TV is out of sync with the picture, first check whether it happens on everything or on one channel or title only. If it is everywhere, find out which way it drifts: sound that comes early is fixed by delaying the audio and turning off picture processing; sound that comes late is usually fixed by setting the digital audio output to PCM and turning off Game Mode.
+When TV sound is out of sync, check whether it happens on everything or on one channel. If it is everywhere, see which way it drifts: sound that comes early is fixed by delaying the audio and turning off picture processing; sound that comes late is usually fixed by setting digital audio output to PCM and turning off Game Mode.
 
 This guide shows how to tell which case you have, gives the menu paths each maker publishes, and explains why a soundbar or Bluetooth speaker so often causes the gap. If the app itself is slow or crashes, see [TV app slow or crashing](/guides/tv-app-slow-or-crashing/) instead.
 
@@ -146,7 +146,7 @@ All sources were opened on 9 December 2026.
 - Samsung Canada: [Discover the available sound settings for your Samsung TV](https://www.samsung.com/ca/support/tv-audio-video/sound-settings-for-your-samsung-tv/) (updated 13 November 2025) and Samsung Australia: [Audio Delays on your Samsung TV](https://www.samsung.com/au/support/tv-audio-video/Audio-delay-on-tv) (8 December 2025)
 - Samsung US: [Samsung soundbar is out of sync with the TV](https://www.samsung.com/us/support/troubleshoot/TSG10002313/) (page dated 23 May 2024)
 - LG Canada: [Lip Sync Issues (asynchronous sound)](https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT20098005-1399374324873) (18 April 2024) and LG: [If the video and audio are not syncing on particular channels](https://www.lg.com/ae/support/product-help/CT20076005-20153218948902) (no date shown)
-- Amazon: [Audio Is Out of Sync on Your Fire TV Device](https://www.amazon.com/gp/help/customer/display.html?nodeId=GRZKUFGWX49Z6SWC) (read via Amazon's help mirror at digprjsurvey.amazon.com, same node; no date shown)
+- Amazon: [Audio Is Out of Sync on Your Fire TV Device](https://www.amazon.com/gp/help/customer/display.html?nodeId=GRZKUFGWX49Z6SWC) (no date shown)
 - Apple Support: [Use Apple TV to play audio throughout your home](https://support.apple.com/en-ca/guide/tv/atvb50fb1c50/15.0) (no date shown)
 - Netflix Help: [Netflix audio is out of sync](https://help.netflix.com/node/100780) (no date shown)
 - Popular Science: [How to fix the annoying audio delay on your soundbar](https://www.popsci.com/story/diy/fix-audio-delay-soundbar-tv/) (published 25 August 2020, updated 2 November 2022)

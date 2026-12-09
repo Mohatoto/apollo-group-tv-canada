@@ -54,7 +54,7 @@ const STYLE = `<style>
 </style>`;
 const NAV = [['/', 'Home'], ['/#pricing', 'Plans'], ['/guides/', 'Guides'], ['/faq/', 'FAQ'], ['/contact/', 'Contact']];
 const FOOT = [['/about-us/', 'About'], ['/guides/', 'Guides'], ['/faq/', 'FAQ'], ['/contact/', 'Contact'], ['/privacy-policy/', 'Privacy Policy'], ['/refund-policy/', 'Refund Policy'], ['/terms-and-conditions/', 'Terms & Conditions']];
-function page({ url, title, desc, type, graph, body, image }) {
+function page({ url, title, desc, type, graph, body, image, published, modified }) {
   const img = image || O + 'og-image.jpg';
   return `<!doctype html>
 <html lang="en-CA">
@@ -73,7 +73,7 @@ function page({ url, title, desc, type, graph, body, image }) {
     <meta property="og:description" content="${esc(desc)}" />
     <meta property="og:type" content="${type}" />
     <meta property="og:url" content="${url}" />
-    <meta property="og:image" content="${img}" />
+${type === 'article' && published ? `    <meta property="article:published_time" content="${published}" />\n    <meta property="article:modified_time" content="${modified || published}" />\n` : ''}    <meta property="og:image" content="${img}" />
     <meta property="og:site_name" content="Apollo Group TV Canada" />
     <meta property="og:locale" content="en_CA" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -117,7 +117,7 @@ ${html}
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: O }, { '@type': 'ListItem', position: 2, name: 'Guides', item: O + 'guides/' }, { '@type': 'ListItem', position: 3, name: g.title, item: url }] }];
   if (faqs.length) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
   fs.mkdirSync(path.join(ROOT, 'guides', g.slug), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'guides', g.slug, 'index.html'), page({ url, title: (g.title + ' | Apollo Group TV Canada').length <= 60 ? g.title + ' | Apollo Group TV Canada' : g.title, desc: g.desc, type: 'article', graph, body, image: g.image && g.image.url }));
+  fs.writeFileSync(path.join(ROOT, 'guides', g.slug, 'index.html'), page({ url, title: (g.title + ' | Apollo Group TV Canada').length <= 60 ? g.title + ' | Apollo Group TV Canada' : g.title, desc: g.desc, type: 'article', graph, body, image: g.image && g.image.url, published: g.published, modified: g.updated }));
   console.log(g.slug, '| title', (g.title + ' | Apollo Group TV Canada').length, '| desc', g.desc.length, '| faqs', faqs.length);
 }
 const iurl = O + 'guides/', ititle = 'Streaming Guides | Apollo Group TV Canada', idesc = 'Plain-language guides from Apollo Group TV Canada on IPTV, internet speed, buffering, data use, plans, devices and paying by Interac e-Transfer.';

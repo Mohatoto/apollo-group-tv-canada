@@ -2,7 +2,7 @@
 title: TV App Slow or Crashing? How to Clear the Cache
 description: Close it, clear the cache, clear the data or reinstall? The order that fixes a slow or crashing TV app on Samsung, LG, Google TV, Fire TV, Roku and Apple TV.
 published: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-09
 image: guides/tv-app-slow-or-crashing/tv-app-fix-order.jpg
 imageWidth: 1200
 imageHeight: 675
@@ -85,7 +85,7 @@ Amazon's help page gives Settings › Applications › Manage Installed Applicat
 
 ### Roku
 
-Roku's help describes a system restart: Home › Settings › System › Power › System restart (if you do not see Power, select System restart directly), or unplug the power cord for at least 10 seconds. To remove an app: press Home, highlight the app, press the Star button, then select Remove app; you can then add it again. If several apps misbehave, Roku suggests Settings › Advanced system settings › Network connection reset, after which you must set up your Wi-Fi again.
+Roku's help describes a system restart: Home › Settings › System › Power › System restart (if you do not see Power, select System restart directly), or unplug the power cord for at least 10 seconds. To remove an app: press Home, highlight the app, press the Star button, then select Remove app; you can then add it again. If your Roku keeps failing to connect, Roku's [Wi-Fi help](https://support.roku.com/en-ca/article/improve-your-wifi) suggests Settings › System › Advanced system settings › Network connection reset › Reset connection, then connecting to your Wi-Fi again.
 
 ### Apple TV
 
@@ -104,7 +104,7 @@ A slow or crashing app and a slow connection can look alike. LG notes that an ap
 
 If the app plays but the sound runs ahead of or behind the picture, that is a sync problem rather than an app problem: see [TV sound out of sync](/guides/tv-sound-out-of-sync/).
 
-Apollo Group TV Canada lists 10 Mbps or more for HD and 25 Mbps or more for 4K, for each stream. If a speed test at the TV is below that, clearing caches will not help; see [Wi-Fi or Ethernet for streaming](/guides/wifi-vs-ethernet/).
+The Apollo Group TV Canada [FAQ](/faq/) lists 10 Mbps or more for HD and 25 Mbps or more for 4K. If a speed test at the TV is below that, clearing caches will not help; see [Wi-Fi or Ethernet for streaming](/guides/wifi-vs-ethernet/).
 
 <h2 id="before">What should you have ready before you clear data or reinstall?</h2>
 
@@ -160,5 +160,6 @@ All sources were opened on 6 December 2026.
 - Samsung Canada: [Use Device Care options on your Samsung Smart TV](https://www.samsung.com/ca/support/tv-audio-video/how-to-use-the-device-care-on-my-samsung-smart-tv/) (updated 24 August 2026) and Samsung Australia: [Clear App Cache and Data on your Samsung TV](https://www.samsung.com/au/support/tv-audio-video/clear-app-cache-and-data-on-your-samsung-tv/) (menu path; no date shown)
 - LG Canada: [Freezing application](https://www.lg.com/ca_en/support/product-support/troubleshoot/help-library/cs-CT52001643-20153282551178/) (no date shown) and LG USA: [Troubleshooting low memory notifications and apps not working](https://www.lg.com/us/support/help-library/lg-tv-troubleshooting-low-memory-notifications-and-apps-not-working--20153165912773) (17 July 2026)
 - Amazon: [Clear App Data and Cache on Fire TV](https://www.amazon.com/gp/help/customer/display.html?nodeId=GJZBJS5B8VBCGQ48) (no date shown)
+- Roku Support Canada: [How to improve the Wi-Fi or wireless internet connection to your Roku streaming device](https://support.roku.com/en-ca/article/improve-your-wifi) (read 9 December 2026)
 - Roku Support Canada: [How to system restart your Roku streaming device](https://support.roku.com/en-ca/article/system-restart-your-streaming-device) (updated 7 July 2026) and [How to remove apps from your Roku streaming device](https://support.roku.com/en-ca/article/remove-an-app) (updated 3 December 2026)
 - Apple Support: [Force quit an app on Apple TV 4K](https://support.apple.com/guide/tv/force-quit-an-app-atvb39f389ec/tvos) (no date shown)
