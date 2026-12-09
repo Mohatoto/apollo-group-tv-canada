@@ -152,7 +152,7 @@ Yes. Google's Android Help says clearing the cache deletes temporary data; the a
 
 ## Sources
 
-All sources were opened on 6 December 2026.
+All sources were opened on 6 December 2026, except the Roku Wi-Fi page, read on 9 December 2026.
 
 - Google TV Help: [Fix app crashes on Google TV](https://support.google.com/googletv/answer/12364422?hl=en) and [Fix a slow or laggy Google TV device](https://support.google.com/googletv/answer/12364830?hl=en) (no date shown on the pages)
 - Android Help: [Free up storage on your Android device](https://support.google.com/android/answer/7431795?hl=en) (no date shown on the page)
