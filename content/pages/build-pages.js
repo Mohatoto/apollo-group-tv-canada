@@ -53,7 +53,7 @@ function html(r,p,body){
     <meta name="twitter:description" content="${esc(p.desc)}" />
     <meta name="twitter:image" content="${O}og-image.jpg" />
 ${r===''?'    <link rel="preload" as="image" href="/assets/hero-bg2-828.webp" type="image/webp" media="(max-width: 640px)" fetchpriority="high" />\n    <link rel="preload" as="image" href="/assets/hero-bg2-45zXJL2v.webp" type="image/webp" media="(min-width: 641px)" fetchpriority="high" />\n':''}    <style>@font-face{font-family:Montserrat;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/montserrat-latin-wght-normal.woff2) format("woff2")}@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2")}@font-face{font-family:"Montserrat Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:113%;ascent-override:85.8%;descent-override:22.2%;line-gap-override:0%}@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Liberation Sans"),local("Helvetica");size-adjust:108%;ascent-override:89.7%;descent-override:22.3%;line-gap-override:0%}@media (max-width:640px){#home>div:first-child{background-image:url(/assets/hero-bg2-828.webp)!important}}</style>
-    <script type="module" crossorigin src="/assets/index-v5.js"></script>
+    <script type="module" crossorigin src="/assets/index-v6.js"></script>
     <style>${CSS}</style>
     ${ld(graph(r,p))}
     ${GA}

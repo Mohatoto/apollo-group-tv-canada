@@ -28,7 +28,7 @@ This guide walks through each step, explains how Interac e-Transfer and Autodepo
 <h2 id="steps">What are the steps from order to login?</h2>
 
 1. **Choose a plan.** Open the pricing section of the website and pick a plan length. Every plan includes the same service on up to 5 devices; only the length and the price change.
-2. **Send your order.** The Subscribe button opens an email to apollogrouptvca@gmail.com with the plan filled in, or opens the order form.
+2. **Send your order.** The Subscribe button opens an email to chaimaeelmasyri@gmail.com with the plan filled in, or opens the order form.
 3. **Wait for the reply.** You receive payment instructions for your order.
 4. **Send the Interac e-Transfer** from your own online banking or banking app, for the exact plan price, following the instructions you received.
 5. **Receive your login details** once the payment is confirmed. The site says most users are watching shortly after payment.

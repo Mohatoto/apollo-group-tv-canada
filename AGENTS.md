@@ -8,7 +8,7 @@ Live site: https://www.apollogrouptv.ca (GitHub Pages behind Cloudflare). Every 
 - Never add "official", "authorized", "licensed" or any affiliation claim. Never name channels, networks, teams or leagues as included. Never add statements about legality.
 - Payment is by Interac e-Transfer only. Never add card logos, "secure checkout", encryption or other payment-security claims.
 - The testimonials section is not rendered and stays that way unless the owner supplies real customer evidence.
-- Support address: support@apollogrouptv.ca. Order address: apollogrouptvca@gmail.com.
+- Support address: support@apollogrouptv.ca. Order address (mailto on the Subscribe buttons and in the ordering guide): chaimaeelmasyri@gmail.com (owner decision 2026-12-10; bundle `assets/index-v6.js`). The Search Console account below is unchanged.
 - Never invent statistics, reviews, customers, channel counts, app names or install steps. Facts about the service come only from the live site; outside facts need a cited, authoritative source.
 - Cloudflare: free services only. Never change SSL mode, the country firewall rule, DNS, Email Routing, HSTS or security headers.
 - Never delete or overwrite existing files; add new versions instead (e.g. `index-v6.js`).
