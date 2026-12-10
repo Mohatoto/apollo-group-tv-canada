@@ -31,3 +31,6 @@
 - Bing: site was missing from Bing Webmaster Tools; added https://www.apollogrouptv.ca/ and added BingSiteAuth.xml for verification. IndexNow submitted all 24 URLs (HTTP 200).
 - Brave: only 3 old pre-migration URLs indexed (apex /, /contact, /faq) with outdated titles/snippets; no submission tool exists, recrawl expected.
 - Discover: 11 guides had no image of their own (shared og-image). Added an original 1200x675 diagram (jpg + webp) to each, built only from facts already in that guide; front-matter image, in-article figure, dateModified and sitemap lastmod set to 2026-12-10. No wording changed.
+- Deployed 3a7f636 (Cloudflare cache purged; new images and BingSiteAuth.xml return 200 from CA). Bing Webmaster Tools: site verified (XML file), sitemap submitted 2026-12-10; IndexNow re-sent for the 11 updated guides (HTTP 200).
+- Search Console: sitemap resubmitted, read 2026-12-10, 24 pages, Success. Indexing requested for tv-sound-out-of-sync, new-router-for-streaming, internet-speed-for-streaming, ordering-and-interac-payment, router-settings-for-streaming, streaming-data-usage, streaming-while-travelling, wifi-extender-vs-mesh-for-streaming. tv-app-slow-or-crashing already indexed.
+- Next: deepen the 10 short guides (520-750 words, 0-1 sources) to the standard of the newer guides, with cited sources.
