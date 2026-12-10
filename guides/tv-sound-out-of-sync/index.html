@@ -78,6 +78,7 @@
 <li><a href="#why">Why is the sound on my TV out of sync?</a></li>
 <li><a href="#scope">Is it one channel or everything?</a></li>
 <li><a href="#which-way">Is the sound ahead of or behind the picture?</a></li>
+<li><a href="#how-much">How much delay is too much?</a></li>
 <li><a href="#platforms">Where is the audio delay setting on my TV?</a></li>
 <li><a href="#soundbar">What if you use a soundbar, receiver or Bluetooth?</a></li>
 <li><a href="#mistakes">What are the most common mistakes?</a></li>
@@ -122,6 +123,9 @@
 <h3>If the sound comes after the picture</h3>
 <p>Roku suggests setting the TV&#39;s digital audio output to PCM and turning off Game Mode if the TV has it. PCM means the TV sends plain, already-decoded sound, so the soundbar or receiver has less decoding to do. Sony warns that changing this setting may change the audio format, and Popular Science notes that PCM can cost you surround sound; switch it back if the sync does not improve.</p>
 <p>As Popular Science points out, many devices can only delay the sound, not bring it forward. That is why late sound is usually fixed by removing a delay (PCM, Game Mode off, a wired connection) rather than by a slider.</p>
+<h2 id="how-much">How much delay is too much?</h2><p>Less than you might think when the sound is early, and more than you might think when it is late. ITU-R BT.1359-1, the broadcast recommendation on sound and picture timing, reports that on average viewers detect an error at about 45 ms when the sound leads the picture and about 125 ms when it lags, and find it unacceptable beyond about 90 ms leading and 185 ms lagging.</p>
+<p>Video is made of frames, so it helps to count in frames. One frame lasts 41.7 ms at 24 frames per second (film), 33.3 ms at 30 and 16.7 ms at 60. The same threshold is therefore a different number of frames: sound one frame early is under the 45 ms detection threshold at 24 or 30 frames per second, while sound three frames late at 30 frames per second (100 ms) is still under the 125 ms threshold for late sound. For film, the recommendation cites an older one, ITU-R BR.265, which asks for picture and sound to line up within half a frame: about 22 ms at 24 frames per second.</p>
+<figure><img src="/guides/tv-sound-out-of-sync/sound-sync-frames.webp" width="1200" height="675" alt="Diagram: three frame strips for 24, 30 and 60 frames per second. ITU-R BT.1359-1 thresholds in frames: sound late, detectable at 3.0, 3.8 and 7.5 frames and beyond acceptable at 4.4, 5.6 and 11.1 frames; sound early, detectable at 1.1, 1.4 and 2.7 frames and beyond acceptable at 2.2, 2.7 and 5.4 frames" loading="lazy" decoding="async"><figcaption>The same millisecond thresholds, counted in frames. Original diagram by Apollo Group TV Canada, from ITU-R BT.1359-1 (1998); the frame counts are our arithmetic.</figcaption></figure><p>In practice: early sound is the direction to fix first, because a small gap is already visible. When you adjust an A/V sync or audio delay setting, move it in the smallest steps the menu allows and check a close-up of someone speaking after each step.</p>
 <h2 id="platforms">Where is the audio delay setting on my TV?</h2><p>Every maker names and places the setting differently. These paths come from each maker&#39;s help pages; menus vary by model, year and software version.</p>
 <div class="g-tablewrap"><table>
 <thead>
@@ -251,7 +255,7 @@
 <h3>Will setting audio output to PCM lower the sound quality?</h3>
 <p>It can change the audio format, so you may lose surround sound. If PCM does not fix the sync, switch back.</p>
 <h2>Sources</h2>
-<p>All sources were opened on 9 December 2026; the Samsung TV and soundbar pages were opened again on 10 December 2026 for the connection matrix. Soundbar photo: Pittigrilli, Wikimedia Commons, CC BY-SA 4.0.</p>
+<p>All sources were opened on 9 December 2026; the Samsung TV and soundbar pages were opened again on 10 December 2026 for the connection matrix, and ITU-R BT.1359-1 was opened on 10 December 2026 for the thresholds. Soundbar photo: Pittigrilli, Wikimedia Commons, CC BY-SA 4.0.</p>
 <ul>
 <li>Sony Canada: <a href="https://www.sony.ca/en/electronics/support/audio-video/articles/00026069" rel="noopener">There is an audio delay on my TV, or the audio and video are out of sync</a></li>
 <li>Roku Support Canada: <a href="https://support.roku.com/en-ca/article/360037246034" rel="noopener">Why is sound from my Roku Streambar out of sync with the picture?</a> (last updated 18 June 2026)</li>
@@ -261,6 +265,7 @@
 <li>Amazon: <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GRZKUFGWX49Z6SWC" rel="noopener">Audio Is Out of Sync on Your Fire TV Device</a> (no date shown)</li>
 <li>Apple Support: <a href="https://support.apple.com/en-ca/guide/tv/atvb50fb1c50/15.0" rel="noopener">Use Apple TV to play audio throughout your home</a> (no date shown)</li>
 <li>Netflix Help: <a href="https://help.netflix.com/node/100780" rel="noopener">Netflix audio is out of sync</a> (no date shown)</li>
+<li>ITU-R: <a href="https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf" rel="noopener">Recommendation BT.1359-1, Relative timing of sound and vision for broadcasting</a> (November 1998; opened 10 December 2026)</li>
 <li>Popular Science: <a href="https://www.popsci.com/story/diy/fix-audio-delay-soundbar-tv/" rel="noopener">How to fix the annoying audio delay on your soundbar</a> (published 25 August 2020, updated 2 November 2022)</li>
 </ul>
 

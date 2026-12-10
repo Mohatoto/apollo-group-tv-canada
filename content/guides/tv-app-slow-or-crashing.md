@@ -2,7 +2,7 @@
 title: TV App Slow or Crashing? How to Clear the Cache
 description: Close it, clear the cache, clear the data or reinstall? The order that fixes a slow or crashing TV app on Samsung, LG, Google TV, Fire TV, Roku and Apple TV.
 published: 2026-12-06
-updated: 2026-12-09
+updated: 2026-12-10
 image: guides/tv-app-slow-or-crashing/tv-app-fix-order.jpg
 imageWidth: 1200
 imageHeight: 675
@@ -144,7 +144,7 @@ LG says that on its webOS smart TVs you refresh an app by removing and reinstall
 
 ### Will clearing the cache stop buffering?
 
-Rarely. Buffering usually comes from the connection between the router and the TV. Test your speed at the TV and follow the [buffering checklist](/guides/fix-buffering/).
+Rarely. Buffering usually comes from the connection between the router and the TV. Test your speed at the TV and follow the [buffering checklist](/guides/fix-buffering/). Clearing the cache will not fix sound that runs ahead of or behind the picture either; that is a settings question covered in [TV sound out of sync](/guides/tv-sound-out-of-sync/).
 
 ### Is it safe to clear the cache?
 

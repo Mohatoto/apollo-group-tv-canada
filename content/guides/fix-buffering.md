@@ -38,6 +38,7 @@ Two minutes here saves an hour of trying the wrong fix.
 | Pauses only in the evening, or when others are online | Congestion at home or on your provider's network | Steps 3 and 6 |
 | The picture plays but drops to low quality | Not enough steady speed for the quality chosen | Steps 3 and 4 |
 | The app itself freezes or closes | The app or the device, not the stream | [TV app slow or crashing](/guides/tv-app-slow-or-crashing/) |
+| It plays smoothly, but the sound runs ahead of or behind the picture | A sync problem, not buffering | [TV sound out of sync](/guides/tv-sound-out-of-sync/) |
 
 <h2 id="restart-device">1. Restart the app and the device</h2>
 
