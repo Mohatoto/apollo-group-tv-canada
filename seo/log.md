@@ -36,3 +36,4 @@
 - Next: deepen the 10 short guides (520-750 words, 0-1 sources) to the standard of the newer guides, with cited sources.
 - Upgraded internet-speed-for-streaming (568 -> 1974 words): Netflix/YouTube/Disney+ comparison, household table, CRTC 50/10 objective and Measuring Broadband results, test method (BC Government guide, CIRA IPT, Fast.com). Sources opened 2026-12-10. Regression 1308/1308.
 - Upgraded ordering-and-interac-payment (593 -> 1772 words): order checklist, how e-Transfer and Autodeposit work (Interac, Scotiabank), pre-send checks incl. recipient-name check and reference number, refund policy summary from the live site, troubleshooting table. Regression 1310/1310.
+- Upgraded streaming-data-usage (614 -> 1499 words): Netflix per-hour settings table, Mbps-to-GB conversion with caveat, household monthly example, CRTC unlimited-data objective and 2018 usage, StatCan 2023 mobile average, Netflix mobile data settings. Regression 1311/1311.
