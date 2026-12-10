@@ -1,8 +1,15 @@
 ---
 title: Which Plan Length Should You Choose?
 description: A side-by-side look at the 30, 90, 180 and 365-day Apollo Group TV Canada plans, with the cost per day of each and who each one suits.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/choosing-a-plan/plan-cost-per-day.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 Every Apollo Group TV Canada plan includes the same service. The only differences are how long it lasts and how much each day costs. Longer plans cost less per day, and the 30-day plan is the lowest-risk way to try the service.
+
+<figure><img src="/guides/choosing-a-plan/plan-cost-per-day.webp" width="1200" height="675" alt="Table of the four Apollo Group TV Canada plans: Starter 30 days $24.99 ($0.83 a day), Growth 90 days $51.99 ($0.58 a day), Elite 180 days $89.99 ($0.50 a day), Professional 365 days $159.99 ($0.44 a day)" loading="lazy" decoding="async"><figcaption>Cost per day of each plan length, using the prices listed on 23 November 2026. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## The four plans side by side
 

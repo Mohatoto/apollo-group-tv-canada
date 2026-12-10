@@ -1,9 +1,15 @@
 ---
 title: How to Fix Buffering and Freezing When Streaming
 description: A step-by-step checklist for buffering, freezing and low picture quality, starting with the fixes that solve most problems.
-updated: 2026-12-09
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/fix-buffering/buffering-fix-order.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 Most buffering comes from the connection between your router and your device, not from the service itself. Work through these steps in order, and test again after each one.
+
+<figure><img src="/guides/fix-buffering/buffering-fix-order.webp" width="1200" height="675" alt="Buffering checklist in order: restart the app and device, restart modem then router, test speed where you watch, improve Wi-Fi; then pause other downloads, contact your internet provider if speed is low everywhere, and contact support if only one channel freezes" loading="lazy" decoding="async"><figcaption>The fixes in the order that solves most buffering. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## 1. Restart the app and the device
 

@@ -1,8 +1,15 @@
 ---
 title: How Ordering and Interac e-Transfer Payment Work
 description: The steps from choosing a plan to receiving your login details, how to pay by Interac e-Transfer, and what to check before you send money.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/ordering-and-interac-payment/order-to-login-steps.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 You order Apollo Group TV Canada by email or through the order form, you pay by Interac e-Transfer, and your login details are sent after the payment is confirmed. The website does not take card payments.
+
+<figure><img src="/guides/ordering-and-interac-payment/order-to-login-steps.webp" width="1200" height="675" alt="Five steps from choosing a plan to receiving login details, next to four checks before sending an Interac e-Transfer: a deposited transfer cannot be reversed, Autodeposit transfers cannot be cancelled, use only payment details sent in reply to your order, and keep your confirmation number" loading="lazy" decoding="async"><figcaption>The order steps and what to check before you send money. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## The steps from order to login
 

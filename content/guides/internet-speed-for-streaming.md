@@ -1,8 +1,15 @@
 ---
 title: What Internet Speed Do You Need for HD and 4K?
 description: How much internet speed you need to stream in HD and 4K, how to add it up for several screens, and how to test the speed you really get.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/internet-speed-for-streaming/speed-per-screen.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 For Apollo Group TV Canada, plan on at least 10 Mbps of download speed for each HD stream and 25 Mbps for each 4K stream. If several people watch at once, add the numbers together.
+
+<figure><img src="/guides/internet-speed-for-streaming/speed-per-screen.webp" width="1200" height="675" alt="Table of speed to plan for: 1 HD stream 10 Mbps, 2 HD streams 20 Mbps, one 4K and one HD stream 35 Mbps, 5 HD streams 50 Mbps" loading="lazy" decoding="async"><figcaption>Add up the streams that play at the same time, then leave about a quarter spare. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## Speed needed per stream
 

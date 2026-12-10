@@ -1,8 +1,15 @@
 ---
 title: Cutting Cable in Canada: What to Check First
 description: A practical checklist for moving from cable TV to streaming in Canada, covering internet speed, data limits, devices, contracts and costs.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/cutting-cable-checklist/cut-cable-checks.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 Before you cancel cable, check five things: your internet speed, your data allowance, your devices, your current contract, and whether the programmes you watch are available on the service you are moving to. Testing a streaming service for a month before you cancel is the safest order.
+
+<figure><img src="/guides/cutting-cable-checklist/cut-cable-checks.webp" width="1200" height="675" alt="Six checks before cancelling cable: internet speed, data allowance, devices, the cable contract, whether your programmes are covered, and running both for a month" loading="lazy" decoding="async"><figcaption>The six checks, in the order to do them. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## 1. Check your internet speed
 

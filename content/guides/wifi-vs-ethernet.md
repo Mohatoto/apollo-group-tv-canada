@@ -1,8 +1,15 @@
 ---
 title: Wi-Fi or Ethernet for Streaming: Which Is Better?
 description: When a network cable beats Wi-Fi for streaming, when Wi-Fi is fine, and how to get a steady picture with either one.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/wifi-vs-ethernet/wifi-or-cable.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 An Ethernet cable gives the steadiest picture, because it is not affected by distance, walls or other networks. Wi-Fi is fine for most streaming when the device is close to the router. Use a cable for your main TV if you can, and Wi-Fi for everything that moves.
+
+<figure><img src="/guides/wifi-vs-ethernet/wifi-or-cable.webp" width="1200" height="675" alt="Two-column diagram: Wi-Fi is fine when the TV is near the router, a speed test shows enough speed and evenings are smooth; use a cable when the TV is far away, you watch live TV or 4K, or several people stream at once" loading="lazy" decoding="async"><figcaption>When Wi-Fi is enough and when a cable is worth it. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## Why a cable is steadier
 

@@ -1,8 +1,15 @@
 ---
 title: What Is IPTV and How Does It Work?
 description: IPTV delivers live TV and on-demand video over your internet connection instead of cable or satellite. Here is how it works and what you need to use it.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/what-is-iptv/how-iptv-works.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 IPTV stands for Internet Protocol Television. It delivers live channels and on-demand video through your internet connection, to an app on a device you already own, instead of through a cable line or a satellite dish.
+
+<figure><img src="/guides/what-is-iptv/how-iptv-works.webp" width="1200" height="675" alt="Diagram comparing cable or satellite, which sends every channel to the home at once, with IPTV, where the app requests one stream from a server over the internet; plus the three things you need: a device with a screen, internet of 10 Mbps or more for HD and 25 Mbps or more for 4K, and a subscription" loading="lazy" decoding="async"><figcaption>How IPTV differs from cable, and what you need to watch. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## How IPTV works
 

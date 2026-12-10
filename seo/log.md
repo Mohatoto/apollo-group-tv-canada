@@ -24,3 +24,10 @@
 - Original diagram (1200x675, jpg + webp). Sitemap and llms.txt entries added; reverse link from tv-app-slow-or-crashing (app-or-network section). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Regression suite: 1304/1304 passed. Status: reviewed and merged (see review line below).
 - SimoLife review (2026-12-09): all sources re-opened (Samsung CA/AU live; Samsung US, LG AE via stored copies). Fixed Sony source title and dropped its ambiguous "11/08/2026" date; Samsung Auto Delay wording to "optical (SPDIF)"; LG path confirmed as on-screen "Advanced Settings" (webOS 6+) and older "Additional Settings › AV Sync Adjustment" added with LG source; Netflix cable wording; Samsung US source date. Score 96/100. Regression 1304/1304. Merged to main.
+
+## 2026-12-10
+- YAHYA full-site audit (owner request). Live (Cloudflare trace, CA): all 24 sitemap URLs 200, unknown URL 404, apex/http redirect to https://www. 301, thank-you and 404 noindex. Firewall: CA/US/ID only, verified bots exempt; AI crawlers not blocked. Build reproduces HEAD; regression 1305/1305.
+- Search Console (2026-12-10): 14 of 24 canonical URLs indexed; Discovered - not indexed: internet-speed-for-streaming, ordering-and-interac-payment, router-settings-for-streaming, streaming-data-usage, streaming-while-travelling, wifi-extender-vs-mesh-for-streaming; new-router, tv-app, tv-sound not yet reported.
+- Bing: site was missing from Bing Webmaster Tools; added https://www.apollogrouptv.ca/ and added BingSiteAuth.xml for verification. IndexNow submitted all 24 URLs (HTTP 200).
+- Brave: only 3 old pre-migration URLs indexed (apex /, /contact, /faq) with outdated titles/snippets; no submission tool exists, recrawl expected.
+- Discover: 11 guides had no image of their own (shared og-image). Added an original 1200x675 diagram (jpg + webp) to each, built only from facts already in that guide; front-matter image, in-article figure, dateModified and sitemap lastmod set to 2026-12-10. No wording changed.

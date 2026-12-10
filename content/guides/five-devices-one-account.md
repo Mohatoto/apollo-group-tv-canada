@@ -1,8 +1,15 @@
 ---
 title: Using One Account on Up to 5 Devices
 description: What the 5-device limit means, how much internet speed a household needs for several screens, and how to keep every stream smooth.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/five-devices-one-account/five-screens-speed.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 Apollo Group TV Canada plans can be used on up to 5 devices per account. That lets a household watch on a living-room TV, a bedroom TV, a tablet and a couple of phones under one subscription.
+
+<figure><img src="/guides/five-devices-one-account/five-screens-speed.webp" width="1200" height="675" alt="Table of internet speed needed for several screens at once: 2 screens 20 Mbps in HD or 35 Mbps with one in 4K, 3 screens 30 or 45 Mbps, 5 screens 50 or 65 Mbps" loading="lazy" decoding="async"><figcaption>Speed to plan for when several screens play at once. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## What the limit covers
 

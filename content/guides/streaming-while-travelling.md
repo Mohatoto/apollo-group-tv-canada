@@ -1,8 +1,15 @@
 ---
 title: Streaming While Travelling: What to Expect
 description: How to keep watching away from home, what to check on hotel Wi-Fi and mobile data, and how the device limit works on the road.
+published: 2026-11-23
+updated: 2026-12-10
+image: guides/streaming-while-travelling/travel-checklist.jpg
+imageWidth: 1200
+imageHeight: 675
 ---
 You can keep watching away from home as long as you have a device you are signed in on and a connection fast enough for video. Hotel Wi-Fi and mobile data are the two things most likely to get in the way, so test them before you settle in.
+
+<figure><img src="/guides/streaming-while-travelling/travel-checklist.webp" width="1200" height="675" alt="Travel checklist in three columns: before you leave, test the app and keep your login; on hotel Wi-Fi, run a speed test, ask about a faster or wired connection and watch in HD; on mobile data, check your allowance and roaming charges" loading="lazy" decoding="async"><figcaption>What to check at home, on hotel Wi-Fi and on mobile data. Original diagram by Apollo Group TV Canada.</figcaption></figure>
 
 ## What you need on the road
 
