@@ -1,6 +1,6 @@
 ---
-title: TV Sound Out of Sync? How to Fix Audio Delay
-description: Sound ahead of or behind the picture? Find which way it drifts, then fix it with the right setting on Samsung, LG, Sony, Fire TV, Roku, Apple TV or a soundbar.
+title: TV Sound Out of Sync? Fix It on Samsung, LG, Sony, Roku
+description: Sound early or late? Find which way it drifts, then follow the exact menu path to fix it on Samsung, LG, Sony, Fire TV, Roku, Apple TV or your soundbar.
 published: 2026-12-09
 updated: 2026-12-10
 image: guides/tv-sound-out-of-sync/sound-sync-which-way.jpg
