@@ -2,7 +2,7 @@
 title: TV Sound Out of Sync? How to Fix Audio Delay
 description: Sound ahead of or behind the picture? Find which way it drifts, then fix it with the right setting on Samsung, LG, Sony, Fire TV, Roku, Apple TV or a soundbar.
 published: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 image: guides/tv-sound-out-of-sync/sound-sync-which-way.jpg
 imageWidth: 1200
 imageHeight: 675
@@ -96,12 +96,27 @@ Roku's help page on out-of-sync sound tells you to look in your TV's audio setti
 
 <h2 id="soundbar">What if you use a soundbar, receiver or Bluetooth?</h2>
 
+<figure><img src="/guides/tv-sound-out-of-sync/tv-and-soundbar.webp" width="960" height="659" alt="A large flat-screen TV on a dark low cabinet with a long soundbar placed in front of it" loading="lazy" decoding="async"><figcaption>A TV with a soundbar in front of it: the soundbar decodes the sound itself, so it is the first place to look when the sound runs late. Photo: Pittigrilli, <a href="https://commons.wikimedia.org/wiki/File:Samsung_TV_UE55F9000_with_Sonos_soundbar.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</figcaption></figure>
+
 External audio is the most common reason for a gap. Sony notes that when a soundbar or home theatre is connected, the delay comes from processing in that equipment, not from the TV speakers, and that the A/V sync or audio delay setting on a home theatre or soundbar typically runs from 0 ms to about 250 ms.
 
 - **Adjust the soundbar, not only the TV.** Samsung's soundbar page says to press Sound Control or Audio Sync on the soundbar remote and adjust until the sound matches; it adds that the sync feature does not work when the soundbar's source is Bluetooth or USB.
 - **Check the cables.** Netflix suggests checking that HDMI or optical cables are fully plugged in, reversing the cable ends or trying a different cable.
 - **Plug the source into the soundbar.** If your soundbar has an HDMI input, Sony suggests connecting the external device to the soundbar instead of the TV, so the sound no longer makes a round trip.
 - **Treat Bluetooth with caution.** Samsung says no setting fixes sync with Bluetooth or wireless speakers. Compare with the TV speakers: if the gap disappears, the wireless link is the cause.
+
+### Which delay setting works on which connection?
+
+The connection decides which slider you can use. Samsung's TV and soundbar pages each name the connections their sync settings work with; put side by side, they give this matrix.
+
+| Your audio connection | Samsung TV, 2022 and newer: Digital Output Audio Delay | Samsung TV, 2021 and older: Auto Delay | Samsung soundbar: Audio Sync | What to try first |
+| --- | --- | --- | --- | --- |
+| HDMI eARC | Yes | No (optical only) | Yes | The soundbar's Audio Sync, or the TV's delay, not both |
+| HDMI ARC (not eARC) | Not listed (eARC or optical only) | No (optical only) | Yes | The soundbar's Audio Sync |
+| Optical (SPDIF) | Yes | Yes | Yes | Either one, changed one at a time |
+| Bluetooth | No | No | No: sync does not work when the source is Bluetooth | A wired connection; Samsung says no setting fixes Bluetooth sync |
+
+Read it from the left: find your connection, then use the first setting marked Yes. A "Yes" in the soundbar column is our reading of Samsung's note that its sync feature does not work with Bluetooth or USB sources; Samsung does not list the other sources one by one. Other brands name their settings differently, so check the maker sections above for LG, Sony and Fire TV.
 
 <h2 id="mistakes">What are the most common mistakes?</h2>
 
@@ -129,6 +144,10 @@ The soundbar takes time to decode the sound. Adjust the audio sync setting on th
 
 Often not completely. Samsung says no setting fixes sync with Bluetooth or wireless speakers. Wired speakers, the TV speakers or a soundbar connected by HDMI avoid the wireless delay.
 
+### Why can't I find Digital Output Audio Delay on my Samsung TV?
+
+It depends on the year and the connection. Samsung lists Digital Output Audio Delay on 2022 and newer TVs, only for HDMI eARC or optical. On 2021 and older models the equivalent is Auto Delay, which works only over optical.
+
 ### Does restarting the TV help with audio sync?
 
 It can. Netflix suggests unplugging a smart TV, pressing the power button once and waiting 1 minute, or leaving it unplugged for 3 minutes, then trying again.
@@ -139,7 +158,7 @@ It can change the audio format, so you may lose surround sound. If PCM does not 
 
 ## Sources
 
-All sources were opened on 9 December 2026.
+All sources were opened on 9 December 2026; the Samsung TV and soundbar pages were opened again on 10 December 2026 for the connection matrix. Soundbar photo: Pittigrilli, Wikimedia Commons, CC BY-SA 4.0.
 
 - Sony Canada: [There is an audio delay on my TV, or the audio and video are out of sync](https://www.sony.ca/en/electronics/support/audio-video/articles/00026069)
 - Roku Support Canada: [Why is sound from my Roku Streambar out of sync with the picture?](https://support.roku.com/en-ca/article/360037246034) (last updated 18 June 2026)
