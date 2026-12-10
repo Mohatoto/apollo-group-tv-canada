@@ -2,12 +2,12 @@
 title: Wi-Fi 6, 6E or 7: Will a New Router Help Your TV?
 description: A Wi-Fi 6, 6E or 7 router only helps if your TV or stick supports it and Wi-Fi is the weak link. How to check both before you buy, and what to watch for.
 published: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-10
 image: guides/new-router-for-streaming/router-and-tv-wifi.jpg
 imageWidth: 1200
 imageHeight: 675
 ---
-A new Wi-Fi 6, 6E or 7 router helps a TV only when two things are true: the TV or streaming stick supports that Wi-Fi generation, and Wi-Fi, not your internet plan, is what holds the picture back. The Wi-Fi Alliance says you need both a Wi-Fi 7 router and a Wi-Fi 7 device to get Wi-Fi 7's benefits; the same logic applies to Wi-Fi 6 and 6E.
+A new Wi-Fi 6, 6E or 7 router helps a TV only when two things are true: the TV or streaming stick supports that Wi-Fi generation, and Wi-Fi, not your internet plan, is what holds the picture back. A newer generation works only when both ends support it: Amazon's description of the Fire TV Stick 4K Max (2nd generation) says you need a compatible router to use its Wi-Fi 6E, and that the stick still works with earlier routers. The same applies to Wi-Fi 6 and 7.
 
 This guide shows how to check your TV's Wi-Fi, what each generation actually adds, how to tell whether the router is the bottleneck, and one compatibility problem to know about before you upgrade. It builds on our guides to [router settings for streaming](/guides/router-settings-for-streaming/), [Wi-Fi or Ethernet](/guides/wifi-vs-ethernet/) and [Wi-Fi extender or mesh](/guides/wifi-extender-vs-mesh-for-streaming/).
 
@@ -52,7 +52,7 @@ For one TV, these features matter less than they sound. Netflix asks for 15 Mbps
 
 <figure><img src="/guides/new-router-for-streaming/router-and-tv-wifi.webp" width="1200" height="675" alt="Three examples of a router and a TV with different Wi-Fi generations: the TV always connects at the newest generation both support, so a Wi-Fi 7 router gives a Wi-Fi 5 TV only Wi-Fi 5" loading="lazy" decoding="async"><figcaption>Your TV gets the newest Wi-Fi generation that both it and the router support. Original diagram by Apollo Group TV Canada, based on the Wi-Fi Alliance information listed in the sources.</figcaption></figure>
 
-Check before you buy anything. The Wi-Fi Alliance says Wi-Fi 7's benefits need a Wi-Fi 7 device as well as a Wi-Fi 7 router, and Amazon's product description for the Fire TV Stick 4K Max (2nd generation), as carried by retailers, says you need a compatible router to use Wi-Fi 6E and that the stick works with earlier routers too.
+Check before you buy anything. A new router's extra features need a device of the same generation: Amazon's product description for the Fire TV Stick 4K Max (2nd generation), as carried by retailers, says you need a compatible router to use Wi-Fi 6E and that the stick works with earlier routers too.
 
 1. **Find the exact model** of your TV or streaming device: settings menu, the label on the back, or the box.
 2. **Look up its specifications** on the maker's website. Search the page for "Wi-Fi 6", "6E", "Wi-Fi 7", "802.11ax" (Wi-Fi 6 and 6E) or "802.11be" (Wi-Fi 7). A device listed only as 802.11ac is Wi-Fi 5.
@@ -101,7 +101,7 @@ If your router came from your internet provider, ask the provider before buying 
 
 ### Does Wi-Fi 7 make streaming better?
 
-Only if your TV or streaming device also supports Wi-Fi 7 and Wi-Fi is your weak link. The Wi-Fi Alliance says both the router and the device need Wi-Fi 7 to get its benefits.
+Only if your TV or streaming device also supports Wi-Fi 7 and Wi-Fi is your weak link. Both the router and the device need Wi-Fi 7 for its features; otherwise they connect at the newest generation they share.
 
 ### Do I need a Wi-Fi 6E router for the Fire TV Stick 4K Max?
 
@@ -124,7 +124,6 @@ CableLabs reports that some older devices misread the WPA3 security information 
 All sources were opened on 4 December 2026.
 
 - Wi-Fi Alliance: [Wi-Fi CERTIFIED 6](https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-6) and [Wi-Fi CERTIFIED 7](https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7) (no date shown on the pages)
-- Wi-Fi Alliance: [What is Wi-Fi 7? What the new wireless standard means for you](https://wi-fi.org/media-content/what-is-wi-fi-7-what-the-new-wireless-standard-means-for-you) (no date shown on the page)
 - CableLabs: [Wi-Fi 7, WPA3 security and compatibility: what device manufacturers need to know](https://www.cablelabs.com/blog/wi-fi-7-wpa3-security-compatibility-device-manufacturers) (published 18 August 2026, modified 1 September 2026)
 - Abt: [Amazon Fire TV Stick 4K Max streaming device (B0BP9SNVH9)](https://www.abt.com/Amazon-Fire-TV-Stick-4K-Max-Streaming-Device-B0BP9SNVH9/p/239206.html) (retailer listing carrying Amazon's product description) and Best Buy Canada: [Fire TV Stick 4K Max (2nd Gen)](https://www.bestbuy.ca/en-ca/product/amazon-fire-tv-stick-4k-max-streaming-stick-supports-wi-fi-6e-2nd-gen/18925534)
 - Netflix Help Center: [Internet connection speed recommendations](https://help.netflix.com/en/node/306) (no date shown on the page)

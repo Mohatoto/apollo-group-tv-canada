@@ -151,5 +151,5 @@ All sources were opened on 27 November 2026.
 - NETGEAR: [WiFi Extender vs Mesh WiFi: Which Is Better?](https://www.netgear.com/home/discover/wifi-extender-vs-mesh-wifi/) (last updated 14 September 2026)
 - Best Buy Canada Blog: [Mesh Wi-Fi vs. Wi-Fi extender: which is better for your home?](https://blog.bestbuy.ca/computers-laptops-tablets/wifi-networking/mesh-wifi-vs-wifi-extender) (published 10 April 2026)
 - D-Link: [WiFi Extender vs Mesh WiFi: Which is Better?](https://www.dlink.com/en/resource-centre/blog/wifi-extender-vs-mesh-wifi-which-is-better) (no date shown on the page)
-- How-To Geek: [Wi-Fi Extender vs. Mesh Network: What's the Difference?](https://www.howtogeek.com/714781/wi-fi-extender-vs.-mesh-network-whats-the-difference/) (no date shown on the page)
+- How-To Geek: [Wi-Fi Extender vs. Mesh Network: What's the Difference?](https://www.howtogeek.com/714781/wi-fi-extender-vs-mesh-network/) (no date shown on the page)
 - TP-Link Support (Canada): [How to place a range extender for the best performance](https://www.tp-link.com/ca/support/faq/3103/) (last updated 2 July 2021)

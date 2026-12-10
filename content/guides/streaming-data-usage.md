@@ -132,5 +132,5 @@ All sources were opened on 10 December 2026.
 
 - Netflix Help Center: [How to control how much data Netflix uses](https://help.netflix.com/en/node/87) (no date shown)
 - CRTC: [Telecom Regulatory Policy CRTC 2016-496](https://crtc.gc.ca/eng/archive/2016/2016-496.htm) (universal service objective, 21 December 2016)
-- CRTC: [Communications Monitoring Report 2019: Retail fixed Internet sector](https://crtc.gc.ca/eng/publications/reports/policymonitoring/2019/cmr9.htm) (2018 data)
-- Statistics Canada: [Telecommunications statistics](https://www.statcan.gc.ca/eng/subjects-start/digital_economy_and_society/telecommunications) (mobile data use, 2023)
+- CRTC: [Communications Monitoring Report 2019: Retail fixed Internet sector](https://web.archive.org/web/20261012190330/https://crtc.gc.ca/eng/publications/reports/policymonitoring/2019/cmr9.htm) (2018 data; archived copy, the CRTC has removed the page)
+- Statistics Canada: [Telecommunications statistics](https://www.statcan.gc.ca/en/subjects-start/digital_economy_and_society/telecommunications) (mobile data use, 2023)

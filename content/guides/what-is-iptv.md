@@ -149,5 +149,5 @@ All sources were opened on 10 December 2026. Facts about Apollo Group TV Canada 
 
 - International Telecommunication Union: [IPTV definition, ITU-T IPTV Global Technical Workshop](https://itu.int/dms_pub/itu-t/oth/06/16/T06160000070001PDFE.pdf) (October 2006)
 - Apple Developer: [HTTP Live Streaming](https://developer.apple.com/streaming/) and [HTTP Live Streaming overview](https://developer.apple.com/library/archive/documentation/NetworkingInternet/Conceptual/StreamingMediaGuide/Introduction/Introduction.html) (no date shown)
-- CRTC: [Communications Monitoring Report 2019: Broadcasting distribution sector](https://crtc.gc.ca/eng/publications/reports/policymonitoring/2019/cmr7.htm) (2018 data)
+- CRTC: [Communications Monitoring Report 2019: Broadcasting distribution sector](https://web.archive.org/web/20260423020645/https://crtc.gc.ca/eng/publications/reports/policyMonitoring/2019/cmr7.htm) (2018 data; archived copy, the CRTC has removed the page)
 - CRTC: [Annual highlights of the broadcasting sector 2024-2025](https://crtc.gc.ca/eng/publications/reports/policymonitoring/2026/rad.htm) (2026)

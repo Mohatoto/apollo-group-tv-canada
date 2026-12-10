@@ -135,4 +135,4 @@ All sources were opened on 10 December 2026.
 - Government of Canada, Travel.gc.ca: [Travelling with electronic devices](https://travel.gc.ca/travelling/health-safety/cyber-safe) and [Using data plans outside Canada](https://travel.gc.ca/travelling/health-safety/mobiles-abroad) (no date shown)
 - Get Cyber Safe (Government of Canada): [Public Wi-Fi](https://www.getcybersafe.gc.ca/en/secure-your-connections/public-wi-fi) and [How to make cyber security the least stressful part of travelling](https://www.getcybersafe.gc.ca/en/blogs/cyber-security-least-stressful-part-travelling) (no date shown)
 - Netflix Help Center: [How to control how much data Netflix uses](https://help.netflix.com/en/node/87) (no date shown)
-- Statistics Canada: [Telecommunications statistics](https://www.statcan.gc.ca/eng/subjects-start/digital_economy_and_society/telecommunications) (mobile data use, 2023)
+- Statistics Canada: [Telecommunications statistics](https://www.statcan.gc.ca/en/subjects-start/digital_economy_and_society/telecommunications) (mobile data use, 2023)
