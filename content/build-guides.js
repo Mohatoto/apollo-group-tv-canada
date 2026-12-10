@@ -68,6 +68,7 @@ function page({ url, title, desc, type, graph, body, image, published, modified 
     <link rel="icon" href="/favicon-48.png?v=2" type="image/png" sizes="48x48" />
     <link rel="icon" href="/favicon-192.png?v=2" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="alternate" type="application/rss+xml" title="Apollo Group TV Canada guides" href="https://www.apollogrouptv.ca/feed.xml" />
     <meta name="theme-color" content="#080a0c" />
     <meta property="og:title" content="${esc(title)}" />
     <meta property="og:description" content="${esc(desc)}" />
@@ -128,3 +129,28 @@ fs.writeFileSync(path.join(ROOT, 'guides', 'index.html'), page({ url: iurl, titl
   body: `<p class="g-crumb"><a href="/">Home</a> › Guides</p><h1>Streaming Guides</h1><p class="g-lead">Practical answers about IPTV, your internet connection, devices, plans and payment.</p><ul class="g-list">${guides.map(g => `<li><a href="/guides/${g.slug}/">${esc(g.title)}</a><p>${esc(g.desc)}</p></li>`).join('')}</ul><div class="g-cta"><p><strong>Looking for plans?</strong> Plans start at $24.99 for 30 days, with no contract.</p><a class="g-btn" href="/#pricing">View plans and pricing</a></div>` }));
 fs.writeFileSync(path.join(__dirname, 'guides.json'), JSON.stringify(guides.map(g => ({ slug: g.slug, title: g.title, desc: g.desc })), null, 1));
 console.log('index | title', ititle.length, '| desc', idesc.length);
+// RSS 2.0 feed of the guides (/feed.xml), newest first, dates from the front matter.
+const xe = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const rfc = d => new Date(d + 'T12:00:00Z').toUTCString();
+const byDate = guides.slice().sort((a, b) => b.published.localeCompare(a.published) || ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug));
+const lastBuild = guides.map(g => g.updated).sort().pop();
+fs.writeFileSync(path.join(ROOT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Apollo Group TV Canada guides</title>
+    <link>${iurl}</link>
+    <atom:link href="${O}feed.xml" rel="self" type="application/rss+xml" />
+    <description>${xe(idesc)}</description>
+    <language>en-ca</language>
+    <lastBuildDate>${rfc(lastBuild)}</lastBuildDate>
+${byDate.map(g => `    <item>
+      <title>${xe(g.title)}</title>
+      <link>${O}guides/${g.slug}/</link>
+      <guid isPermaLink="true">${O}guides/${g.slug}/</guid>
+      <pubDate>${rfc(g.published)}</pubDate>
+      <description>${xe(g.desc)}</description>
+    </item>
+`).join('')}  </channel>
+</rss>
+`);
+console.log('feed.xml |', byDate.length, 'items');

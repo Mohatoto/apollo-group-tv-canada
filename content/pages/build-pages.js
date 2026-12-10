@@ -37,6 +37,7 @@ function html(r,p,body){
     <link rel="icon" href="/favicon-48.png?v=2" type="image/png" sizes="48x48" />
     <link rel="icon" href="/favicon-192.png?v=2" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="alternate" type="application/rss+xml" title="Apollo Group TV Canada guides" href="https://www.apollogrouptv.ca/feed.xml" />
     <meta name="theme-color" content="#080a0c" />
     <meta property="og:title" content="${esc(p.title)}" />
     <meta property="og:description" content="${esc(p.desc)}" />

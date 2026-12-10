@@ -49,6 +49,10 @@ function check(name, ok, detail = '') { results.push({ name, ok }); if (!ok) fai
   check('sitemap.xml returns 200 with URLs', sm.status === 200 && locs.length >= 7 + GUIDES.length, `${sm.status} ${locs.length}`);
   check('sitemap lists only indexable canonical URLs', locs.every(l => l.startsWith(ORIGIN + '/') && !NOINDEX.has(l.replace(ORIGIN, ''))), locs.join(','));
   for (const l of locs) { const r = await get(l.replace(ORIGIN, base)); check(`sitemap URL resolves: ${l.replace(ORIGIN, '')}`, r.status === 200, String(r.status)); }
+  const feed = await get(base + '/feed.xml');
+  const feedLinks = [...feed.text.matchAll(/<item>[\s\S]*?<link>([^<]+)<\/link>[\s\S]*?<pubDate>[^<]+<\/pubDate>[\s\S]*?<\/item>/g)].map(m => m[1]);
+  check('feed.xml returns 200 and is RSS 2.0', feed.status === 200 && /^<\?xml[^>]*\?>\s*<rss version="2\.0"/.test(feed.text), String(feed.status));
+  check('feed.xml lists every guide with an absolute URL and date', feedLinks.length === GUIDES.length - 1 && GUIDES.slice(1).every(g => feedLinks.includes(ORIGIN + g)), feedLinks.join(','));
   const llms = await get(base + '/llms.txt');
   check('llms.txt returns 200', llms.status === 200 && llms.text.startsWith('# '), String(llms.status));
   for (const dev of ['/tests/regression.js', '/tests/package.json', '/content/build-guides.js', '/content/guides/what-is-iptv.md', '/README.md', '/_config.yml']) { const x = await get(base + dev); check(`development file is not published: ${dev}`, x.status === 404, String(x.status)); }
@@ -67,6 +71,7 @@ function check(name, ok, detail = '') { results.push({ name, ok }); if (!ok) fai
     check(`${r} title is 20-60 chars`, title.length >= 20 && title.length <= 60, `${title.length}: ${title}`);
     check(`${r} description is 70-160 chars`, desc.length >= 70 && desc.length <= 160, String(desc.length));
     check(`${r} canonical is self-referencing`, canon === ORIGIN + r, canon);
+    check(`${r} links the RSS feed in the head`, /<link rel="alternate" type="application\/rss\+xml" [^>]*href="https:\/\/www\.apollogrouptv\.ca\/feed\.xml"/.test(text.split('</head>')[0]));
     check(`${r} robots meta is correct`, NOINDEX.has(r) ? /noindex/.test(robotsMeta) : /^index/.test(robotsMeta), robotsMeta);
     titles.add(title); descs.add(desc);
     const blocks = [...text.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => m[1]);
