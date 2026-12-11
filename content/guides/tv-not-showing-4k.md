@@ -34,7 +34,7 @@ A 4K picture passes through six links, and every one of them has to support it. 
 | Link | What it needs for 4K | Who says so |
 | --- | --- | --- |
 | The video | A title or stream made in 4K, with the app's quality on Auto or High | Sony, Roku |
-| Internet | 25 Mbps or more for 4K streaming, added up for each screen watching 4K at the same time | Apollo Group TV Canada [FAQ](/faq/) |
+| Internet | 25 Mbps or more for 4K streaming, added up for each screen watching 4K at the same time | Apollo Group TV Canada [FAQ](/faq/); adding per screen: our [internet speed guide](/guides/internet-speed-for-streaming/) |
 | Streaming device | A model that supports 4K, with its resolution on Auto or 4K | Amazon, Roku |
 | HDMI cable | A Premium High Speed HDMI cable (or an Ultra High Speed one) | Roku, Sony, Apple |
 | Soundbar or receiver | HDCP 2.2 and 4K pass-through on the input you use | Amazon, Roku |
@@ -124,7 +124,7 @@ Check these in turn:
 
 1. **Is the video itself in 4K?** Roku points out that only certain shows are in 4K and HDR, even on a service that supports 4K, and Sony's first step is to make sure what you selected is actually streaming in 4K. Apollo Group TV Canada lists HD and 4K streaming; if one particular channel or title never looks sharper than HD while others do, the source is the likely cause, not your TV. Write to support@apollogrouptv.ca with the channel or title, the time, your device and what you see.
 2. **Is the app's quality setting on Auto or High?** Sony notes that some apps let you preset a resolution and that a lower setting caps the picture. Leave it on Auto or the highest option.
-3. **Is your speed high enough in the evening?** Apollo Group TV Canada's FAQ lists 25 Mbps or more for 4K streaming; add that up for each screen watching 4K at the same time (see our [internet speed guide](/guides/internet-speed-for-streaming/)). Amazon's Fire TV help lists at least 15 Mbps for 4K on its devices. Test on the TV or on a phone held next to it; our guide to [internet speed for HD and 4K](/guides/internet-speed-for-streaming/) shows how to add up several screens.
+3. **Is your speed high enough in the evening?** Apollo Group TV Canada's FAQ lists 25 Mbps or more for 4K streaming; add that up for each screen watching 4K at the same time (see our [internet speed guide](/guides/internet-speed-for-streaming/)). Amazon's Fire TV help lists at least 15 Mbps for 4K on its devices. Test on the TV or on a phone held next to it.
 4. **Is the Wi-Fi the bottleneck?** Amazon suggests moving the Fire TV closer to the router or using a wired connection with an Ethernet adapter, and Apple suggests making sure an Apple TV is on the 5 GHz or 6 GHz band. See [Wi-Fi or Ethernet for streaming](/guides/wifi-vs-ethernet/) for when a cable is worth it.
 5. **Restart the router.** Sony suggests unplugging the modem or router for at least one minute, then letting it reconnect.
 
