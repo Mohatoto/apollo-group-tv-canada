@@ -126,7 +126,7 @@ It is enough for two HD streams with a little room. For three or more screens, o
 
 ### Do I need 4K speeds if my TV is 4K?
 
-Only if you want to watch in 4K. A 4K TV plays HD streams normally, so you can start in HD and move up once you know your connection holds 25 Mbps or more in the evening.
+Only if you want to watch in 4K. A 4K TV plays HD streams normally, so you can start in HD and move up once you know your connection holds 25 Mbps or more in the evening. If your speed is enough but the picture still is not 4K, the cause is usually the HDMI port, cable or a device in between: see [TV not showing 4K](/guides/tv-not-showing-4k/).
 
 ### Is a speed test on my phone accurate for the TV?
 

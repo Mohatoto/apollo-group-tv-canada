@@ -11,4 +11,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [x] 2026-12-09 TV Sound Out of Sync? How to Fix Audio Delay (/guides/tv-sound-out-of-sync/). SimoLife ORDER-20261209, reviewed and merged 2026-12-09. No existing guide covers audio sync; overlap with tv-app-slow-or-crashing and fix-buffering checked. Brief: seo/briefs/tv-sound-out-of-sync.md.
 
+- [ ] 2026-12-11 TV Not Showing 4K? How to Fix It, Step by Step (/guides/tv-not-showing-4k/). SimoLife ORDER-20261211, drafted on branch simolife/order-20261211-tv-not-showing-4k, awaiting independent review. Overlap with smart-tv-vs-streaming-stick, internet-speed-for-streaming and fix-buffering checked. Brief: seo/briefs/tv-not-showing-4k.md.
+
 ## Candidates (check that no page already serves them before writing)

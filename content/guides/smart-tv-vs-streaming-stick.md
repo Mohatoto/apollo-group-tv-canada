@@ -128,7 +128,7 @@ If you are thinking of buying a streaming stick or box for Apollo Group TV Canad
 <h2 id="mistakes">What are the most common mistakes?</h2>
 
 - **Buying a stick to fix weak Wi-Fi.** If the speed test is poor where the TV sits, a stick on the same Wi-Fi gets the same weak signal. Fix the connection first.
-- **Expecting a sharper picture.** A 4K stick on a 1080p TV still shows 1080p.
+- **Expecting a sharper picture.** A 4K stick on a 1080p TV still shows 1080p. And on a 4K TV, the stick only shows 4K when the HDMI port, cable and settings allow it; see [TV not showing 4K](/guides/tv-not-showing-4k/).
 - **Not checking the update period.** A TV that is out of support may lose apps later, even if it works today.
 - **Forgetting the network port.** If you planned to use a cable, check that the stick or box has a port, or that the maker sells a compatible adapter.
 - **Powering the stick from a weak USB port.** Our own advice, not from the sources: if a stick restarts by itself, try the power adapter that came in its box instead of the TV's USB port.

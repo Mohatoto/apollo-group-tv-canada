@@ -6,7 +6,14 @@
     <atom:link href="https://www.apollogrouptv.ca/feed.xml" rel="self" type="application/rss+xml" />
     <description>Plain-language guides from Apollo Group TV Canada on IPTV, internet speed, buffering, data use, plans, devices and paying by Interac e-Transfer.</description>
     <language>en-ca</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>TV Not Showing 4K? How to Fix It, Step by Step</title>
+      <link>https://www.apollogrouptv.ca/guides/tv-not-showing-4k/</link>
+      <guid isPermaLink="true">https://www.apollogrouptv.ca/guides/tv-not-showing-4k/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <description>4K TV but an HD picture? Check the video, your speed, the device, the HDMI cable, the TV input and any soundbar in between, in the fastest order.</description>
+    </item>
     <item>
       <title>TV Sound Out of Sync? Fix It on Samsung, LG, Sony, Roku</title>
       <link>https://www.apollogrouptv.ca/guides/tv-sound-out-of-sync/</link>

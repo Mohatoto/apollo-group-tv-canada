@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="60" y="80" font-size="40" font-weight="700" fill="#f1f5f9">The 4K chain: every link has to support it</text>
+<text x="60" y="118" font-size="19" fill="#9ca3af">If one link only handles HD, the whole picture drops to HD (720p or 1080p).</text>
+<rect x="60" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="90" cy="224" r="17" fill="#22d3ee"/><text x="90" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">1</text>
+<text x="76" y="282" font-size="20" font-weight="700" fill="#f1f5f9">The video</text>
+<text x="76" y="355" font-size="15" fill="#cbd5e1">Made in 4K;</text>
+<text x="76" y="379" font-size="15" fill="#cbd5e1">app quality on</text>
+<text x="76" y="403" font-size="15" fill="#cbd5e1">Auto or High</text>
+<path d="M227 315.0 l14 0" stroke="#64748b" stroke-width="3"/><path d="M239 308.0 l8 7 l-8 7z" fill="#64748b"/>
+<rect x="246" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="276" cy="224" r="17" fill="#22d3ee"/><text x="276" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">2</text>
+<text x="262" y="282" font-size="20" font-weight="700" fill="#f1f5f9">Internet</text>
+<text x="262" y="355" font-size="15" fill="#cbd5e1">25 Mbps or more</text>
+<text x="262" y="379" font-size="15" fill="#cbd5e1">per 4K stream</text>
+<text x="262" y="403" font-size="15" fill="#cbd5e1">(Apollo FAQ)</text>
+<path d="M413 315.0 l14 0" stroke="#64748b" stroke-width="3"/><path d="M425 308.0 l8 7 l-8 7z" fill="#64748b"/>
+<rect x="432" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="462" cy="224" r="17" fill="#22d3ee"/><text x="462" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">3</text>
+<text x="448" y="282" font-size="20" font-weight="700" fill="#f1f5f9">Streaming</text>
+<text x="448" y="306" font-size="20" font-weight="700" fill="#f1f5f9">device</text>
+<text x="448" y="355" font-size="15" fill="#cbd5e1">4K-capable model;</text>
+<text x="448" y="379" font-size="15" fill="#cbd5e1">resolution on Auto</text>
+<text x="448" y="403" font-size="15" fill="#cbd5e1">or 4K</text>
+<path d="M599 315.0 l14 0" stroke="#64748b" stroke-width="3"/><path d="M611 308.0 l8 7 l-8 7z" fill="#64748b"/>
+<rect x="618" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="648" cy="224" r="17" fill="#22d3ee"/><text x="648" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">4</text>
+<text x="634" y="282" font-size="20" font-weight="700" fill="#f1f5f9">HDMI cable</text>
+<text x="634" y="355" font-size="15" fill="#cbd5e1">Premium High</text>
+<text x="634" y="379" font-size="15" fill="#cbd5e1">Speed (18 Gbps</text>
+<text x="634" y="403" font-size="15" fill="#cbd5e1">tested) or better</text>
+<path d="M785 315.0 l14 0" stroke="#64748b" stroke-width="3"/><path d="M797 308.0 l8 7 l-8 7z" fill="#64748b"/>
+<rect x="804" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="8 6"/>
+<circle cx="834" cy="224" r="17" fill="#fbbf24"/><text x="834" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">5</text>
+<text x="820" y="282" font-size="20" font-weight="700" fill="#f1f5f9">Soundbar /</text>
+<text x="820" y="306" font-size="20" font-weight="700" fill="#f1f5f9">receiver</text>
+<text x="820" y="355" font-size="15" fill="#cbd5e1">Only if between:</text>
+<text x="820" y="379" font-size="15" fill="#cbd5e1">HDCP 2.2 and</text>
+<text x="820" y="403" font-size="15" fill="#cbd5e1">4K pass-through</text>
+<path d="M971 315.0 l14 0" stroke="#64748b" stroke-width="3"/><path d="M983 308.0 l8 7 l-8 7z" fill="#64748b"/>
+<rect x="990" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="1020" cy="224" r="17" fill="#22d3ee"/><text x="1020" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">6</text>
+<text x="1006" y="282" font-size="20" font-weight="700" fill="#f1f5f9">TV HDMI</text>
+<text x="1006" y="306" font-size="20" font-weight="700" fill="#f1f5f9">input</text>
+<text x="1006" y="355" font-size="15" fill="#cbd5e1">HDCP 2.2 port;</text>
+<text x="1006" y="379" font-size="15" fill="#cbd5e1">4K or Enhanced</text>
+<text x="1006" y="403" font-size="15" fill="#cbd5e1">setting on</text>
+<rect x="60" y="480" width="1080" height="120" rx="16" fill="#111827"/>
+<text x="88" y="522" font-size="19" font-weight="700" fill="#f1f5f9">Quick test: plug the streaming device straight into the TV with a Premium High Speed cable.</text>
+<text x="88" y="556" font-size="17" fill="#cbd5e1">4K appears → the soundbar, receiver, switch or old cable was the weak link.  Still HD → check the TV input,</text>
+<text x="88" y="582" font-size="17" fill="#cbd5e1">its 4K setting and the device resolution, then the video itself and your speed.</text>
+<text x="60" y="640" font-size="14" fill="#6b7280">Apollo Group TV Canada. Sources: Roku, Amazon Fire TV, Apple, Sony, Samsung and LG help pages; HDMI Licensing Administrator.</text>
+</svg>
