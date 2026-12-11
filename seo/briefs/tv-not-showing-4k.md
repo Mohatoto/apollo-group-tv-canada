@@ -7,7 +7,7 @@
 
 ## Results read (web-search tool link lists, 2026-12-11; not a Google SERP, positions not reported, no volumes claimed)
 Queries: "why is my TV not streaming in 4K"; "4K not working HDMI HDCP 2.2 port streaming device checklist".
-Opened (via Cloudflare Browser Rendering, the shell proxy blocks these hosts): Amazon Fire TV help (GCKWRQF6VWJYXQ3X, G201859000), Roku Support Canada (230317588, set-up-your-player-for-hdr), Sony Canada (00280274, 00131724, 00245141 -> 00245830, 00141961 -> 00142322), Apple Support CA (102339, published 2026-11-12), Samsung CA HDR page (2026-09-01), LG UK help library (CT00008333, 2025-05-27), HDMI LA Premium Cable page.
+Opened (via Cloudflare Browser Rendering, the shell proxy blocks these hosts): Amazon Fire TV help on amazon.ca (GCKWRQF6VWJYXQ3X, G201859000), Apple tvOS guide atvb553e7afe, HDMI LA Ultra HDMI cables page (review round 1 fixes), Roku Support Canada (230317588, set-up-your-player-for-hdr), Sony Canada (00280274, 00131724, 00245141 -> 00245830, 00141961 -> 00142322), Apple Support CA (102339, published 2026-11-12), Samsung CA HDR page (2026-09-01), LG UK help library (CT00008333, 2025-05-27), HDMI LA Premium Cable page.
 Also seen, not read: Sony receiver pass-through (00171719), Sound & Vision "Not 4K" warning column, Xfinity forum, Roku Dolby Vision (360058128614), Intel community thread.
 
 What they answer: each maker covers only its own device (Amazon: diagnostics tool; Roku: HDCP 2.2 chain; Sony: app decides resolution; Apple: ports/cable/receiver).

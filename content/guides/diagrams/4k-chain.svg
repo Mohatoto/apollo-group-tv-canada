@@ -13,7 +13,7 @@
 <circle cx="276" cy="224" r="17" fill="#22d3ee"/><text x="276" y="231" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">2</text>
 <text x="262" y="282" font-size="20" font-weight="700" fill="#f1f5f9">Internet</text>
 <text x="262" y="355" font-size="15" fill="#cbd5e1">25 Mbps or more</text>
-<text x="262" y="379" font-size="15" fill="#cbd5e1">per 4K stream</text>
+<text x="262" y="379" font-size="15" fill="#cbd5e1">for 4K streaming</text>
 <text x="262" y="403" font-size="15" fill="#cbd5e1">(Apollo FAQ)</text>
 <path d="M413 315.0 l14 0" stroke="#64748b" stroke-width="3"/><path d="M425 308.0 l8 7 l-8 7z" fill="#64748b"/>
 <rect x="432" y="190" width="164" height="250" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>

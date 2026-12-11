@@ -29,12 +29,12 @@ This guide gives that check for each common device, the HDMI port and picture se
 
 A 4K picture passes through six links, and every one of them has to support it. Roku puts it plainly: if even one device in the HDMI chain does not support HDCP 2.2, the copy-protection standard used for 4K video, the movie or show can only be viewed in a lower resolution, such as 720p or 1080p.
 
-<figure><img src="/guides/tv-not-showing-4k/4k-chain.webp" width="1200" height="675" alt="Diagram of the six links of a 4K picture: the video made in 4K with app quality on Auto or High; internet of 25 Mbps or more per 4K stream; a 4K-capable streaming device set to Auto or 4K; a Premium High Speed HDMI cable; a soundbar or receiver with HDCP 2.2 and 4K pass-through if one is in between; and a TV HDMI input with HDCP 2.2 and its 4K or Enhanced setting on" loading="lazy" decoding="async"><figcaption>If any one link only handles HD, the whole picture drops to HD. Original diagram by Apollo Group TV Canada, based on the maker help pages listed in the sources.</figcaption></figure>
+<figure><img src="/guides/tv-not-showing-4k/4k-chain.webp" width="1200" height="675" alt="Diagram of the six links of a 4K picture: the video made in 4K with app quality on Auto or High; internet of 25 Mbps or more for 4K streaming; a 4K-capable streaming device set to Auto or 4K; a Premium High Speed HDMI cable; a soundbar or receiver with HDCP 2.2 and 4K pass-through if one is in between; and a TV HDMI input with HDCP 2.2 and its 4K or Enhanced setting on" loading="lazy" decoding="async"><figcaption>If any one link only handles HD, the whole picture drops to HD. Original diagram by Apollo Group TV Canada, based on the maker help pages listed in the sources.</figcaption></figure>
 
 | Link | What it needs for 4K | Who says so |
 | --- | --- | --- |
 | The video | A title or stream made in 4K, with the app's quality on Auto or High | Sony, Roku |
-| Internet | 25 Mbps or more per 4K stream for Apollo Group TV Canada | Apollo Group TV Canada [FAQ](/faq/) |
+| Internet | 25 Mbps or more for 4K streaming, added up for each screen watching 4K at the same time | Apollo Group TV Canada [FAQ](/faq/) |
 | Streaming device | A model that supports 4K, with its resolution on Auto or 4K | Amazon, Roku |
 | HDMI cable | A Premium High Speed HDMI cable (or an Ultra High Speed one) | Roku, Sony, Apple |
 | Soundbar or receiver | HDCP 2.2 and 4K pass-through on the input you use | Amazon, Roku |
@@ -63,9 +63,9 @@ Each platform reports it differently. These are the checks each maker publishes;
 | Device | Where to check | What it tells you |
 | --- | --- | --- |
 | Fire TV | Settings › Display & Sounds › Audio/Video Diagnostics (not on all Fire TV devices) | The maximum resolution, refresh rate, HDR and Dolby Vision your TV and devices support |
-| Fire TV | Settings › Display & Sounds › Display › Video Resolution, set to Auto | A notification appears if HDCP 2.2 is not detected on the HDMI connection |
+| Fire TV | Settings › Display & Audio (or Display & Sounds) › Display › Video Resolution, set to Auto | A notification appears if HDCP 2.2 is not detected on the HDMI connection |
 | Roku | Settings › Display type | A message appears if you choose a 4K setting and HDCP 2.2 is not detected; an "HDCP Error Detected" message can also appear when you play 4K |
-| Apple TV 4K | Settings › Video and Audio › Format | The format in use: 4K Dolby Vision, 4K HDR10+, 4K HDR or 4K SDR |
+| Apple TV 4K | Settings › Video and Audio › Format | The resolution, frame rate and dynamic range in use (for example 4K SDR, 4K HDR or 4K Dolby Vision) |
 | Apple TV 4K | Settings › Video and Audio › Check HDMI Connection | A 2-minute test of the HDMI cable connection to a 4K TV |
 | Sony TV apps | Some apps show live picture information; Sony gives the Display button in the Netflix app (not on 2022 models) as an example | The resolution of what is playing now |
 
@@ -81,13 +81,13 @@ Two things trip up most 4K TVs: the device is in a port that does not carry 4K w
 
 | TV | Setting name | Where the maker says to find it |
 | --- | --- | --- |
-| Samsung (2022 and newer) | Input Signal Plus, turned on for the port your device uses | Settings › All Settings › Connection › External Device Manager |
-| LG (webOS 6.0, 2022 models) | HDMI Deep Color, set to 4K | Settings › General › Devices › HDMI Settings |
-| LG (older webOS models) | HDMI ULTRA HD Deep Color, set to On | The TV's picture or general settings (varies by model) |
+| Samsung (2022 and newer) | Input Signal Plus, turned on for the port your device uses (Samsung describes it for HDR from connected devices) | Settings › All Settings › Connection › External Device Manager |
+| LG (webOS 6.0, 2022 models) | HDMI Deep Color, set to 4K | Settings › All Settings (⋮) › General › Devices › HDMI Settings |
+| LG (older webOS models) | HDMI ULTRA HD Deep Color, set to On | Not given on LG's page; see the TV manual |
 | Sony Google TV and Android TV | HDMI signal format, set to Enhanced format (exact wording varies by model) | Settings › External inputs (in the TV category) › HDMI signal format |
 | Other makers | Look for Ultra, Deep or Enhanced in the HDMI or picture settings | The TV manual |
 
-Change the setting only for the port your streaming device is in. LG warns that if a connected device does not support the enhanced mode, it may not work properly; if the picture disappears or flickers after the change, turn the setting off again for that port. Sony adds that for its Enhanced format you need a Premium High Speed HDMI cable that supports 18 Gbps.
+Change the setting only for the port your streaming device is in. LG warns that if a connected device does not support the enhanced mode, it may not work properly; if the device stops working properly after the change, turn the setting off again for that port. Sony adds that for its Enhanced format you need a Premium High Speed HDMI cable that supports 18 Gbps.
 
 One more check on the TV itself: make sure its software is up to date, which Roku lists among its fixes. On models older than those in the table, the setting may have another name; the TV's manual lists it.
 
@@ -98,9 +98,9 @@ A cable that works perfectly for HD can still fail at 4K. Sony's error page for 
 | Cable label | What it means for 4K | Source |
 | --- | --- | --- |
 | Premium High Speed HDMI Cable | Tested to support the full 18 Gbps bandwidth, for 4K products that may include 4K at 60 Hz and HDR; certified cables carry an anti-counterfeiting label with a QR code you can scan | HDMI Licensing Administrator |
-| Ultra High Speed HDMI Cable (HDMI 2.1) | Apple recommends HDMI 2.1 cables with the "Compatible Dolby Vision" mark for its Apple TV 4K | Apple |
+| Ultra High Speed HDMI Cable | Introduced with HDMI 2.1, up to 48 Gbps; the name is on the certification label and the cable jacket. Apple recommends HDMI 2.1 cables with the "Compatible Dolby Vision" mark for Apple TV 4K | HDMI Licensing Administrator, Apple |
 | High Speed HDMI Cable | Sony says it can carry 4K without the Enhanced format, such as 4K 30p video from a camera; Sony's 4K 50p/60p Enhanced format needs a Premium High Speed cable | Sony |
-| No label | Unknown; replace it before you change anything else | Our advice |
+| No label | Unknown; test by swapping in a labelled Premium High Speed or Ultra High Speed cable (step 6 of the [check order](#order)) | Our advice |
 
 The quickest cable test costs nothing: swap the cable for another one you know is Premium High Speed or Ultra High Speed, and try a different HDMI input. Sony suggests both. If you use a streaming stick that plugs straight into the TV, there is no cable to replace: Roku lists a Premium High Speed cable as a requirement except for its Streaming Stick, which plugs directly into the TV.
 
@@ -124,7 +124,7 @@ Check these in turn:
 
 1. **Is the video itself in 4K?** Roku points out that only certain shows are in 4K and HDR, even on a service that supports 4K, and Sony's first step is to make sure what you selected is actually streaming in 4K. Apollo Group TV Canada lists HD and 4K streaming; if one particular channel or title never looks sharper than HD while others do, the source is the likely cause, not your TV. Write to support@apollogrouptv.ca with the channel or title, the time, your device and what you see.
 2. **Is the app's quality setting on Auto or High?** Sony notes that some apps let you preset a resolution and that a lower setting caps the picture. Leave it on Auto or the highest option.
-3. **Is your speed high enough in the evening?** Apollo Group TV Canada's FAQ lists 25 Mbps or more for 4K streaming, for each 4K screen. Amazon's Fire TV help lists at least 15 Mbps for 4K on its devices. Test on the TV or on a phone held next to it; our guide to [internet speed for HD and 4K](/guides/internet-speed-for-streaming/) shows how to add up several screens.
+3. **Is your speed high enough in the evening?** Apollo Group TV Canada's FAQ lists 25 Mbps or more for 4K streaming; add that up for each screen watching 4K at the same time (see our [internet speed guide](/guides/internet-speed-for-streaming/)). Amazon's Fire TV help lists at least 15 Mbps for 4K on its devices. Test on the TV or on a phone held next to it; our guide to [internet speed for HD and 4K](/guides/internet-speed-for-streaming/) shows how to add up several screens.
 4. **Is the Wi-Fi the bottleneck?** Amazon suggests moving the Fire TV closer to the router or using a wired connection with an Ethernet adapter, and Apple suggests making sure an Apple TV is on the 5 GHz or 6 GHz band. See [Wi-Fi or Ethernet for streaming](/guides/wifi-vs-ethernet/) for when a cable is worth it.
 5. **Restart the router.** Sony suggests unplugging the modem or router for at least one minute, then letting it reconnect.
 
@@ -134,7 +134,7 @@ This order goes from the free, two-minute checks to the ones that cost money, an
 
 1. Play a title you know is in 4K, with the app's quality on Auto or High.
 2. Run your device's own check: Audio/Video Diagnostics on Fire TV, Display type on Roku, Format and Check HDMI Connection on Apple TV 4K.
-3. If 4K is detected, test your speed on the TV in the evening and compare it with 25 Mbps per 4K stream.
+3. If 4K is detected, test your speed on the TV in the evening and compare it with 25 Mbps for each screen watching 4K.
 4. If 4K is not detected, move the streaming device to an HDMI port labelled HDCP 2.2, UHD or 4K.
 5. Turn on that port's 4K or enhanced setting: Input Signal Plus (Samsung), HDMI Deep Color (LG) or HDMI signal format › Enhanced format (Sony).
 6. Swap the HDMI cable for a Premium High Speed or Ultra High Speed one.
@@ -152,7 +152,7 @@ Usually because one link between the video and the screen does not support 4K. C
 
 ### Do I need a special HDMI cable for 4K?
 
-For 4K at 60 Hz with HDR, use a Premium High Speed HDMI Cable, which is tested for 18 Gbps, or an Ultra High Speed HDMI Cable. Roku and Sony both name Premium High Speed cables for 4K, and Apple recommends HDMI 2.1 cables for its Apple TV 4K. A cable with no label is the first thing to replace.
+For 4K at 60 Hz with HDR, use a Premium High Speed HDMI Cable, which is tested for 18 Gbps, or an Ultra High Speed HDMI Cable. Roku and Sony both name Premium High Speed cables for 4K, and Apple recommends HDMI 2.1 cables for its Apple TV 4K. A cable with no label is worth swapping out as a test.
 
 ### What is HDCP 2.2 and how do I know if my TV has it?
 
@@ -170,11 +170,11 @@ Amazon says a Fire TV sometimes streams at 1080p 60 Hz for smoother playback on 
 
 Opened and read on 2026-12-11.
 
-- Amazon Fire TV help: [4K Ultra HD Not Working on Fire TV Devices](https://digprjsurvey.amazon.com/csad/help/node/GCKWRQF6VWJYXQ3X) and [Watch Video in 4K Ultra HD on Your Fire TV Device](https://digprjsurvey.amazon.com/csad/help/node/G201859000) (Amazon's help pages, read through its help mirror because amazon.com blocks automated reading)
+- Amazon Fire TV help: [4K Ultra HD Not Working on Fire TV Devices](https://www.amazon.ca/gp/help/customer/display.html?nodeId=GCKWRQF6VWJYXQ3X) and [Watch Video in 4K Ultra HD on Your Fire TV Device](https://www.amazon.ca/gp/help/customer/display.html?nodeId=G201859000)
 - Roku Support Canada: [Why is HDCP 2.2 important to playing 4K content?](https://support.roku.com/en-ca/article/230317588) and [Set up your Roku streaming player for 4K HDR](https://support.roku.com/en-ca/article/set-up-your-player-for-hdr)
-- Apple Support (Canada): [About 4K, HDR, HDR10+, and Dolby Vision on your Apple TV 4K](https://support.apple.com/en-ca/102339) (published November 12, 2026)
-- Sony Canada: [TV image quality is not 4K when streaming](https://www.sony.ca/en/electronics/support/articles/00280274) (article 00280274), [Error: Your TV's HDMI port is not compatible with your 4K Media Player](https://www.sony.ca/en/electronics/support/televisions-projectors/articles/00131724) (article 00131724), [4K HDR: Experience high quality picture with your 4K TV](https://www.sony.ca/en/electronics/support/articles/00245141) (article 00245830) and [How can I watch 4K and HDR content from an HDMI device connected to my Android TV or Google TV?](https://www.sony.ca/en/electronics/support/articles/00141961) (article 00142322)
+- Apple Support (Canada): [About 4K, HDR, HDR10+, and Dolby Vision on your Apple TV 4K](https://support.apple.com/en-ca/102339) (published November 12, 2026) and [Change video settings on Apple TV 4K](https://support.apple.com/en-ca/guide/tv/atvb553e7afe/tvos)
+- Sony Canada: [TV image quality is not 4K when streaming](https://www.sony.ca/en/electronics/support/articles/00280274) (article 00280274), [Error: Your TV's HDMI port is not compatible with your 4K Media Player](https://www.sony.ca/en/electronics/support/televisions-projectors/articles/00131724) (article 00131724), [4K HDR: Experience high quality picture with your 4K TV](https://www.sony.ca/en/electronics/support/articles/00245141) (shown as article 00245830) and [How can I watch 4K and HDR content from an HDMI device connected to my Android TV or Google TV?](https://www.sony.ca/en/electronics/support/articles/00141961) (shown as article 00142322)
 - Samsung Canada: [Understanding HDR technology for Samsung TVs](https://www.samsung.com/ca/support/tv-audio-video/hdr-technology-for-samsung-tvs/)
 - LG UK: [LG webOS TV – HDMI Ultra HD deep color](https://www.lg.com/uk/support/product-support/troubleshoot/help-library/cs-CT00008333-20154509119838/) (May 27, 2025)
-- HDMI Licensing Administrator: [Premium HDMI Cable Certification Program](https://www.hdmi.org/spec/premiumcable)
+- HDMI Licensing Administrator: [Premium HDMI Cable Certification Program](https://www.hdmi.org/spec/premiumcable) and [Ultra HDMI cables](https://www.hdmi.org/spec21sub/ultrahighspeedcable)
 - Apollo Group TV Canada: [FAQ](/faq/) (speed for HD and 4K) and the [home page](/) (HD and 4K streaming)
