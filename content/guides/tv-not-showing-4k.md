@@ -29,7 +29,7 @@ This guide gives that check for each common device, the HDMI port and picture se
 
 A 4K picture passes through six links, and every one of them has to support it. Roku puts it plainly: if even one device in the HDMI chain does not support HDCP 2.2, the copy-protection standard used for 4K video, the movie or show can only be viewed in a lower resolution, such as 720p or 1080p.
 
-<figure><img src="/guides/tv-not-showing-4k/4k-chain.webp" width="1200" height="675" alt="Diagram of the six links of a 4K picture: the video made in 4K with app quality on Auto or High; internet of 25 Mbps or more for 4K streaming; a 4K-capable streaming device set to Auto or 4K; a Premium High Speed HDMI cable; a soundbar or receiver with HDCP 2.2 and 4K pass-through if one is in between; and a TV HDMI input with HDCP 2.2 and its 4K or Enhanced setting on" loading="lazy" decoding="async"><figcaption>If any one link only handles HD, the whole picture drops to HD. Original diagram by Apollo Group TV Canada, based on the maker help pages listed in the sources.</figcaption></figure>
+<figure><img src="/guides/tv-not-showing-4k/4k-chain.webp" width="1200" height="675" alt="Diagram of the six links of a 4K picture: the video made in 4K with app quality on Auto or High; internet of at least 15 Mbps for 4K apps (Apollo Group TV Canada recommends 25 Mbps or more); a 4K-capable streaming device set to Auto or 4K; a Premium High Speed HDMI cable; a soundbar or receiver with HDCP 2.2 and 4K pass-through if one is in between; and a TV HDMI input with HDCP 2.2 and its 4K or Enhanced setting on" loading="lazy" decoding="async"><figcaption>If any one link only handles HD, the whole picture drops to HD. Original diagram by Apollo Group TV Canada, based on the maker help pages listed in the sources.</figcaption></figure>
 
 | Link | What it needs for 4K | Who says so |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ Two things trip up most 4K TVs: the device is in a port that does not carry 4K w
 | TV | Setting name | Where the maker says to find it |
 | --- | --- | --- |
 | Samsung (2022 and newer) | Input Signal Plus, turned on for the port your device uses (Samsung describes it for HDR from connected devices) | Settings › All Settings › Connection › External Device Manager |
-| LG (webOS 6.0 and later, 2021 to 2025 models; LG's Deep Color page labels this "webOS6.0 models (2022)") | HDMI Deep Color, set to 4K | Settings › All Settings (⋮) › General › Devices › HDMI Settings |
+| LG (webOS 6.0 and later, 2021 to 2025 models; LG's Deep Color page labels this "webOS6.0 (2022)") | HDMI Deep Color, set to 4K | Settings › All Settings (⋮) › General › Devices › HDMI Settings |
 | LG (older webOS models) | HDMI ULTRA HD Deep Color, set to On | Not given on LG's page; see the TV manual |
 | Sony Google TV and Android TV | HDMI signal format, set to Enhanced format (exact wording varies by model) | Settings › External inputs (in the TV category) › HDMI signal format |
 | Other makers | Look for Ultra, Deep or Enhanced in the HDMI or picture settings | The TV manual |
