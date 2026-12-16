@@ -76,6 +76,7 @@ Your login details are what let a device use one of your five places, so treat t
 - **Sign in yourself** on the household's devices rather than writing the details on paper by the TV.
 - **Remove the app or sign out**, where the device allows it, before you sell or give away a phone, tablet or streaming stick.
 - **If you think someone else is using your account**, write to support@apollogrouptv.ca.
+- **Never type your login into a page reached from a message.** Fake "account on hold" and "payment failed" messages are built to collect login and payment details; our guide to [spotting fake streaming bills and renewal messages](/guides/streaming-subscription-scams/) shows how to check them.
 
 <h2 id="troubleshoot">What if one screen keeps pausing?</h2>
 

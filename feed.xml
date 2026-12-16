@@ -6,7 +6,14 @@
     <atom:link href="https://www.apollogrouptv.ca/feed.xml" rel="self" type="application/rss+xml" />
     <description>Plain-language guides from Apollo Group TV Canada on IPTV, internet speed, buffering, data use, plans, devices and paying by Interac e-Transfer.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Fake Streaming Bill or Renewal Text? How to Spot a Scam</title>
+      <link>https://www.apollogrouptv.ca/guides/streaming-subscription-scams/</link>
+      <guid isPermaLink="true">https://www.apollogrouptv.ca/guides/streaming-subscription-scams/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A payment failed or account on hold message about your streaming plan? How to tell if it is fake, check it safely, and what to do if you clicked or paid.</description>
+    </item>
     <item>
       <title>TV Not Showing 4K? How to Fix It, Step by Step</title>
       <link>https://www.apollogrouptv.ca/guides/tv-not-showing-4k/</link>
