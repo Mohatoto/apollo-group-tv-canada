@@ -114,7 +114,7 @@ Because a refund is something you request under this policy, not something your 
 | You sent the wrong amount | Write to support@apollogrouptv.ca with the date, amount and plan. If the transfer has not been deposited yet, your bank may also let you cancel it from online banking. |
 | You have not received your login details | Check your spam folder first, then write to support with the date and amount of your transfer. |
 | You received payment instructions you did not ask for | Do not send money. Only use instructions sent in reply to your own order. |
-| You received a suspicious "e-Transfer" email | Do not click links in it. Contact your bank directly, and report fraud to the Canadian Anti-Fraud Centre, as Interac's fraud tips advise. |
+| You received a suspicious "e-Transfer" email | Do not click links in it. Contact your bank directly, and report fraud to the Canadian Anti-Fraud Centre, as Interac's fraud tips advise. For fake bills, renewal notices and "account on hold" messages, see [how to spot a streaming subscription scam](/guides/streaming-subscription-scams/). |
 
 ## Frequently asked questions
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="60" y="76" font-size="38" font-weight="700" fill="#f1f5f9">A bill, renewal or "account on hold" message?</text>
+<text x="60" y="114" font-size="19" fill="#9ca3af">Three checks before you click, reply or pay. Box 2 lists signs from the Government of Canada.</text>
+<rect x="60" y="160" width="340" height="300" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="94" cy="196" r="18" fill="#22d3ee"/><text x="94" y="203" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">1</text>
+<text x="124" y="204" font-size="22" font-weight="700" fill="#f1f5f9">Did you start this?</text>
+<text x="80" y="250" font-size="16" fill="#cbd5e1">Do you have this subscription,</text>
+<text x="80" y="275" font-size="16" fill="#cbd5e1">and does it bill you this way?</text>
+<text x="80" y="300" font-size="16" fill="#cbd5e1">An Apollo plan does not renew</text>
+<text x="80" y="325" font-size="16" fill="#cbd5e1">by itself and is paid only by</text>
+<text x="80" y="350" font-size="16" fill="#cbd5e1">Interac e-Transfer after you</text>
+<text x="80" y="375" font-size="16" fill="#cbd5e1">order.</text>
+<text x="80" y="430" font-size="16" font-weight="700" fill="#fbbf24">No: treat it as fake.</text>
+<path d="M402 310 l16 0" stroke="#64748b" stroke-width="3"/><path d="M416 302 l10 8 l-10 8z" fill="#64748b"/>
+<rect x="430" y="160" width="340" height="300" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="464" cy="196" r="18" fill="#22d3ee"/><text x="464" y="203" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">2</text>
+<text x="494" y="204" font-size="22" font-weight="700" fill="#f1f5f9">Does it push you?</text>
+<text x="450" y="250" font-size="16" fill="#cbd5e1">Pay now, or a threat</text>
+<text x="450" y="275" font-size="16" fill="#cbd5e1">A link to click</text>
+<text x="450" y="300" font-size="16" fill="#cbd5e1">Asks for personal or</text>
+<text x="450" y="325" font-size="16" fill="#cbd5e1">  banking information</text>
+<text x="450" y="350" font-size="16" fill="#cbd5e1">Gift cards or crypto</text>
+<text x="450" y="375" font-size="16" fill="#cbd5e1">A "refund" you must pay for</text>
+<text x="450" y="430" font-size="16" font-weight="700" fill="#fbbf24">Any one: stop.</text>
+<path d="M772 310 l16 0" stroke="#64748b" stroke-width="3"/><path d="M786 302 l10 8 l-10 8z" fill="#64748b"/>
+<rect x="800" y="160" width="340" height="300" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="834" cy="196" r="18" fill="#22d3ee"/><text x="834" y="203" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">3</text>
+<text x="864" y="204" font-size="22" font-weight="700" fill="#f1f5f9">Check it yourself</text>
+<text x="820" y="250" font-size="16" fill="#cbd5e1">Open the app, or type the</text>
+<text x="820" y="275" font-size="16" fill="#cbd5e1">site's address yourself.</text>
+<text x="820" y="300" font-size="16" fill="#cbd5e1">Contact the company with</text>
+<text x="820" y="325" font-size="16" fill="#cbd5e1">details you already have,</text>
+<text x="820" y="350" font-size="16" fill="#cbd5e1">never the link, number or</text>
+<text x="820" y="375" font-size="16" fill="#cbd5e1">address in the message.</text>
+<text x="820" y="430" font-size="16" font-weight="700" fill="#fbbf24">Nothing there: delete it.</text>
+<rect x="60" y="500" width="1080" height="125" rx="16" fill="#1f2937" stroke="#f87171" stroke-width="2.5"/>
+<text x="90" y="540" font-size="21" font-weight="700" fill="#f1f5f9">Already clicked, replied or paid?</text>
+<text x="90" y="575" font-size="17" fill="#cbd5e1">Contact your bank or card issuer right away. Change any password you typed in. Keep a log.</text>
+<text x="90" y="604" font-size="17" fill="#cbd5e1">Report it to the Canadian Anti-Fraud Centre, and forward scam texts to 7726 (SPAM).</text>
+</svg>
