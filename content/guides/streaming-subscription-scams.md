@@ -43,7 +43,7 @@ A fake streaming bill can tick several of these at once. "Your payment failed, u
 | A deadline: "within 24 hours", "today", "final notice" | Pressure so you act before you check |
 | A button or link to "update payment" or "verify account" | The scam itself: the link leads to a copy of a sign-in or payment page |
 | A request for your card number, banking login, password or a one-time code | Someone trying to take over your account or your money |
-| Payment by gift card, cryptocurrency or to a new e-Transfer recipient | Money you are unlikely to get back |
+| Payment by gift card or cryptocurrency | Money you are unlikely to get back |
 | A "refund" you must first pay a fee to receive | A recovery scam |
 | A bill or renewal for a service you never signed up for | Bait to make you click "cancel" or call a number |
 
@@ -51,28 +51,28 @@ One sign on its own is not proof, but a message that both pushes you and hands y
 
 <h2 id="stories">What stories do fake billing messages tell?</h2>
 
-The story changes; the ask does not. The US Federal Trade Commission's consumer guide to phishing lists the stories phishers use, each with the same punchline. They may:
+The story changes; the ask does not. The US Federal Trade Commission's consumer guide to phishing lists stories such as these, each with the same punchline. Phishers may:
 
 - say they've noticed some suspicious activity or log-in attempts (they haven't)
 - claim there's a problem with your account or your payment information (there isn't)
 - say you need to confirm some personal or financial information (you don't)
 - include an invoice you don't recognize (it's fake)
 - want you to click on a link to make a payment (the link has malware)
-- offer a coupon for free stuff
+- offer a coupon for free stuff (it's not real)
 
 The same FTC page shows a sample email made to look like it came from a well-known streaming service. It has a generic greeting, says the account is on hold because of a billing problem, and invites you to click a link to update your payment details. That is the streaming version of the "problem with your payment" story. The same ask can come dressed as a "your plan renews tomorrow, call to cancel" notice or a "you were charged twice, click for your refund" notice. In each one, the next step happens on the scammer's page or phone line, not in your real account.
 
-<figure><img src="/guides/streaming-subscription-scams/scam-message-check.webp" width="1200" height="675" alt="Diagram with three checks for a bill, renewal or account on hold message. One: did you start this, and does the service bill you this way; if not, treat it as fake. Two: does it push you, with a demand to pay now or a threat, a link to click, a request for personal or banking information, gift cards or crypto, or a refund you must pay for; any one means stop. Three: check it yourself by opening the app or typing the address, and contact the company with details you already have. A final box says that if you already clicked, replied or paid, contact your bank right away, change any password you typed in, keep a log, report to the Canadian Anti-Fraud Centre and forward scam texts to 7726" loading="lazy" decoding="async"><figcaption>Three checks before you click, reply or pay. Original diagram by Apollo Group TV Canada, based on the Government of Canada, FCAC and FTC pages listed in the sources.</figcaption></figure>
+<figure><img src="/guides/streaming-subscription-scams/scam-message-check.webp" width="1200" height="675" alt="Diagram with three checks for a bill, renewal or account on hold message. One: did you start this, and does the service bill you this way; if not, treat it as fake. Two: does it push you, with a demand to pay now or a threat, a link to click, a request for personal or banking information, gift cards or crypto, or a refund you must pay for; any one means stop. Three: check it yourself by opening the app or typing the address, and contact the company with details you already have; if nothing is there, report the message, then delete it. A final box says that if you already clicked, replied or paid, contact your bank right away, change any password you typed in, keep a log, report to the Canadian Anti-Fraud Centre and forward scam texts to 7726" loading="lazy" decoding="async"><figcaption>Three checks before you click, reply or pay. Original diagram by Apollo Group TV Canada, based on the Government of Canada, FCAC and FTC pages listed in the sources.</figcaption></figure>
 
 <h2 id="apollo">Could the message be from Apollo Group TV Canada?</h2>
 
-Compare the message with how Apollo Group TV Canada plans actually work. Our [FAQ](/faq/) states each of these points:
+Compare the message with how Apollo Group TV Canada plans actually work. Our [FAQ](/faq/) and [refund policy](/refund-policy/) state these points:
 
 | What the message says | How Apollo plans work |
 | --- | --- |
 | "Your plan renews automatically tomorrow" or "you were charged for a renewal" | Plans do not renew by themselves. The FAQ says you simply renew if you want to continue, with no automatic traps and no forced renewals. |
 | "Your card on file was declined" or "update your card details" | Payment is made by Interac e-Transfer. The FAQ says this website does not collect card details. |
-| "Pay this invoice to keep your access" when you have not ordered | Payment instructions are sent after you place your order by email or through the order form, in reply to that order. |
+| "Pay this invoice to keep your access" when you have not ordered | Payment instructions are sent once you have placed your order by email or through the order form. |
 | "Send a fee to get your refund" | Refunds are requested by writing to support@apollogrouptv.ca within 24 hours of your initial purchase, under the [refund policy](/refund-policy/). The policy does not ask for a fee. |
 
 So a message about an automatic Apollo renewal, a declined card, or a payment you never started does not match how Apollo plans are paid. Do not act on it. If you are unsure, write to support@apollogrouptv.ca from your own email, typing the address yourself, and ask. When you do want to renew, order again from the website and follow the checks in our [ordering and Interac e-Transfer guide](/guides/ordering-and-interac-payment/#checks): use only instructions sent in reply to your own order, and make sure the recipient name your bank shows and the amount match.
@@ -131,7 +131,7 @@ Know what real bills look like, so the fake ones stand out.
 
 - **List your subscriptions.** For each one, note how it bills you (card, e-Transfer, through an app store) and whether it renews by itself. A message that does not fit the list is suspect from the start.
 - **Use the app, not the email.** Make it a habit to check billing only by opening the service yourself.
-- **Use a different password for each service,** and turn on multi-factor authentication where it is offered, as the FTC recommends. The FCAC also advises changing passwords regularly.
+- **Turn on multi-factor authentication where it is offered,** as the FTC recommends. Using a different password for each service also means one stolen password does not open the others. The FCAC also advises changing your passwords regularly.
 - **Keep your phone, computer and streaming device updated.** The FTC recommends setting security software and phone software to update automatically.
 - **Check statements every month.** Small charges you do not recognize are worth a call to your bank.
 - **Never share one-time codes or your banking login.** No real billing problem needs them. For Interac e-Transfers, our [ordering guide](/guides/ordering-and-interac-payment/) explains why the reference number starting with "CA" also stays private.

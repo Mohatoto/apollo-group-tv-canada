@@ -33,7 +33,8 @@
 <text x="820" y="325" font-size="16" fill="#cbd5e1">details you already have,</text>
 <text x="820" y="350" font-size="16" fill="#cbd5e1">never the link, number or</text>
 <text x="820" y="375" font-size="16" fill="#cbd5e1">address in the message.</text>
-<text x="820" y="430" font-size="16" font-weight="700" fill="#fbbf24">Nothing there: delete it.</text>
+<text x="820" y="418" font-size="16" font-weight="700" fill="#fbbf24">Nothing there: report it,</text>
+<text x="820" y="440" font-size="16" font-weight="700" fill="#fbbf24">then delete it.</text>
 <rect x="60" y="500" width="1080" height="125" rx="16" fill="#1f2937" stroke="#f87171" stroke-width="2.5"/>
 <text x="90" y="540" font-size="21" font-weight="700" fill="#f1f5f9">Already clicked, replied or paid?</text>
 <text x="90" y="575" font-size="17" fill="#cbd5e1">Contact your bank or card issuer right away. Change any password you typed in. Keep a log.</text>
