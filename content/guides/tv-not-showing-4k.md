@@ -9,7 +9,7 @@ imageHeight: 675
 ---
 If your TV is not showing 4K, one link in the chain from the video to the screen is holding it back: the video itself, your internet speed, the streaming device, the HDMI cable, a soundbar or receiver in between, or the TV's HDMI input and its 4K setting. Find out first whether your equipment can display 4K at all; that one check tells you whether to look at the hardware or at the stream.
 
-This guide gives that check for each common device, the HDMI port and picture setting each TV maker asks you to change, and the order that finds the cause fastest. If the picture keeps pausing to load rather than looking soft, see [how to fix buffering](/guides/fix-buffering/) instead.
+This guide gives that check for each common device, the HDMI port and picture setting each TV maker asks you to change, and the order that finds the cause fastest. If the picture keeps pausing to load rather than looking soft, see [how to fix buffering](/guides/fix-buffering/) instead. If the picture is sharp but films look unnaturally smooth, that is the TV's motion smoothing: see [how to turn off motion smoothing](/guides/turn-off-motion-smoothing/).
 
 <figure><img src="/guides/tv-not-showing-4k/hdmi-cable.webp" width="1200" height="675" alt="Close-up of a black HDMI cable with a gold-plated plug, the cable coiled behind it on a white surface" fetchpriority="high" decoding="async"><figcaption>An HDMI cable is one of six links a 4K picture passes through, and a common weak one. Photo: Srattha Nualsate, <a href="https://www.pexels.com/photo/close-up-shot-of-an-hdmi-cable-12997230/">Pexels</a> (Pexels licence).</figcaption></figure>
 

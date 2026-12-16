@@ -49,7 +49,7 @@ Watch a news presenter or anyone speaking close to the camera for a minute. If y
 
 ### If the sound comes before the picture
 
-Roku's advice is to turn off advanced video processing, such as motion smoothing or noise reduction, in the TV's picture or video settings. That processing makes the picture arrive later, so the sound gets ahead of it. Then use the TV's A/V sync, audio delay or lip-sync setting to hold the sound back until it lines up.
+Roku's advice is to turn off advanced video processing, such as motion smoothing or noise reduction, in the TV's picture or video settings. That processing makes the picture arrive later, so the sound gets ahead of it (our guide on [how to turn off motion smoothing](/guides/turn-off-motion-smoothing/) shows where each TV maker puts the setting). Then use the TV's A/V sync, audio delay or lip-sync setting to hold the sound back until it lines up.
 
 ### If the sound comes after the picture
 

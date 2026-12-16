@@ -13,4 +13,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [ ] 2026-12-11 TV Not Showing 4K? How to Fix It, Step by Step (/guides/tv-not-showing-4k/). SimoLife ORDER-20261211, drafted on branch simolife/order-20261211-tv-not-showing-4k, awaiting independent review. Overlap with smart-tv-vs-streaming-stick, internet-speed-for-streaming and fix-buffering checked. Brief: seo/briefs/tv-not-showing-4k.md.
 
+- [ ] 2026-12-16 Soap Opera Effect? How to Turn Off Motion Smoothing (/guides/turn-off-motion-smoothing/). SimoLife ORDER-20261216, drafted on branch simolife/order-20261216-turn-off-motion-smoothing, awaiting independent review (needs 95+). Overlap with tv-sound-out-of-sync and tv-not-showing-4k checked. Brief: seo/briefs/turn-off-motion-smoothing.md.
+
 ## Candidates (check that no page already serves them before writing)
