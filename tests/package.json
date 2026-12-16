@@ -1,6 +1,0 @@
-{
-  "name": "apollogrouptv-site-tests",
-  "private": true,
-  "scripts": { "test": "node regression.js" },
-  "devDependencies": { "playwright": "^1.63.0" }
-}
