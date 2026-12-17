@@ -10,7 +10,7 @@ const pages=JSON.parse(fs.readFileSync(path.join(__dirname,'pages.json'))),faq=J
 const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const un=s=>JSON.parse('"'+s+'"');
 // Google Analytics 4 (inline, loads gtag.js after the page has loaded).
-const GA = '<script>(function(){var id="G-QBG708E9DH";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id);function l(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}if(document.readyState==="complete")setTimeout(l,0);else addEventListener("load",function(){setTimeout(l,0)})})()</script>';
+const GA = '<script>(function(){var q=[],d=0,e=["scroll","pointerdown","pointermove","touchstart","keydown"];function go(){if(d)return;d=1;e.forEach(function(n){removeEventListener(n,go,true)});q.forEach(function(f){f()})}window.__afterInput=function(f){d?f():q.push(f)};e.forEach(function(n){addEventListener(n,go,{capture:true,passive:true})});addEventListener("load",function(){setTimeout(go,10000)})})()</script><script>(function(){var id="G-QBG708E9DH";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id);function l(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}__afterInput(l)})()</script>';
 // Meta Pixel (owner request 2026-12-17), in the head of every page.
 const PIXEL = `<!-- Meta Pixel Code -->
 <script>
@@ -20,7 +20,7 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+__afterInput(function(){s.parentNode.insertBefore(t,s)})}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1930353508384629');
 fbq('track', 'PageView');
