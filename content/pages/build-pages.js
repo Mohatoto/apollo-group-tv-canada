@@ -11,6 +11,24 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')
 const un=s=>JSON.parse('"'+s+'"');
 // Google Analytics 4 (inline, loads gtag.js after the page has loaded).
 const GA = '<script>(function(){var id="G-QBG708E9DH";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id);function l(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}if(document.readyState==="complete")setTimeout(l,0);else addEventListener("load",function(){setTimeout(l,0)})})()</script>';
+// Meta Pixel (owner request 2026-12-17), in the head of every page.
+const PIXEL = `<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1930353508384629');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1930353508384629&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->`;
 const ld=o=>'<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>';
 const org={"@type":"Organization","@id":O+"#organization","name":"Apollo Group TV Canada","url":O,"logo":{"@type":"ImageObject","url":O+"logo-512.png","width":512,"height":512},"areaServed":{"@type":"Country","name":"Canada"}};
 const site={"@type":"WebSite","@id":O+"#website","url":O,"name":"Apollo Group TV Canada","inLanguage":"en-CA","publisher":{"@id":O+"#organization"}};
@@ -57,6 +75,7 @@ ${r===''?'    <link rel="preload" as="image" href="/assets/hero-bg2-828.webp" ty
     <style>${CSS}</style>
     ${ld(graph(r,p))}
     ${GA}
+${PIXEL}
   </head>
   <body>
     <div id="root">${body}</div>
