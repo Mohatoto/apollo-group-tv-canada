@@ -6,7 +6,14 @@
     <atom:link href="https://www.apollogrouptv.ca/feed.xml" rel="self" type="application/rss+xml" />
     <description>Plain-language guides from Apollo Group TV Canada on IPTV, internet speed, buffering, data use, plans, devices and paying by Interac e-Transfer.</description>
     <language>en-ca</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to Stop Your Smart TV Tracking What You Watch</title>
+      <link>https://www.apollogrouptv.ca/guides/smart-tv-privacy-settings/</link>
+      <guid isPermaLink="true">https://www.apollogrouptv.ca/guides/smart-tv-privacy-settings/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Your smart TV can recognise what is on screen and use it for ads. Where to switch that off on Samsung, LG, Sony, Hisense, TCL and Panasonic, and the limits.</description>
+    </item>
     <item>
       <title>Fake Streaming Bill or Renewal Text? How to Spot a Scam</title>
       <link>https://www.apollogrouptv.ca/guides/streaming-subscription-scams/</link>

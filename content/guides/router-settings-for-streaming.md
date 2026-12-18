@@ -144,7 +144,7 @@ NETGEAR notes that this lowers the priority of other traffic, so downloads may t
 
 A guest network does not add speed, because guests still share the same internet connection, but it keeps visitors' phones and smart-home gadgets on a separate Wi-Fi name, away from your trusted devices. The NSA guidance recommends one for visitors for that reason. It also leaves a shorter device list on your main network, which makes QoS rules easier to set.
 
-Most routers offer it under a Guest Network or Guest Wi-Fi menu. Turn it on, give it its own password, and connect visitors and gadgets to it.
+Most routers offer it under a Guest Network or Guest Wi-Fi menu. Turn it on, give it its own password, and connect visitors and gadgets to it. For the privacy settings on the TV itself, see our guide to [stopping your smart TV tracking what you watch](/guides/smart-tv-privacy-settings/).
 
 <h2 id="security">7. Do security settings slow streaming down?</h2>
 

@@ -15,4 +15,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [ ] 2026-12-16 Fake Streaming Bill or Renewal Text? How to Spot a Scam (/guides/streaming-subscription-scams/). SimoLife ORDER-20261216 (replacement topic), drafted on branch simolife/order-20261216-streaming-subscription-scams, awaiting independent review. Overlap with ordering-and-interac-payment checked (paying for your own order vs. unsolicited messages). Brief: seo/briefs/streaming-subscription-scams.md.
 
+- [ ] 2026-12-18 How to Stop Your Smart TV Tracking What You Watch (/guides/smart-tv-privacy-settings/). SimoLife ORDER-20261218, drafted on branch simolife/order-20261218-smart-tv-privacy-settings, awaiting independent review. No existing guide covers smart TV privacy/ACR; overlap with smart-tv-vs-streaming-stick (speed, updates, home-screen ads) checked. Brief: seo/briefs/smart-tv-privacy-settings.md.
+
 ## Candidates (check that no page already serves them before writing)

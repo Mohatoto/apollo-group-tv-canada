@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="60" y="76" font-size="36" font-weight="700" fill="#f1f5f9">Three switches that limit smart TV tracking</text>
+<text x="60" y="114" font-size="19" fill="#9ca3af">Same switches, different names. Find them under Privacy, Advertising or Terms in the TV's settings.</text>
+<rect x="60" y="160" width="340" height="330" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="94" cy="196" r="18" fill="#22d3ee"/><text x="94" y="203" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">1</text>
+<text x="124" y="204" font-size="22" font-weight="700" fill="#f1f5f9">Viewing data (ACR)</text>
+<text x="80" y="248" font-size="15" fill="#fbbf24">Samsung, Hisense</text>
+<text x="80" y="270" font-size="16" fill="#cbd5e1">Viewing Information Services</text>
+<text x="80" y="300" font-size="15" fill="#fbbf24">LG</text>
+<text x="80" y="322" font-size="16" fill="#cbd5e1">Live Plus</text>
+<text x="80" y="352" font-size="15" fill="#fbbf24">Sony</text>
+<text x="80" y="374" font-size="16" fill="#cbd5e1">Samba Interactive TV</text>
+<text x="80" y="404" font-size="15" fill="#fbbf24">TCL</text>
+<text x="80" y="426" font-size="16" fill="#cbd5e1">Use Info from TV Inputs</text>
+<text x="80" y="456" font-size="15" fill="#fbbf24">Panasonic (Fire TV system)</text>
+<text x="80" y="478" font-size="16" fill="#cbd5e1">Automatic Content Recognition</text>
+<rect x="430" y="160" width="340" height="330" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="464" cy="196" r="18" fill="#22d3ee"/><text x="464" y="203" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">2</text>
+<text x="494" y="204" font-size="22" font-weight="700" fill="#f1f5f9">Ad tracking</text>
+<text x="450" y="248" font-size="15" fill="#fbbf24">Samsung</text>
+<text x="450" y="270" font-size="16" fill="#cbd5e1">Internet-based Advertising</text>
+<text x="450" y="300" font-size="15" fill="#fbbf24">LG</text>
+<text x="450" y="322" font-size="16" fill="#cbd5e1">Content Recommendation</text>
+<text x="450" y="352" font-size="15" fill="#fbbf24">Sony</text>
+<text x="450" y="374" font-size="16" fill="#cbd5e1">Ads Personalisation</text>
+<text x="450" y="404" font-size="15" fill="#fbbf24">Hisense / TCL</text>
+<text x="450" y="426" font-size="16" fill="#cbd5e1">Ad Tracking / Personalised Ads</text>
+<text x="450" y="456" font-size="15" fill="#fbbf24">Panasonic (Fire TV system)</text>
+<text x="450" y="478" font-size="16" fill="#cbd5e1">Internet-Based Ads</text>
+<rect x="800" y="160" width="340" height="330" rx="16" fill="#111827" stroke="#22d3ee" stroke-width="2.5"/>
+<circle cx="834" cy="196" r="18" fill="#22d3ee"/><text x="834" y="203" font-size="19" font-weight="700" fill="#0d1117" text-anchor="middle">3</text>
+<text x="864" y="204" font-size="22" font-weight="700" fill="#f1f5f9">Voice</text>
+<text x="820" y="248" font-size="15" fill="#fbbf24">Samsung, LG</text>
+<text x="820" y="270" font-size="16" fill="#cbd5e1">Voice Recognition</text>
+<text x="820" y="300" font-size="15" fill="#fbbf24">Sony</text>
+<text x="820" y="322" font-size="16" fill="#cbd5e1">"OK Google" detection</text>
+<text x="820" y="352" font-size="15" fill="#fbbf24">TCL</text>
+<text x="820" y="374" font-size="16" fill="#cbd5e1">Microphone permissions</text>
+<text x="820" y="404" font-size="15" fill="#fbbf24">Hisense, some Sony</text>
+<text x="820" y="426" font-size="15" fill="#fbbf24">and Panasonic models</text>
+<text x="820" y="448" font-size="16" fill="#cbd5e1">A microphone switch</text>
+<text x="820" y="470" font-size="16" fill="#cbd5e1">on the TV</text>
+<rect x="60" y="520" width="1080" height="110" rx="16" fill="#1f2937" stroke="#f87171" stroke-width="2.5"/>
+<text x="90" y="560" font-size="20" font-weight="700" fill="#f1f5f9">They limit tracking; they do not end it.</text>
+<text x="90" y="592" font-size="17" fill="#cbd5e1">Apps collect data on their own, and a stick or box plugged into the TV needs its own check.</text>
+<text x="90" y="617" font-size="15" fill="#9ca3af">Menu names from Which?, a UK consumer group (24 September 2026). Canadian or older models may word them differently.</text>
+</svg>
