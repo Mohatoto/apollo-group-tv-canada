@@ -28,7 +28,8 @@ fbq('track', 'PageView');
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1930353508384629&ev=PageView&noscript=1"
 /></noscript>
-<!-- End Meta Pixel Code -->`;
+<!-- End Meta Pixel Code -->
+<script>/* Meta Pixel events: Lead = Subscribe Now (plan order email), Contact = any other email link */document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="mailto:"]');if(!a||!window.fbq)return;var h=a.getAttribute("href");try{h=decodeURIComponent(h)}catch(x){}var m=h.match(/subject=([A-Za-z]+) Plan Order/i);if(m){var p=h.match(/\\$(\\d+(?:\\.\\d{1,2})?)/);fbq("track","Lead",{content_name:m[1]+" Plan",value:p?parseFloat(p[1]):0,currency:"CAD"})}else{fbq("track","Contact")}},true)</script>`;
 const ld=o=>'<script type="application/ld+json">'+JSON.stringify(o).replace(/</g,'\\u003c')+'</script>';
 const org={"@type":"Organization","@id":O+"#organization","name":"Apollo Group TV Canada","url":O,"logo":{"@type":"ImageObject","url":O+"logo-512.png","width":512,"height":512},"areaServed":{"@type":"Country","name":"Canada"}};
 const site={"@type":"WebSite","@id":O+"#website","url":O,"name":"Apollo Group TV Canada","inLanguage":"en-CA","publisher":{"@id":O+"#organization"}};
