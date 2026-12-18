@@ -48,6 +48,7 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+fbq.disablePushState = true; // every page is a full page load; stops a duplicate PageView when a link jumps to #pricing
 fbq('init', '1930353508384629');
 fbq('track', 'PageView');
 </script>
