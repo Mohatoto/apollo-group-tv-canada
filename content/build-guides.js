@@ -122,7 +122,7 @@ const guides = ORDER.map(slug => {
   const raw = fs.readFileSync(path.join(SRC, slug + '.md'), 'utf8');
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); const fm = Object.fromEntries(m[1].split('\n').map(l => [l.slice(0, l.indexOf(':')).trim(), l.slice(l.indexOf(':') + 1).trim()]));
   return { slug, title: fm.title, desc: fm.description, published: fm.published || '2026-11-23', updated: fm.updated || UPDATED, image: fm.image ? { url: O + fm.image, width: +fm.imageWidth, height: +fm.imageHeight } : null, md: m[2].trim(),
-    // Optional front matter: publishedAt (exact UTC time of first publication, on the `published` day; used only in the Article data and article:*_time),
+    // Optional front matter: publishedAt (exact UTC time of first publication, on the `published` day; used in the Article data, article:*_time and this guide's feed dates),
     // imageAlt (share image description), image4x3 / image1x1 ("path width height": extra crops of the share image for the Article data).
     publishedAt: fm.publishedAt || null, imageAlt: fm.imageAlt || null, crops: ['image4x3', 'image1x1'].filter(k => fm[k]).map(k => { const [p, w, h] = fm[k].split(/\s+/); return { url: O + p, width: +w, height: +h }; }) };
 });
@@ -160,9 +160,11 @@ fs.writeFileSync(path.join(__dirname, 'guides.json'), JSON.stringify(guides.map(
 console.log('index | title', ititle.length, '| desc', idesc.length);
 // RSS 2.0 feed of the guides (/feed.xml), newest first, dates from the front matter.
 const xe = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const rfc = d => new Date(d + 'T12:00:00Z').toUTCString();
+// A day without a time is given as 12:00 UTC; a guide with `publishedAt` gives that exact instant (same value as its datePublished).
+const at = d => d.length > 10 ? d : d + 'T12:00:00Z';
+const rfc = d => new Date(at(d)).toUTCString();
 const byDate = guides.slice().sort((a, b) => b.published.localeCompare(a.published) || ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug));
-const lastBuild = guides.map(g => g.updated).sort().pop();
+const lastBuild = guides.map(g => at(g.publishedAt && g.updated === g.published ? g.publishedAt : g.updated)).sort().pop();
 fs.writeFileSync(path.join(ROOT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -176,7 +178,7 @@ ${byDate.map(g => `    <item>
       <title>${xe(g.title)}</title>
       <link>${O}guides/${g.slug}/</link>
       <guid isPermaLink="true">${O}guides/${g.slug}/</guid>
-      <pubDate>${rfc(g.published)}</pubDate>
+      <pubDate>${rfc(g.publishedAt || g.published)}</pubDate>
       <description>${xe(g.desc)}</description>
     </item>
 `).join('')}  </channel>

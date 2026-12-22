@@ -8,8 +8,8 @@ imageWidth: 1200
 imageHeight: 675
 publishedAt: 2026-12-22T16:46:13Z
 imageAlt: Two people seen from behind on a sofa, facing a large wall-mounted TV with a bright red menu screen in a room with a brick wall
-image4x3: guides/tv-electricity-use/couple-watching-tv-4x3.jpg 900 675
-image1x1: guides/tv-electricity-use/couple-watching-tv-1x1.jpg 675 675
+image4x3: guides/tv-electricity-use/couple-watching-tv-4x3-1200.jpg 1200 900
+image1x1: guides/tv-electricity-use/couple-watching-tv-1x1-1200.jpg 1200 1200
 ---
 Watched four hours a day, a modern 4K TV uses about 86 kWh a year at 40 to 43 inches and about 131 kWh at 65 to 75 inches, on average. At 15 cents per kWh, that is roughly $13 to $20 a year, or about one cent an hour. Standby usually adds very little, unless a quick-start mode keeps the TV half awake.
 
