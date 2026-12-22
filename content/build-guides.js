@@ -77,7 +77,7 @@ const STYLE = `<style>
 </style>`;
 const NAV = [['/', 'Home'], ['/#pricing', 'Plans'], ['/guides/', 'Guides'], ['/faq/', 'FAQ'], ['/contact/', 'Contact']];
 const FOOT = [['/about-us/', 'About'], ['/guides/', 'Guides'], ['/faq/', 'FAQ'], ['/contact/', 'Contact'], ['/privacy-policy/', 'Privacy Policy'], ['/refund-policy/', 'Refund Policy'], ['/terms-and-conditions/', 'Terms & Conditions']];
-function page({ url, title, desc, type, graph, body, image, published, modified }) {
+function page({ url, title, desc, type, graph, body, image, imageMeta, published, modified }) {
   const img = image || O + 'og-image.jpg';
   return `<!doctype html>
 <html lang="en-CA">
@@ -98,13 +98,13 @@ function page({ url, title, desc, type, graph, body, image, published, modified 
     <meta property="og:type" content="${type}" />
     <meta property="og:url" content="${url}" />
 ${type === 'article' && published ? `    <meta property="article:published_time" content="${published}" />\n    <meta property="article:modified_time" content="${modified || published}" />\n` : ''}    <meta property="og:image" content="${img}" />
-    <meta property="og:site_name" content="Apollo Group TV Canada" />
+${imageMeta ? `    <meta property="og:image:width" content="${imageMeta.width}" />\n    <meta property="og:image:height" content="${imageMeta.height}" />\n    <meta property="og:image:alt" content="${esc(imageMeta.alt)}" />\n` : ''}    <meta property="og:site_name" content="Apollo Group TV Canada" />
     <meta property="og:locale" content="en_CA" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${esc(title)}" />
     <meta name="twitter:description" content="${esc(desc)}" />
     <meta name="twitter:image" content="${img}" />
-${fontHead}    <link rel="stylesheet" href="${cssHref}">
+${imageMeta ? `    <meta name="twitter:image:alt" content="${esc(imageMeta.alt)}" />\n` : ''}${fontHead}    <link rel="stylesheet" href="${cssHref}">
     ${STYLE}
     ${ld({ '@context': 'https://schema.org', '@graph': graph })}
     ${GA}
@@ -121,7 +121,10 @@ ${PIXEL}
 const guides = ORDER.map(slug => {
   const raw = fs.readFileSync(path.join(SRC, slug + '.md'), 'utf8');
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); const fm = Object.fromEntries(m[1].split('\n').map(l => [l.slice(0, l.indexOf(':')).trim(), l.slice(l.indexOf(':') + 1).trim()]));
-  return { slug, title: fm.title, desc: fm.description, published: fm.published || '2026-11-23', updated: fm.updated || UPDATED, image: fm.image ? { url: O + fm.image, width: +fm.imageWidth, height: +fm.imageHeight } : null, md: m[2].trim() };
+  return { slug, title: fm.title, desc: fm.description, published: fm.published || '2026-11-23', updated: fm.updated || UPDATED, image: fm.image ? { url: O + fm.image, width: +fm.imageWidth, height: +fm.imageHeight } : null, md: m[2].trim(),
+    // Optional front matter: publishedAt (exact UTC time of first publication, on the `published` day; used only in the Article data and article:*_time),
+    // imageAlt (share image description), image4x3 / image1x1 ("path width height": extra crops of the share image for the Article data).
+    publishedAt: fm.publishedAt || null, imageAlt: fm.imageAlt || null, crops: ['image4x3', 'image1x1'].filter(k => fm[k]).map(k => { const [p, w, h] = fm[k].split(/\s+/); return { url: O + p, width: +w, height: +h }; }) };
 });
 const nice = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 for (const g of guides) {
@@ -137,12 +140,14 @@ for (const g of guides) {
 ${html}
 <div class="g-cta"><p><strong>Ready to try it?</strong> Plans start at $24.99 for 30 days, with no contract and use on up to 5 devices.</p><a class="g-btn" href="/#pricing">View plans and pricing</a></div>
 <h2>More guides</h2><ul class="g-list">${rel.map(o => `<li><a href="/guides/${o.slug}/">${esc(o.title)}</a><p>${esc(o.desc)}</p></li>`).join('')}</ul></article>`;
+  const pubAt = g.publishedAt || g.published, modAt = g.publishedAt && g.updated === g.published ? g.publishedAt : g.updated;
+  const imgObj = i => ({ '@type': 'ImageObject', url: i.url, width: i.width, height: i.height });
   const graph = [org, site,
-    { '@type': 'Article', '@id': url + '#article', headline: g.title, description: g.desc, datePublished: g.published, dateModified: g.updated, inLanguage: 'en-CA', image: g.image ? { '@type': 'ImageObject', url: g.image.url, width: g.image.width, height: g.image.height } : O + 'og-image.jpg', author: { '@id': O + '#organization' }, publisher: { '@id': O + '#organization' }, mainEntityOfPage: url, isPartOf: { '@id': O + '#website' } },
+    { '@type': 'Article', '@id': url + '#article', headline: g.title, description: g.desc, datePublished: pubAt, dateModified: modAt, inLanguage: 'en-CA', image: g.image ? (g.crops.length ? [g.image, ...g.crops].map(imgObj) : imgObj(g.image)) : O + 'og-image.jpg', author: { '@id': O + '#organization' }, publisher: { '@id': O + '#organization' }, mainEntityOfPage: url, isPartOf: { '@id': O + '#website' } },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: O }, { '@type': 'ListItem', position: 2, name: 'Guides', item: O + 'guides/' }, { '@type': 'ListItem', position: 3, name: g.title, item: url }] }];
   if (faqs.length) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
   fs.mkdirSync(path.join(ROOT, 'guides', g.slug), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, 'guides', g.slug, 'index.html'), page({ url, title: (g.title + ' | Apollo Group TV Canada').length <= 60 ? g.title + ' | Apollo Group TV Canada' : g.title, desc: g.desc, type: 'article', graph, body, image: g.image && g.image.url, published: g.published, modified: g.updated }));
+  fs.writeFileSync(path.join(ROOT, 'guides', g.slug, 'index.html'), page({ url, title: (g.title + ' | Apollo Group TV Canada').length <= 60 ? g.title + ' | Apollo Group TV Canada' : g.title, desc: g.desc, type: 'article', graph, body, image: g.image && g.image.url, imageMeta: g.image && g.imageAlt ? { width: g.image.width, height: g.image.height, alt: g.imageAlt } : null, published: pubAt, modified: modAt }));
   console.log(g.slug, '| title', (g.title + ' | Apollo Group TV Canada').length, '| desc', g.desc.length, '| faqs', faqs.length);
 }
 const iurl = O + 'guides/', ititle = 'Streaming Guides | Apollo Group TV Canada', idesc = 'Plain-language guides from Apollo Group TV Canada on IPTV, internet speed, buffering, data use, plans, devices and paying by Interac e-Transfer.';
