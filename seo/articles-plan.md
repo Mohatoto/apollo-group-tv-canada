@@ -17,4 +17,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [ ] 2026-12-18 How to Stop Your Smart TV Tracking What You Watch (/guides/smart-tv-privacy-settings/). SimoLife ORDER-20261218, drafted on branch simolife/order-20261218-smart-tv-privacy-settings, awaiting independent review. No existing guide covers smart TV privacy/ACR; overlap with smart-tv-vs-streaming-stick (speed, updates, home-screen ads) checked. Brief: seo/briefs/smart-tv-privacy-settings.md.
 
+- [ ] 2026-12-22 How Much Electricity Does a TV Use? Cost by Screen Size (/guides/tv-electricity-use/). SimoLife ORDER-20261222, drafted on branch simolife/order-20261222-tv-electricity-use, awaiting independent review. No existing guide covers electricity. Brief: seo/briefs/tv-electricity-use.md.
+
 ## Candidates (check that no page already serves them before writing)

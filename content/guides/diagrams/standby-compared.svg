@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="60" y="70" font-size="34" font-weight="700" fill="#f1f5f9">Watching TV or standby: what uses more in a year?</text>
+<text x="60" y="106" font-size="19" fill="#9ca3af">Electricity use in kWh per year</text>
+<text x="60" y="150" font-size="18" font-weight="700" fill="#f1f5f9">Watching</text>
+<text x="60" y="193" font-size="18" fill="#cbd5e1">55 to 58-inch 4K TV, watched 4 h a day</text><rect x="500" y="170" width="302.5" height="34" rx="4" fill="#22d3ee"/><text x="814.5" y="194" font-size="20" font-weight="700" fill="#f1f5f9">104 kWh</text>
+<text x="60" y="250" font-size="18" font-weight="700" fill="#f1f5f9">On standby, 20 hours a day</text>
+<text x="60" y="293" font-size="18" fill="#cbd5e1">2014 TV with quick start on (25.2 W)</text><rect x="500" y="270" width="533.6" height="34" rx="4" fill="#f87171"/><text x="1045.6" y="294" font-size="20" font-weight="700" fill="#f1f5f9">184 kWh</text>
+<text x="60" y="347" font-size="18" fill="#cbd5e1">2015 TV with quick start on (9.0 W)</text><rect x="500" y="324" width="191.1" height="34" rx="4" fill="#fbbf24"/><text x="703.1" y="348" font-size="20" font-weight="700" fill="#f1f5f9">66 kWh</text>
+<text x="60" y="401" font-size="18" fill="#cbd5e1">Sound bar</text><rect x="500" y="378" width="57.4" height="34" rx="4" fill="#94a3b8"/><text x="569.4" y="402" font-size="20" font-weight="700" fill="#f1f5f9">20 kWh</text>
+<text x="60" y="455" font-size="18" fill="#cbd5e1">Set-top box or recorder</text><rect x="500" y="432" width="33.1" height="34" rx="4" fill="#94a3b8"/><text x="545.1" y="456" font-size="20" font-weight="700" fill="#f1f5f9">11 kWh</text>
+<text x="60" y="509" font-size="18" fill="#cbd5e1">TV streamer</text><rect x="500" y="486" width="28.7" height="34" rx="4" fill="#94a3b8"/><text x="540.7" y="510" font-size="20" font-weight="700" fill="#f1f5f9">10 kWh</text>
+<text x="60" y="563" font-size="18" fill="#cbd5e1">TV at the ENERGY STAR limit (0.5 W)</text><rect x="500" y="540" width="10.6" height="34" rx="4" fill="#34d399"/><text x="522.6" y="564" font-size="20" font-weight="700" fill="#f1f5f9">4 kWh</text>
+<text x="60" y="622" font-size="15" fill="#9ca3af">Calculated from Which? (2024 and 2026, UK), NRDC lab tests (2015) and the ENERGY STAR sleep limit.</text>
+<text x="60" y="646" font-size="15" fill="#9ca3af">The quick-start TVs are old models, shown as examples of how high standby can go.</text>
+</svg>

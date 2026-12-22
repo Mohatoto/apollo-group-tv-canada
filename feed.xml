@@ -6,7 +6,14 @@
     <atom:link href="https://www.apollogrouptv.ca/feed.xml" rel="self" type="application/rss+xml" />
     <description>Plain-language guides from Apollo Group TV Canada on IPTV, internet speed, buffering, data use, plans, devices and paying by Interac e-Transfer.</description>
     <language>en-ca</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How Much Electricity Does a TV Use? Cost by Screen Size</title>
+      <link>https://www.apollogrouptv.ca/guides/tv-electricity-use/</link>
+      <guid isPermaLink="true">https://www.apollogrouptv.ca/guides/tv-electricity-use/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>A 4K TV averages about 86 to 131 kWh a year at four hours a day. See the cost by screen size, what standby adds and which settings save power.</description>
+    </item>
     <item>
       <title>How to Stop Your Smart TV Tracking What You Watch</title>
       <link>https://www.apollogrouptv.ca/guides/smart-tv-privacy-settings/</link>

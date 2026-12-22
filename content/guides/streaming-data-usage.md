@@ -91,7 +91,7 @@ To check your own plan:
 - **Stop playback when you leave the room.** Live TV keeps using data for as long as it plays.
 - **Turn off autoplay** in apps that start the next episode by themselves.
 - **Move heavy background use.** Cloud photo backups and game downloads can use more than a day of TV; schedule them for when you have room in your allowance.
-- **Check every screen in the house**, including the bedroom TV that is often left on.
+- **Check every screen in the house**, including the bedroom TV that is often left on. It also adds to the power bill: see [how much electricity a TV uses](/guides/tv-electricity-use/).
 
 <h2 id="mobile">What about streaming on mobile data?</h2>
 

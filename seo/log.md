@@ -67,3 +67,9 @@
 - Sources opened with WebFetch on 2026-12-18 (no Cloudflare tool, default User-Agent): Which? (24 Sept 2026), FTC VIZIO press release and business blog (2017), PoPETs 2020 smart TV tracking study (copy on ftc.gov), Government of Canada Get Cyber Safe Gift Guide (2019), Wikipedia ACR. crtc.gc.ca, consumerreports.org and laws-lois.justice.gc.ca returned 403; priv.gc.ca not allowed; no claim relies on them.
 - Images: Pexels 12956039 (licence page read) + original diagram (content/guides/diagrams/three-switches.svg). Sitemap (new URL, /guides/ lastmod 2026-12-18) and llms.txt entries added; reverse links from smart-tv-vs-streaming-stick (#cost) and router-settings-for-streaming (#guest). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Regression suite: 1549/1549 passed. Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
+
+## 2026-12-22
+- Drafted guide "How Much Electricity Does a TV Use? Cost by Screen Size" (/guides/tv-electricity-use/), SimoLife ORDER-20261222. Brief: seo/briefs/tv-electricity-use.md.
+- Sources opened with WebFetch on 2026-12-22 (default User-Agent): Which? (2022, 2024, 2026), Fraunhofer USA deck on energy.gov (2022), NRDC deck on energystar.gov (2015), DOE FEMP, ENERGY STAR pages and PDFs, Wikipedia (April 2020 price table). Canadian utilities, NRCan and CER not reachable; laws-lois 403; no claim relies on them.
+- Images: Pexels 4009398 (licence page read) + original chart (content/guides/diagrams/standby-compared.svg). Sitemap and llms.txt entries added; reverse links from smart-tv-vs-streaming-stick (#cost) and streaming-data-usage (#use-less). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
+- Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
