@@ -2,18 +2,19 @@
 title: How Much Electricity Does a TV Use? Cost by Screen Size
 description: A 4K TV averages about 86 to 131 kWh a year at four hours a day. See the cost by screen size, what standby adds and which settings save power.
 published: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-23
 image: guides/tv-electricity-use/couple-watching-tv.jpg
 imageWidth: 1200
 imageHeight: 675
 publishedAt: 2026-12-22T16:46:13Z
+modifiedAt: 2026-12-23T21:36:13Z
 imageAlt: Two people seen from behind on a sofa, facing a large wall-mounted TV with a bright red menu screen in a room with a brick wall
 image4x3: guides/tv-electricity-use/couple-watching-tv-4x3-1200.jpg 1200 900
 image1x1: guides/tv-electricity-use/couple-watching-tv-1x1-1200.jpg 1200 1200
 ---
-Watched four hours a day, a modern 4K TV uses about 86 kWh a year at 40 to 43 inches and about 131 kWh at 65 to 75 inches, on average. At 15 cents per kWh, that is roughly $13 to $20 a year, or about one cent an hour. Standby usually adds very little, unless a quick-start mode keeps the TV half awake.
+Watched four hours a day, a modern 4K TV uses about 86 kWh a year at 40 to 43 inches and about 131 kWh at 65 to 75 inches, on average. At 15 cents per kWh, that is roughly $13 to $20 a year, or about one cent an hour. At Ontario's current off-peak price of 9.1 cents, it is $8 to $12. Standby usually adds very little, unless a quick-start mode keeps the TV half awake.
 
-Those averages are worked out from running costs that Which?, the UK consumer group, published in November 2026 from its own TV lab tests. This guide shows the method, turns the figures into dollars at five different electricity prices, and covers the parts that are easy to miss: standby, the sound bar and box beside the TV, and the settings that change the result.
+Those averages are worked out from running costs that Which?, the UK consumer group, published in November 2026 from its own TV lab tests. This guide shows the method, turns the figures into dollars at five round prices and at current Ontario, Quebec and B.C. prices, and covers the parts that are easy to miss: standby, the sound bar and box beside the TV, and the settings that change the result.
 
 <figure><img src="/guides/tv-electricity-use/couple-watching-tv.webp" width="1200" height="675" alt="Two people seen from behind on a sofa, facing a large wall-mounted TV with a bright red menu screen in a room with a brick wall" fetchpriority="high" decoding="async"><figcaption>Screen size, brightness and hours of viewing decide most of what a TV costs to run. Photo: cottonbro studio, <a href="https://www.pexels.com/photo/people-watching-on-a-television-4009398/">Pexels</a> (Pexels licence).</figcaption></figure>
 
@@ -48,7 +49,7 @@ Screen type matters too. In the same Which? guide, OLED TVs averaged less than L
 
 <h2 id="cost">What does that cost at my electricity price?</h2>
 
-Find the price closest to yours. Amounts are Canadian dollars per year for the average TV of each size, at four hours a day.
+Find the price closest to yours. These five prices, and the 15 cents used elsewhere in this guide, are round examples, not the rate of any province; current provincial prices follow below. Amounts are Canadian dollars per year for the average TV of each size, at four hours a day.
 
 | Screen size (4K) | 8¢ per kWh | 12¢ | 16¢ | 20¢ | 30¢ |
 | --- | --- | --- | --- | --- | --- |
@@ -59,7 +60,52 @@ Find the price closest to yours. Amounts are Canadian dollars per year for the a
 
 Watch eight hours a day instead of four and the cost roughly doubles, because nearly all of it comes from viewing time.
 
-We use a range because the price per kWh varies a lot across Canada. A Hydro-Québec comparison reproduced on Wikipedia, for homes using 1,000 kWh a month, ran from 7.30 cents in Montréal to 16.89 cents in Halifax. That comparison is from April 2020 and excludes taxes, so use it to see the spread, not today's price. Your own bill is the right source.
+### Current prices in Ontario, Quebec and British Columbia
+
+These are the published prices for the electricity itself, checked on December 23, 2026. Ontario's regulated prices come in three plans: time-of-use, ultra-low overnight and tiered.
+
+| Price plan | When it applies | Price per kWh | In effect since |
+| --- | --- | --- | --- |
+| **Ontario time-of-use** (winter hours, November 1 to April 30) | Off-peak: weekdays 7 p.m. to 7 a.m., all weekend and holidays | 9.1¢ | November 1, 2026 |
+| | Mid-peak: weekdays 11 a.m. to 5 p.m. | 14.6¢ | |
+| | On-peak: weekdays 7 to 11 a.m. and 5 to 7 p.m. | 18.9¢ | |
+| **Ontario ultra-low overnight** (same hours all year) | Overnight: every day 11 p.m. to 7 a.m. | 3.7¢ | November 1, 2026 |
+| | Weekends and holidays 7 a.m. to 11 p.m. | 9.1¢ | |
+| | Mid-peak: weekdays 7 a.m. to 4 p.m. and 9 to 11 p.m. | 14.6¢ | |
+| | On-peak: weekdays 4 to 9 p.m. | 37.7¢ | |
+| **Ontario tiered** | First 1,000 kWh a month in winter | 11.2¢ | November 1, 2026 |
+| | Above that | 13.2¢ | |
+| **Hydro-Québec Rate D** | First 40 kWh a day, on average over the billing period | 7.065¢ | April 1, 2026 |
+| | Above that | 11.142¢ | |
+| **BC Hydro tiered rate** | First 1,350 kWh in an average 60-day billing period | 11.87¢ | April 1, 2026 |
+| | Above that | 14.08¢ | |
+
+From May 1 to October 31, Ontario's time-of-use on-peak and mid-peak hours swap: on-peak becomes weekdays 11 a.m. to 5 p.m., and mid-peak 7 to 11 a.m. and 5 to 7 p.m. After 7 p.m. is off-peak all year.
+
+Here is the average TV of each size at those prices, in dollars per year at four hours a day:
+
+| Screen size (4K) | Ontario time-of-use, 7 to 11 p.m. | Ontario time-of-use, 5 to 9 p.m. | Ontario ultra-low overnight, 5 to 9 p.m. | Quebec, first 40 kWh a day / above | B.C., first tier / second tier |
+| --- | --- | --- | --- | --- | --- |
+| **40 to 43 inches** | $8 | $10 | $25 | $6 / $10 | $10 / $12 |
+| **48 to 50 inches** | $9 | $11 | $28 | $7 / $11 | $11 / $13 |
+| **55 to 58 inches** | $9 | $12 | $31 | $7 / $12 | $12 / $15 |
+| **65 to 75 inches** | $12 | $15 | $39 | $9 / $15 | $16 / $18 |
+
+In Quebec and B.C., use the second figure if your home already goes past the first threshold, for example with electric heating. On Ontario's ultra-low overnight plan, early evening on a weekday is the expensive time to watch: the 37.7¢ price runs until 9 p.m.
+
+**What these amounts leave out.** They cover the electricity price only. Delivery and regulatory charges, sales taxes, fixed daily charges, BC Hydro's rate riders and the Ontario Electricity Rebate (15.7% of the bill subtotal since November 1, 2026) are not included.
+
+**How we calculated.** We multiplied the yearly kWh in the first table, from the [Which? costs](https://www.which.co.uk/reviews/televisions/article/how-much-does-your-tv-really-cost-to-run-avFBE9o43tX5), by the prices from the [Ontario Energy Board](https://www.oeb.ca/consumer-information-and-protection/electricity-rates), [Hydro-Québec](https://www.hydroquebec.com/residential/customer-space/rates/rate-d-billing.html) and [BC Hydro](https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/tiered.html). For Ontario we counted 130 winter weekdays, 130 summer weekdays and 105 weekend days from November 1, 2026 to October 31, 2027, and assumed the price per kWh stays the same all year. We treated holidays as ordinary weekdays, which slightly overstates the 5 to 9 p.m. columns. Standby use is charged as if it happened during viewing.
+
+### Worked example: a 65-inch TV in Ontario, 5 to 9 p.m.
+
+The average 65-inch LCD TV uses about 130 kWh a year at four hours a day, or 0.356 kWh a day. On the time-of-use plan, half of that (0.178 kWh) falls before 7 p.m. and half after. At the prices in effect since November 1, 2026:
+
+- **Winter weekday:** 0.178 × 18.9¢ on-peak + 0.178 × 9.1¢ off-peak = 3.36¢ + 1.62¢ = 4.98¢
+- **Summer weekday:** 0.178 × 14.6¢ mid-peak + 0.178 × 9.1¢ off-peak = 2.60¢ + 1.62¢ = 4.22¢
+- **Weekend day:** 0.356 × 9.1¢ off-peak = 3.24¢
+
+Over a year, that is 130 × 4.98¢ + 130 × 4.22¢ + 105 × 3.24¢, or about $15.36. Start at 7 p.m. instead and every hour is off-peak: 130 × 9.1¢ = $11.83. The later start saves about $3.50 a year, before delivery, taxes and the rebate.
 
 **To find your real price per kWh:** on your bill, add up the charges that rise with each kWh you use, plus the tax on them, and divide by the kWh used. Leave out fixed monthly charges, because switching off a TV does not change those. If your plan has time-of-use prices, use the price for the hours when you usually watch.
 
@@ -69,7 +115,7 @@ You need one number, the TV's power in watts, and one short sum:
 
 **Watts × hours ÷ 1,000 = kWh. Then kWh × your price = cost.**
 
-A 90-watt TV watched for five hours uses 90 × 5 ÷ 1,000 = 0.45 kWh. At 15 cents per kWh, that evening costs about 7 cents.
+A 90-watt TV watched for five hours uses 90 × 5 ÷ 1,000 = 0.45 kWh. At an example price of 15 cents per kWh, that evening costs about 7 cents.
 
 There are two good ways to get the watts:
 
@@ -171,7 +217,7 @@ On average, yes, in the Which? guide from November 2026. At 65 inches, OLED work
 
 ## Sources
 
-Opened and read on 2026-12-22. Conversions to kWh and Canadian dollars are our own.
+Opened and read on 2026-12-22, except the Canadian electricity prices, which were checked on 2026-12-23 in search-engine extracts of the pages listed. Conversions to kWh and Canadian dollars are our own.
 
 - Which?: [How much does your TV really cost to run?](https://www.which.co.uk/reviews/televisions/article/how-much-does-your-tv-really-cost-to-run-avFBE9o43tX5) (Martin Pratt, 26 November 2026; UK): yearly cost by size and screen type, four hours a day, 32.69p per kWh
 - Which?: [How much does it really cost you to leave your tech on standby?](https://www.which.co.uk/news/article/how-much-does-it-really-cost-you-to-leave-your-tech-on-standby-a9Elw3D3HKUR) (Martin Pratt, 2 July 2024; UK): standby cost by device, router advice
@@ -181,4 +227,7 @@ Opened and read on 2026-12-22. Conversions to kWh and Canadian dollars are our o
 - US Department of Energy: [Purchasing Energy-Efficient Televisions](https://www.energy.gov/cmei/femp/purchasing-energy-efficient-televisions) (guidance updated December 2024): 54.5-inch comparison, smart power strips
 - ENERGY STAR: [Televisions](https://www.energystar.gov/products/televisions) and [Digital Media Player](https://www.energystar.gov/products/digital_media_player): sleep-mode limit, 34% figure, streaming on a smart TV or console
 - ENERGY STAR: [Consumer Messaging Guide](https://www.energystar.gov/sites/default/files/asset/document/CE_Consumer_Messaging.pdf) (December 2016) and [Home Electronics brochure](https://www.energystar.gov/sites/default/files/tools/HomeElectronicsBrochure_508.pdf) (September 2012): picture modes, brightness
-- Wikipedia: [Electricity sector in Canada](https://en.wikipedia.org/wiki/Electricity_sector_in_Canada): Hydro-Québec price comparison, 1 April 2020
+- Ontario Energy Board: [Electricity rates](https://www.oeb.ca/consumer-information-and-protection/electricity-rates) and [price announcement](https://www.oeb.ca/newsroom/2026/ontario-energy-board-announces-changes-electricity-prices-households-small-businesses) (October 2026): time-of-use, ultra-low overnight and tiered prices from 1 November 2026; [price report](https://www.oeb.ca/sites/default/files/rpp-price-report-20261016.pdf) (16 October 2026): summer and winter hours
+- Government of Ontario: [Changes to your electricity bill](https://www.ontario.ca/page/changes-your-electricity-bill): Ontario Electricity Rebate of 15.7% from 1 November 2026
+- Hydro-Québec: [Rate D](https://www.hydroquebec.com/residential/customer-space/rates/rate-d-billing.html): prices from 1 April 2026
+- BC Hydro: [Residential tiered rate](https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates/tiered.html): step prices and threshold; [Residential rates](https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/residential-rates.html): changes of 1 April 2026 and rate riders

@@ -123,8 +123,9 @@ const guides = ORDER.map(slug => {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); const fm = Object.fromEntries(m[1].split('\n').map(l => [l.slice(0, l.indexOf(':')).trim(), l.slice(l.indexOf(':') + 1).trim()]));
   return { slug, title: fm.title, desc: fm.description, published: fm.published || '2026-11-23', updated: fm.updated || UPDATED, image: fm.image ? { url: O + fm.image, width: +fm.imageWidth, height: +fm.imageHeight } : null, md: m[2].trim(),
     // Optional front matter: publishedAt (exact UTC time of first publication, on the `published` day; used in the Article data, article:*_time and this guide's feed dates),
+    // modifiedAt (exact UTC time of the last text change, on the `updated` day; used as dateModified and article:modified_time),
     // imageAlt (share image description), image4x3 / image1x1 ("path width height": extra crops of the share image for the Article data).
-    publishedAt: fm.publishedAt || null, imageAlt: fm.imageAlt || null, crops: ['image4x3', 'image1x1'].filter(k => fm[k]).map(k => { const [p, w, h] = fm[k].split(/\s+/); return { url: O + p, width: +w, height: +h }; }) };
+    publishedAt: fm.publishedAt || null, modifiedAt: fm.modifiedAt || null, imageAlt: fm.imageAlt || null, crops: ['image4x3', 'image1x1'].filter(k => fm[k]).map(k => { const [p, w, h] = fm[k].split(/\s+/); return { url: O + p, width: +w, height: +h }; }) };
 });
 const nice = d => new Date(d + 'T00:00:00Z').toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 for (const g of guides) {
@@ -140,7 +141,7 @@ for (const g of guides) {
 ${html}
 <div class="g-cta"><p><strong>Ready to try it?</strong> Plans start at $24.99 for 30 days, with no contract and use on up to 5 devices.</p><a class="g-btn" href="/#pricing">View plans and pricing</a></div>
 <h2>More guides</h2><ul class="g-list">${rel.map(o => `<li><a href="/guides/${o.slug}/">${esc(o.title)}</a><p>${esc(o.desc)}</p></li>`).join('')}</ul></article>`;
-  const pubAt = g.publishedAt || g.published, modAt = g.publishedAt && g.updated === g.published ? g.publishedAt : g.updated;
+  const pubAt = g.publishedAt || g.published, modAt = g.modifiedAt ? g.modifiedAt : g.publishedAt && g.updated === g.published ? g.publishedAt : g.updated;
   const imgObj = i => ({ '@type': 'ImageObject', url: i.url, width: i.width, height: i.height });
   const graph = [org, site,
     { '@type': 'Article', '@id': url + '#article', headline: g.title, description: g.desc, datePublished: pubAt, dateModified: modAt, inLanguage: 'en-CA', image: g.image ? (g.crops.length ? [g.image, ...g.crops].map(imgObj) : imgObj(g.image)) : O + 'og-image.jpg', author: { '@id': O + '#organization' }, publisher: { '@id': O + '#organization' }, mainEntityOfPage: url, isPartOf: { '@id': O + '#website' } },
@@ -164,7 +165,7 @@ const xe = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&g
 const at = d => d.length > 10 ? d : d + 'T12:00:00Z';
 const rfc = d => new Date(at(d)).toUTCString();
 const byDate = guides.slice().sort((a, b) => b.published.localeCompare(a.published) || ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug));
-const lastBuild = guides.map(g => at(g.publishedAt && g.updated === g.published ? g.publishedAt : g.updated)).sort().pop();
+const lastBuild = guides.map(g => at(g.modifiedAt ? g.modifiedAt : g.publishedAt && g.updated === g.published ? g.publishedAt : g.updated)).sort().pop();
 fs.writeFileSync(path.join(ROOT, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>

@@ -7,6 +7,7 @@ image: guides/what-size-tv/sofa-facing-wall-tv.jpg
 imageWidth: 1200
 imageHeight: 675
 publishedAt: 2026-12-23T15:17:04Z
+modifiedAt: 2026-12-23T21:36:13Z
 imageAlt: Living room with a large cream sofa facing a wall-mounted TV above a long, low wooden cabinet
 image4x3: guides/what-size-tv/sofa-facing-wall-tv-4x3.jpg 1200 900
 image1x1: guides/what-size-tv/sofa-facing-wall-tv-1x1.jpg 1200 1200
@@ -92,7 +93,7 @@ Two things follow:
 
 **The limits of this table.** It is geometry, not a viewing test. Healthy young eyes often do better than 6/6; at 6/4 vision, each distance would be one and a half times longer. That moves the 1080p figure for a 65-inch TV from 8.5 to 12.7 feet. It also covers resolution only. Colour, contrast and HDR do not depend on these distances, and a heavily compressed stream can look poor from any seat.
 
-This is not a reason to buy an HD-only set. Which? says "there's no reason to buy an HD TV these days", since 4K models look better and tend not to cost much more. If your 4K TV will not show 4K at all, distance is not the cause; follow our [4K troubleshooting steps](/guides/tv-not-showing-4k/) instead. For 4K streams, our [internet speed guide](/guides/internet-speed-for-streaming/) recommends 25 Mbps or more per screen.
+This is not a reason to buy an HD-only set. Which? says "there's no reason to buy an HD TV these days", since 4K models look better and tend not to cost much more. If your 4K TV will not show 4K at all, distance is not the cause; follow our [4K troubleshooting steps](/guides/tv-not-showing-4k/) instead. For 4K streams, our [internet speed guide](/guides/internet-speed-for-streaming/) suggests planning on 25 Mbps or more per screen. That is our own planning figure, with some margin: Netflix recommends [15 Mbps or higher](https://help.netflix.com/en/node/306) for 4K, and YouTube [20 Mbps sustained](https://support.google.com/youtube/answer/3037019).
 
 <h2 id="fit">Will the TV fit my stand or wall?</h2>
 
@@ -147,7 +148,7 @@ Use what you watch and where people sit to break the tie:
 | Seats far to one side | Either; check the viewing angle | Which? says some TVs look "washed out and faded" from as little as 45 degrees off centre |
 | The larger one only just fits the stand | Smaller | Feet at the edge are a tipping risk |
 
-The jump is larger than the numbers suggest. A 65-inch screen has about 40% more area than a 55-inch one, and a 75-inch screen about 33% more than a 65-inch one. Running costs move less: on the averages in our [TV electricity guide](/guides/tv-electricity-use/), going from a 55 to 58-inch set to a 65 to 75-inch set adds about 27 kWh a year at four hours a day, or $4 at 15 cents per kWh.
+The jump is larger than the numbers suggest. A 65-inch screen has about 40% more area than a 55-inch one, and a 75-inch screen about 33% more than a 65-inch one. Running costs move less. We estimate that going from a 55 to 58-inch set to a 65 to 75-inch set adds about 27 kWh a year at four hours a day, or $4 at an example price of 15 cents per kWh. That is our conversion of the [average running costs published by Which?](https://www.which.co.uk/reviews/televisions/article/how-much-does-your-tv-really-cost-to-run-avFBE9o43tX5) in the UK; our [TV electricity guide](/guides/tv-electricity-use/) shows the method and current Canadian prices.
 
 Is your current TV the right size but slow? You may not need a new one. See [smart TV or streaming stick](/guides/smart-tv-vs-streaming-stick/) first.
 
@@ -197,6 +198,8 @@ Opened and read on 2026-12-23. Angles, conversions to feet and inches, and scree
 - Which?: [Why you're probably sat the wrong distance from your TV](https://www.which.co.uk/news/article/why-youre-probably-sat-the-wrong-distance-from-your-tv-aF8ts0A1HPLK) (Martin Pratt, 28 October 2025; UK): how to measure, 4K from too far, viewing angle
 - Which?, average TV dimensions, all dated 21 December 2026: [40 and 43-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-40-and-43-inch-tvs-aPV3j5T3zl9g) (also the advice on HD against 4K sets), [48 to 50-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-49-to-55-inch-tvs), [55-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-55-inch-tvs-aUV2B2n9y9Cf), [60 and 65-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-60-and-65-inch-tvs-aGdPB3C2ApXg) (also the 14-foot advice)
 - Which?: [How to wall mount your TV](https://www.which.co.uk/reviews/televisions/article/how-to-wall-mount-your-tv-ayG286D3R0cd) (10 August 2026; UK): mount rating, VESA, studs
+- Which?: [How much does your TV really cost to run?](https://www.which.co.uk/reviews/televisions/article/how-much-does-your-tv-really-cost-to-run-avFBE9o43tX5) (Martin Pratt, 26 November 2026; UK): yearly running cost by size, converted at its price of 32.69p per kWh
+- Netflix: [Netflix-recommended internet speeds](https://help.netflix.com/en/node/306) and YouTube Help: [recommended sustained speeds](https://support.google.com/youtube/answer/3037019): 4K speeds, checked in search-engine extracts of these pages
 - Health Canada: [Furniture, appliance and television tip-overs](https://www.canada.ca/en/health-canada/services/household-products/furniture-appliance-television-tip-overs.html) (24 January 2025): securing a TV
 - Wikipedia: [Optimum HDTV viewing distance](https://en.wikipedia.org/wiki/Optimum_HDTV_viewing_distance): 30-degree figure, THX range, distances in picture heights for 720p, 1080p and 4K, which it credits to the ITU-R
 - Wikipedia: [Visual acuity](https://en.wikipedia.org/wiki/Visual_acuity): one arcminute at 6/6, typical acuity of healthy young eyes
