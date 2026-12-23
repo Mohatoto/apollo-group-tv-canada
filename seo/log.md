@@ -79,3 +79,4 @@
 - Sources opened with WebFetch on 2026-12-23 (default User-Agent): ENERGY STAR, Which? (seven pages), Health Canada, Wikipedia (two pages).
 - Sitemap and llms.txt entries added; reverse links from tv-not-showing-4k (#chain) and smart-tv-vs-streaming-stick (#cost). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Regression suite: 1670/1670 passed. Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
+- Review round 1 (SimoLife reviewer, 92/100, no veto): 4K advice aligned with the page's own distance table (section, decision table, 10-foot FAQ); half inches rounded down in the size chart; Which? moving advice reworded; sources name the pages for the HD against 4K and 14-foot advice; chart redrawn with larger labels for phones.

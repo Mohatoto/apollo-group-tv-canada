@@ -6,7 +6,7 @@ updated: 2026-12-23
 image: guides/what-size-tv/sofa-facing-wall-tv.jpg
 imageWidth: 1200
 imageHeight: 675
-publishedAt: 2026-12-23T15:02:14Z
+publishedAt: 2026-12-23T15:17:04Z
 imageAlt: Living room with a large cream sofa facing a wall-mounted TV above a long, low wooden cabinet
 image4x3: guides/what-size-tv/sofa-facing-wall-tv-4x3.jpg 1200 900
 image1x1: guides/what-size-tv/sofa-facing-wall-tv-1x1.jpg 1200 1200
@@ -30,13 +30,13 @@ Published charts disagree by several feet for the same TV, so this guide turns t
 
 <h2 id="chart">What size TV do I need for my viewing distance?</h2>
 
-Find your distance on the left. The range runs from distance ÷ 2 to distance ÷ 1.6, and the second column lists the common sizes that fall inside it.
+Find your distance on the left. The range runs from distance ÷ 2 to distance ÷ 1.6, and the second column lists the common sizes that fall inside it. Half inches are rounded down.
 
 | Eyes to screen | Common sizes in range | Distance ÷ 2 | Distance ÷ 1.6 |
 | --- | --- | --- | --- |
-| **5 ft (1.5 m)** | 32 in | 30 in | 38 in |
+| **5 ft (1.5 m)** | 32 in | 30 in | 37 in |
 | **6 ft (1.8 m)** | 40 or 43 in | 36 in | 45 in |
-| **7 ft (2.1 m)** | 43, 48 or 50 in | 42 in | 53 in |
+| **7 ft (2.1 m)** | 43, 48 or 50 in | 42 in | 52 in |
 | **8 ft (2.4 m)** | 48, 50 or 55 in | 48 in | 60 in |
 | **9 ft (2.7 m)** | 55 or 65 in | 54 in | 67 in |
 | **10 ft (3.0 m)** | 65 or 75 in | 60 in | 75 in |
@@ -72,7 +72,7 @@ Even one publisher can vary: another Which? page, dated 21 December 2026, advise
 
 <h2 id="4k">Will I see 4K from my sofa?</h2>
 
-Often only partly. The farther you sit, the harder it is to tell 4K from HD. A standard way to estimate this assumes that normal (6/6, also called 20/20) vision separates details one arcminute apart, which is one-sixtieth of a degree. A table on Wikipedia, credited to the International Telecommunication Union's radio branch (ITU-R), puts the matching distance at 4.8 times the picture height for 720p, 3.2 times for 1080p HD and 1.6 times for 4K. In feet, that becomes:
+Often not much of it. The farther you sit, the harder it is to tell 4K from HD. A standard way to estimate this assumes that normal (6/6, also called 20/20) vision separates details one arcminute apart, which is one-sixtieth of a degree. A table on Wikipedia, credited to the International Telecommunication Union's radio branch (ITU-R), puts the matching distance at 4.8 times the picture height for 720p, 3.2 times for 1080p HD and 1.6 times for 4K. In feet, that becomes:
 
 | Screen size | 720p looks sharp from | 1080p HD looks sharp from | 4K looks sharp from |
 | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ Read it like this: with a 65-inch TV, normal vision starts to gain detail from 4
 Two things follow:
 
 - **If you mostly watch HD,** our range suits you. Even at its larger end, distance ÷ 1.6, a 1080p picture is right at the point where its pixels stop being visible. Go bigger than that and HD can start to look soft. A 720p picture will look soft sooner: on a 65-inch TV, anywhere closer than about 12.7 feet.
-- **If you want to notice 4K,** choose the larger end of the range or sit closer. Which? puts it bluntly: "Sitting too far away from a 4K TV means you might as well be watching a HD one."
+- **If you want to notice 4K,** sit closer than the 1080p distance in the table. That is just beyond the larger end of our range, so inside the range only sharper-than-6/6 eyes are likely to gain. Which? puts it bluntly: "Sitting too far away from a 4K TV means you might as well be watching a HD one."
 
 **The limits of this table.** It is geometry, not a viewing test. Healthy young eyes often do better than 6/6; at 6/4 vision, each distance would be one and a half times longer. That moves the 1080p figure for a 65-inch TV from 8.5 to 12.7 feet. It also covers resolution only. Colour, contrast and HDR do not depend on these distances, and a heavily compressed stream can look poor from any seat.
 
@@ -141,7 +141,7 @@ Use what you watch and where people sit to break the tie:
 | Your situation | Lean towards | Why |
 | --- | --- | --- |
 | Mostly films, lights down | Larger | A wider picture is what the film rules aim for |
-| Mostly 4K video | Larger | More of the extra detail is visible from your seat |
+| Mostly 4K video | Larger | It gets you closer to the distance where 4K detail starts to show |
 | Many 720p or older HD programmes | Smaller | Large screens make low resolution easier to see |
 | Someone sits much closer than you | Smaller | Too big, and they move their head to see the corners |
 | Seats far to one side | Either; check the viewing angle | Which? says some TVs look "washed out and faded" from as little as 45 degrees off centre |
@@ -162,7 +162,7 @@ Ten minutes with painter's tape tells you more than a chart:
 5. Open the doors and drawers nearby, and check for window glare in the evening and at midday.
 6. Write down the largest width, depth and height you can accept, and take them to the store.
 
-If you already have a TV, try moving the sofa or TV first. Which? suggests exactly that when you are only a few inches off the ideal distance.
+If you already have a TV, try moving the sofa or TV first. Which? suggests moving the TV forward or back a bit if you are only a few inches off the ideal distance.
 
 <span id="faq"></span>
 
@@ -170,11 +170,11 @@ If you already have a TV, try moving the sofa or TV first. Which? suggests exact
 
 ### Is a 65-inch TV too big for 9 feet?
 
-No, by our range. At 9 feet the range is 54 to 67 inches, so a 65-inch TV is near the larger end and fills about 29 degrees of your view. Which? would call it too big, since it suggests 13 feet for that size. Tape the outline on the wall if you are unsure.
+No, by our range. At 9 feet the range is 54 to 67 inches, so a 65-inch TV is near the larger end and fills about 29 degrees of your view. By the Which? chart it is too big, since that suggests 13 feet. Tape the outline on the wall if you are unsure.
 
 ### Should I get a 55 or 65-inch TV for 10 feet?
 
-A 65-inch TV is the better match. At 10 feet, dividing by 2 gives 60 inches and dividing by 1.6 gives 75. A 55-inch TV will still work, but it fills about 23 degrees of your view, and by the table above you would see little extra detail from 4K over HD.
+A 65-inch TV is the better match. At 10 feet, dividing by 2 gives 60 inches and dividing by 1.6 gives 75. A 55-inch TV will still work, but it fills only about 23 degrees of your view, against about 27 for a 65-inch. At 10 feet, neither size shows much extra detail from 4K over HD by the table above.
 
 ### How far should I sit from a 75-inch TV?
 
@@ -195,7 +195,7 @@ Opened and read on 2026-12-23. Angles, conversions to feet and inches, and scree
 - ENERGY STAR: [Televisions, "What size TV is right for me?"](https://www.energystar.gov/products/televisions) (undated; US): distance ÷ 2 for UHD, 15-degree height advice
 - Which?: [What size TV should I buy?](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/what-size-tv-should-i-buy-aXiiB3e0zZcW) (Martin Pratt, 17 November 2026; UK): distances by size, HD basis, central stand
 - Which?: [Why you're probably sat the wrong distance from your TV](https://www.which.co.uk/news/article/why-youre-probably-sat-the-wrong-distance-from-your-tv-aF8ts0A1HPLK) (Martin Pratt, 28 October 2025; UK): how to measure, 4K from too far, viewing angle
-- Which?, average TV dimensions, all dated 21 December 2026: [40 and 43-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-40-and-43-inch-tvs-aPV3j5T3zl9g), [48 to 50-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-49-to-55-inch-tvs), [55-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-55-inch-tvs-aUV2B2n9y9Cf), [60 and 65-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-60-and-65-inch-tvs-aGdPB3C2ApXg)
+- Which?, average TV dimensions, all dated 21 December 2026: [40 and 43-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-40-and-43-inch-tvs-aPV3j5T3zl9g) (also the advice on HD against 4K sets), [48 to 50-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-49-to-55-inch-tvs), [55-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-55-inch-tvs-aUV2B2n9y9Cf), [60 and 65-inch](https://www.which.co.uk/reviews/televisions/article/what-size-tv-should-i-buy/top-5-best-60-and-65-inch-tvs-aGdPB3C2ApXg) (also the 14-foot advice)
 - Which?: [How to wall mount your TV](https://www.which.co.uk/reviews/televisions/article/how-to-wall-mount-your-tv-ayG286D3R0cd) (10 August 2026; UK): mount rating, VESA, studs
 - Health Canada: [Furniture, appliance and television tip-overs](https://www.canada.ca/en/health-canada/services/household-products/furniture-appliance-television-tip-overs.html) (24 January 2025): securing a TV
 - Wikipedia: [Optimum HDTV viewing distance](https://en.wikipedia.org/wiki/Optimum_HDTV_viewing_distance): 30-degree figure, THX range, distances in picture heights for 720p, 1080p and 4K, which it credits to the ITU-R
