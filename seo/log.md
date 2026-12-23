@@ -73,3 +73,9 @@
 - Sources opened with WebFetch on 2026-12-22 (default User-Agent): Which? (2022, 2024, 2026), Fraunhofer USA deck on energy.gov (2022), NRDC deck on energystar.gov (2015), DOE FEMP, ENERGY STAR pages and PDFs, Wikipedia (April 2020 price table). Canadian utilities, NRCan and CER not reachable; laws-lois 403; no claim relies on them.
 - Images: Pexels 4009398 (licence page read) + original chart (content/guides/diagrams/standby-compared.svg). Sitemap and llms.txt entries added; reverse links from smart-tv-vs-streaming-stick (#cost) and streaming-data-usage (#use-less). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
+
+## 2026-12-23
+- Drafted guide "What Size TV Do I Need? Viewing Distance Chart in Feet" (/guides/what-size-tv/), SimoLife ORDER-20261223. Brief: seo/briefs/what-size-tv.md.
+- Sources opened with WebFetch on 2026-12-23 (default User-Agent): ENERGY STAR, Which? (seven pages), Health Canada, Wikipedia (two pages).
+- Sitemap and llms.txt entries added; reverse links from tv-not-showing-4k (#chain) and smart-tv-vs-streaming-stick (#cost). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
+- Regression suite: 1670/1670 passed. Status: branch pushed, NOT merged; awaiting SimoLife's independent review.

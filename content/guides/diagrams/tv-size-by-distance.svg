@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="60.0" y="62.0" font-size="33" font-weight="700" fill="#f1f5f9" text-anchor="start">TV size by viewing distance: where to shop</text>
+<text x="60.0" y="98.0" font-size="18" font-weight="400" fill="#9ca3af" text-anchor="start">Screen size in inches (diagonal), from your eyes to the screen in feet</text>
+<line x1="110" x2="910" y1="504.0" y2="504.0" stroke="#243041" stroke-width="1"/>
+<text x="98.0" y="510.0" font-size="17" font-weight="700" fill="#cbd5e1" text-anchor="end">32"</text>
+<line x1="110" x2="910" y1="452.7" y2="452.7" stroke="#243041" stroke-width="1"/>
+<text x="98.0" y="458.7" font-size="17" font-weight="700" fill="#cbd5e1" text-anchor="end">43"</text>
+<line x1="110" x2="910" y1="396.7" y2="396.7" stroke="#243041" stroke-width="1"/>
+<text x="98.0" y="402.7" font-size="17" font-weight="700" fill="#cbd5e1" text-anchor="end">55"</text>
+<line x1="110" x2="910" y1="350.0" y2="350.0" stroke="#243041" stroke-width="1"/>
+<text x="98.0" y="356.0" font-size="17" font-weight="700" fill="#cbd5e1" text-anchor="end">65"</text>
+<line x1="110" x2="910" y1="303.3" y2="303.3" stroke="#243041" stroke-width="1"/>
+<text x="98.0" y="309.3" font-size="17" font-weight="700" fill="#cbd5e1" text-anchor="end">75"</text>
+<line x1="110" x2="910" y1="256.7" y2="256.7" stroke="#243041" stroke-width="1"/>
+<text x="98.0" y="262.7" font-size="17" font-weight="700" fill="#cbd5e1" text-anchor="end">85"</text>
+<polygon points="110.0,513.3 910.0,261.3 910.0,163.3 110.0,478.3" fill="#22d3ee" fill-opacity="0.32"/>
+<line x1="110.0" y1="513.3" x2="910.0" y2="261.3" stroke="#22d3ee" stroke-width="4" />
+<line x1="110.0" y1="478.3" x2="910.0" y2="163.3" stroke="#22d3ee" stroke-width="4" />
+<line x1="110.0" y1="536.7" x2="910.0" y2="326.7" stroke="#fbbf24" stroke-width="4" stroke-dasharray="10 7"/>
+<line x1="110.0" y1="420.0" x2="598.9" y2="163.3" stroke="#f87171" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="110.0" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">5 ft</text>
+<text x="198.9" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">6 ft</text>
+<text x="287.8" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">7 ft</text>
+<text x="376.7" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">8 ft</text>
+<text x="465.6" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">9 ft</text>
+<text x="554.4" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">10 ft</text>
+<text x="643.3" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">11 ft</text>
+<text x="732.2" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">12 ft</text>
+<text x="821.1" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">13 ft</text>
+<text x="910.0" y="592.0" font-size="18" font-weight="400" fill="#cbd5e1" text-anchor="middle">14 ft</text>
+<text x="925.0" y="169.3" font-size="18" font-weight="700" fill="#67e8f9" text-anchor="start">Distance ÷ 1.6</text>
+<text x="925.0" y="190.3" font-size="15" font-weight="400" fill="#9ca3af" text-anchor="start">about 30° wide, film feel</text>
+<text x="925.0" y="263.3" font-size="18" font-weight="700" fill="#67e8f9" text-anchor="start">Distance ÷ 2</text>
+<text x="925.0" y="284.3" font-size="15" font-weight="400" fill="#9ca3af" text-anchor="start">ENERGY STAR rule</text>
+<text x="925.0" y="340.7" font-size="18" font-weight="700" fill="#fbbf24" text-anchor="start">Distance ÷ 2.4</text>
+<text x="925.0" y="361.7" font-size="15" font-weight="400" fill="#9ca3af" text-anchor="start">close to the Which? chart</text>
+<text x="500.0" y="161.3" font-size="18" font-weight="700" fill="#f87171" text-anchor="end">Distance ÷ 1.2</text>
+<text x="500.0" y="182.3" font-size="15" font-weight="400" fill="#9ca3af" text-anchor="end">about 40° wide, the THX minimum distance</text>
+<text x="607.8" y="328.0" font-size="19" font-weight="700" fill="#f1f5f9" text-anchor="middle">Our range</text>
+<text x="60.0" y="645.0" font-size="15" font-weight="400" fill="#9ca3af" text-anchor="start">Calculated for 16:9 screens from the ENERGY STAR, Which? and THX guidance listed in the sources.</text>
+</svg>

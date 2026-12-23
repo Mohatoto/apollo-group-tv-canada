@@ -40,7 +40,7 @@ A 4K picture passes through six links, and every one of them has to support it. 
 | Soundbar or receiver | HDCP 2.2 and 4K pass-through on the input you use | Amazon, Roku |
 | TV HDMI input | A port with HDCP 2.2, and the TV's 4K or enhanced setting turned on for that port | Sony, Samsung, LG, Apple |
 
-The TV itself must be 4K, of course. Sony's rule of thumb: a TV with a resolution specification of 3,840 x 2,160 or higher can show 4K. A 4K streaming stick cannot add resolution to a 1080p TV; our guide on [smart TVs and streaming sticks](/guides/smart-tv-vs-streaming-stick/) covers that choice.
+The TV itself must be 4K, of course. Sony's rule of thumb: a TV with a resolution specification of 3,840 x 2,160 or higher can show 4K. A 4K streaming stick cannot add resolution to a 1080p TV; our guide on [smart TVs and streaming sticks](/guides/smart-tv-vs-streaming-stick/) covers that choice. If 4K is playing but looks no sharper than HD, you may simply be sitting too far back; see [what size TV suits your viewing distance](/guides/what-size-tv/#4k).
 
 <h2 id="equipment-or-video">Is it your equipment or the video?</h2>
 

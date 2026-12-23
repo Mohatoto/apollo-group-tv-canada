@@ -19,4 +19,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [ ] 2026-12-22 How Much Electricity Does a TV Use? Cost by Screen Size (/guides/tv-electricity-use/). SimoLife ORDER-20261222, drafted on branch simolife/order-20261222-tv-electricity-use, awaiting independent review. No existing guide covers electricity. Brief: seo/briefs/tv-electricity-use.md.
 
+- [ ] 2026-12-23 What Size TV Do I Need? Viewing Distance Chart in Feet (/guides/what-size-tv/). SimoLife ORDER-20261223, drafted on branch simolife/order-20261223-what-size-tv, awaiting independent review. No existing guide covers TV size or viewing distance. Brief: seo/briefs/what-size-tv.md.
+
 ## Candidates (check that no page already serves them before writing)

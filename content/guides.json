@@ -98,5 +98,10 @@
   "slug": "tv-electricity-use",
   "title": "How Much Electricity Does a TV Use? Cost by Screen Size",
   "desc": "A 4K TV averages about 86 to 131 kWh a year at four hours a day. See the cost by screen size, what standby adds and which settings save power."
+ },
+ {
+  "slug": "what-size-tv",
+  "title": "What Size TV Do I Need? Viewing Distance Chart in Feet",
+  "desc": "Measure from your eyes to the screen in inches and divide by 2, or by 1.6 for a film feel. See the chart from 5 to 13 feet, the fit check and 4K limits."
  }
 ]
