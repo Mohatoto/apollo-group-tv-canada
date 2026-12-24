@@ -7,7 +7,7 @@ image: guides/tv-cold-garage-cottage/cottage-tv-fireplace.jpg
 imageWidth: 1200
 imageHeight: 675
 publishedAt: 2026-12-24T16:57:53Z
-modifiedAt: 2026-12-24T19:06:52Z
+modifiedAt: 2026-12-24T19:44:38Z
 imageAlt: TV mounted above a lit fireplace in a white-walled living room with a wood-plank ceiling
 image4x3: guides/tv-cold-garage-cottage/cottage-tv-fireplace-4x3.jpg 1200 900
 image1x1: guides/tv-cold-garage-cottage/cottage-tv-fireplace-1x1.jpg 1200 1200
@@ -42,7 +42,7 @@ Below -15 °C or -20 °C for storage, and below 0 to 10 °C for watching, depend
 
 \* Read in search-engine extracts, because we could not open the page itself.
 
-Treat this as a guide to what is typical, not as the limit for your set. The 2023 LG manual is the Latin American edition, the Samsung page is from its Latin American site, and the Philips page is shared by several products, among them the 55PFL5901/F7 and 43PFL6621/F7 TVs. **Your own manual decides.** Look for "Environment condition", "Storage temperature" or "Specifications" near the back.
+Treat this as a guide to what is typical, not as the limit for your set. The 2023 LG manual is the Latin American edition, the Samsung page is from its Latin American site, and the Philips page is shared by several products, among them the 55PFL5901/F7 TV. **Your own manual decides.** Look for "Environment condition", "Storage temperature" or "Specifications" near the back.
 
 None of these sources says what breaks below the limit, or how fast. A TV may well survive a colder night. You would simply be outside the range its maker publishes.
 
