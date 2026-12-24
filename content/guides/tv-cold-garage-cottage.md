@@ -6,7 +6,7 @@ updated: 2026-12-24
 image: guides/tv-cold-garage-cottage/cottage-tv-fireplace.jpg
 imageWidth: 1200
 imageHeight: 675
-publishedAt: 2026-12-24T16:31:58Z
+publishedAt: 2026-12-24T16:57:53Z
 imageAlt: TV mounted above a lit fireplace in a white-walled living room with a wood-plank ceiling
 image4x3: guides/tv-cold-garage-cottage/cottage-tv-fireplace-4x3.jpg 1200 900
 image1x1: guides/tv-cold-garage-cottage/cottage-tv-fireplace-1x1.jpg 1200 1200
@@ -65,7 +65,7 @@ Compare the coldest night of the month, not the average one. A TV left all winte
 
 <figure><img src="/guides/tv-cold-garage-cottage/january-cold-tv-limits.webp" width="1200" height="675" alt="Bar chart of the average coldest January temperature in ten Canadian cities: Kelowna -17.9, Toronto -19.9, Montréal -25.3, Ottawa -26.8, Calgary -27.9, Edmonton -29.2, Québec City -29.3, Sudbury -30.4, Winnipeg -34.9 and Saskatoon -36.6 °C. Dashed lines mark the Philips storage limit at -15 °C and the LG, Sony and Samsung limit at -20 °C" loading="lazy" decoding="async"><figcaption>Eight of these ten cities pass -20 °C in an average January. Original chart by Apollo Group TV Canada, from the weather figures listed under Sources.</figcaption></figure>
 
-These are mostly 1991 to 2020 figures from Environment and Climate Change Canada, as published on Wikipedia. The coldest-night column is the average of each January's lowest reading.
+All figures are as published on Wikipedia. The average-night column uses Environment and Climate Change Canada's 1991 to 2020 normals. The coldest-night column is the average of each January's lowest reading. Wikipedia credits it to weatherstats.ca without stating the years covered, except for Kelowna, where it appears to come from the 1981 to 2010 normals.
 
 **They are outdoor temperatures.** A closed garage or cottage may be warmer than the air outside, and one attached to a heated house warmer still. By how much depends on the building, so measure it.
 
@@ -137,7 +137,7 @@ If the TV is going home, LG says to remove all the cables first, and that larger
 2. Heat the room, and leave the TV unplugged.
 3. Hold off on steam: cook with a lid or a fan on, and dry wet clothes in another room.
 4. Wait overnight if the TV was below freezing. For a TV that was only cool, wait at least a few hours.
-5. Check the screen, vents and sockets. If anything is damp, wait longer.
+5. Check the screen, vents and sockets. If anything is damp, wait longer. If water got inside, do not plug it in; contact the maker.
 6. Plug it in and switch it on.
 
 If you brought the TV in from the car, the same rule applies. This includes a new TV delivered on a freezing day.
@@ -185,7 +185,7 @@ Not by LG's published limits. Its 2023 OLED manual and its 2015 LED manual give 
 
 ### Should I plug the TV in to keep it warm?
 
-No, not a normal indoor TV. LG says to unplug it when it is unused for a long time. Standby [uses very little power](/guides/tv-electricity-use/), so it would not give much heat either. Samsung's Terrace outdoor TV is an exception, with its own instructions.
+No, not a normal indoor TV. LG says to unplug it when it is unused for a long time. Standby [usually uses very little power](/guides/tv-electricity-use/), so it would not give much heat either. Samsung's Terrace outdoor TV is an exception, with its own instructions.
 
 ## Sources
 

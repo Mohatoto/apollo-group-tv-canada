@@ -87,3 +87,4 @@
 - Sources opened 2026-12-24 (default User-Agent): LG manuals (2023, 2015), Samsung (four pages), Health Canada, Wikipedia (climate tables, dew point, LCD). Sony and Philips read in search extracts only.
 - Sitemap and llms.txt entries added; links in from streaming-while-travelling (#before) and smart-tv-vs-streaming-stick (FAQ). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
+- Review round 1 (94/100, no veto): chart footer and paragraph now state the averaging periods; two safety and standby wordings adjusted.

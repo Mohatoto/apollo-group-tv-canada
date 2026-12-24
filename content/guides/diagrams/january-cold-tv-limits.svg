@@ -16,5 +16,5 @@
 <text x="50" y="585" font-size="22" fill="#f1f5f9">Saskatoon</text><rect x="360" y="561" width="695.4" height="32" rx="4" fill="#64748b"/><text x="1065.4" y="585" font-size="22" font-weight="700" fill="#f1f5f9">−36.6</text>
 <line x1="645" y1="146" x2="645" y2="608" stroke="#fbbf24" stroke-width="3" stroke-dasharray="8 6"/>
 <line x1="740" y1="146" x2="740" y2="608" stroke="#f87171" stroke-width="3" stroke-dasharray="8 6"/>
-<text x="50" y="645" font-size="18" fill="#9ca3af">1991–2020 weather data as published on Wikipedia. An indoor space can be warmer than this.</text>
+<text x="50" y="645" font-size="18" fill="#9ca3af">Weather data as published on Wikipedia; averaging periods vary. An indoor space can be warmer than this.</text>
 </svg>
