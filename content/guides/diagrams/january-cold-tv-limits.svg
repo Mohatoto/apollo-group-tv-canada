@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="50" y="58" font-size="33" font-weight="700" fill="#f1f5f9">The coldest January night against TV storage limits</text>
+<text x="50" y="94" font-size="21" fill="#cbd5e1">Average lowest outdoor temperature of the month, °C</text>
+<line x1="645" y1="146" x2="645" y2="608" stroke="#fbbf24" stroke-width="3" stroke-dasharray="8 6"/><text x="653" y="136" text-anchor="end" font-size="20" font-weight="700" fill="#fbbf24">Philips −15</text>
+<line x1="740" y1="146" x2="740" y2="608" stroke="#f87171" stroke-width="3" stroke-dasharray="8 6"/><text x="732" y="136" text-anchor="start" font-size="20" font-weight="700" fill="#f87171">LG, Sony, Samsung −20</text>
+<text x="50" y="180" font-size="22" fill="#f1f5f9">Kelowna</text><rect x="360" y="156" width="340.1" height="32" rx="4" fill="#22d3ee"/><text x="752" y="180" font-size="22" font-weight="700" fill="#f1f5f9">−17.9</text>
+<text x="50" y="225" font-size="22" fill="#f1f5f9">Toronto (Pearson)</text><rect x="360" y="201" width="378.1" height="32" rx="4" fill="#22d3ee"/><text x="748.1" y="225" font-size="22" font-weight="700" fill="#f1f5f9">−19.9</text>
+<text x="50" y="270" font-size="22" fill="#f1f5f9">Montréal</text><rect x="360" y="246" width="480.7" height="32" rx="4" fill="#64748b"/><text x="850.7" y="270" font-size="22" font-weight="700" fill="#f1f5f9">−25.3</text>
+<text x="50" y="315" font-size="22" fill="#f1f5f9">Ottawa</text><rect x="360" y="291" width="509.2" height="32" rx="4" fill="#64748b"/><text x="879.2" y="315" font-size="22" font-weight="700" fill="#f1f5f9">−26.8</text>
+<text x="50" y="360" font-size="22" fill="#f1f5f9">Calgary</text><rect x="360" y="336" width="530.1" height="32" rx="4" fill="#64748b"/><text x="900.1" y="360" font-size="22" font-weight="700" fill="#f1f5f9">−27.9</text>
+<text x="50" y="405" font-size="22" fill="#f1f5f9">Edmonton</text><rect x="360" y="381" width="554.8" height="32" rx="4" fill="#64748b"/><text x="924.8" y="405" font-size="22" font-weight="700" fill="#f1f5f9">−29.2</text>
+<text x="50" y="450" font-size="22" fill="#f1f5f9">Québec City</text><rect x="360" y="426" width="556.7" height="32" rx="4" fill="#64748b"/><text x="926.7" y="450" font-size="22" font-weight="700" fill="#f1f5f9">−29.3</text>
+<text x="50" y="495" font-size="22" fill="#f1f5f9">Sudbury</text><rect x="360" y="471" width="577.6" height="32" rx="4" fill="#64748b"/><text x="947.6" y="495" font-size="22" font-weight="700" fill="#f1f5f9">−30.4</text>
+<text x="50" y="540" font-size="22" fill="#f1f5f9">Winnipeg</text><rect x="360" y="516" width="663.1" height="32" rx="4" fill="#64748b"/><text x="1033.1" y="540" font-size="22" font-weight="700" fill="#f1f5f9">−34.9</text>
+<text x="50" y="585" font-size="22" fill="#f1f5f9">Saskatoon</text><rect x="360" y="561" width="695.4" height="32" rx="4" fill="#64748b"/><text x="1065.4" y="585" font-size="22" font-weight="700" fill="#f1f5f9">−36.6</text>
+<line x1="645" y1="146" x2="645" y2="608" stroke="#fbbf24" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="740" y1="146" x2="740" y2="608" stroke="#f87171" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="50" y="645" font-size="18" fill="#9ca3af">1991–2020 weather data as published on Wikipedia. An indoor space can be warmer than this.</text>
+</svg>

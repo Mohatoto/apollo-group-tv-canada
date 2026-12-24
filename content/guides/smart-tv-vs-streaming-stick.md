@@ -167,7 +167,7 @@ It depends on the maker. Samsung says TVs released from 2023 get Tizen OS upgrad
 
 ### Is a streaming box better than a stick?
 
-A box usually has more ports, often including Ethernet, which helps a TV far from the router. A stick is smaller, cheaper and easier to take with you. If you can run a network cable, a box with a port, or a TV with its own port, is the steadier choice.
+A box usually has more ports, often including Ethernet, which helps a TV far from the router. A stick is smaller, cheaper and easier to take with you, for example to a cottage where [a TV left all winter may get too cold](/guides/tv-cold-garage-cottage/). If you can run a network cable, a box with a port, or a TV with its own port, is the steadier choice.
 
 ### Can I take a streaming stick with me when I travel?
 

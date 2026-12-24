@@ -37,6 +37,8 @@ Most travel problems are easier to solve at home than in a hotel room. A week be
 6. **Check your phone plan** for its data allowance and travel options, especially if you might use your phone as a hotspot.
 7. **Note the support address:** support@apollogrouptv.ca.
 
+Going to a cottage that has been left unheated? Read [how to warm up a cold TV](/guides/tv-cold-garage-cottage/#warm-up) before you switch it on.
+
 <h2 id="speed">How fast does the connection need to be?</h2>
 
 Apollo Group TV Canada lists 10 Mbps or more for HD and 25 Mbps or more for 4K. On the road, plan for HD: shared networks rarely hold 25 Mbps for long, and a phone or tablet shows little benefit from 4K.

@@ -21,4 +21,6 @@ Created 2026-12-02 (no plan file existed before; the 12 published guides are lis
 
 - [ ] 2026-12-23 What Size TV Do I Need? Viewing Distance Chart in Feet (/guides/what-size-tv/). SimoLife ORDER-20261223, drafted on branch simolife/order-20261223-what-size-tv, awaiting independent review. No existing guide covers TV size or viewing distance. Brief: seo/briefs/what-size-tv.md.
 
+- [ ] 2026-12-24 Can You Leave a TV in a Cold Garage or Cottage in Winter? (/guides/tv-cold-garage-cottage/). SimoLife ORDER-20261224, drafted on branch simolife/order-20261224-tv-cold-garage-cottage, awaiting independent review. No existing guide covers cold storage or condensation. Brief: seo/briefs/tv-cold-garage-cottage.md.
+
 ## Candidates (check that no page already serves them before writing)

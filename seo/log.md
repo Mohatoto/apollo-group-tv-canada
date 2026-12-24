@@ -81,3 +81,9 @@
 - Regression suite: 1670/1670 passed. Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
 - Review round 1 (SimoLife reviewer, 92/100, no veto): 4K advice aligned with the page's own distance table (section, decision table, 10-foot FAQ); half inches rounded down in the size chart; Which? moving advice reworded; sources name the pages for the HD against 4K and 14-foot advice; chart redrawn with larger labels for phones.
 - Audit corrections (owner request 2026-12-23) on tv-electricity-use and what-size-tv: dated Ontario (time-of-use, ultra-low overnight, tiered), Hydro-Québec Rate D and BC Hydro prices replace the April 2020 comparison; cost per screen size and a worked 65-inch Ontario example added; size guide labels its running-cost and 25 Mbps figures as our own estimates and links Which?, Netflix and YouTube. Prices were read in search extracts of the official pages (hosts blocked here). Recheck: Hydro-Québec and BC Hydro on April 1, OEB on November 1. New optional front matter `modifiedAt` in content/build-guides.js.
+
+## 2026-12-24
+- Drafted guide "Can You Leave a TV in a Cold Garage or Cottage in Winter?" (/guides/tv-cold-garage-cottage/), SimoLife ORDER-20261224. Brief: seo/briefs/tv-cold-garage-cottage.md.
+- Sources opened 2026-12-24 (default User-Agent): LG manuals (2023, 2015), Samsung (four pages), Health Canada, Wikipedia (climate tables, dew point, LCD). Sony and Philips read in search extracts only.
+- Sitemap and llms.txt entries added; links in from streaming-while-travelling (#before) and smart-tv-vs-streaming-stick (FAQ). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
+- Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
