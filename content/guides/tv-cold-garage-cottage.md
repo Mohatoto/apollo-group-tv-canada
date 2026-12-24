@@ -7,6 +7,7 @@ image: guides/tv-cold-garage-cottage/cottage-tv-fireplace.jpg
 imageWidth: 1200
 imageHeight: 675
 publishedAt: 2026-12-24T16:57:53Z
+modifiedAt: 2026-12-24T19:06:52Z
 imageAlt: TV mounted above a lit fireplace in a white-walled living room with a wood-plank ceiling
 image4x3: guides/tv-cold-garage-cottage/cottage-tv-fireplace-4x3.jpg 1200 900
 image1x1: guides/tv-cold-garage-cottage/cottage-tv-fireplace-1x1.jpg 1200 1200
@@ -41,7 +42,7 @@ Below -15 °C or -20 °C for storage, and below 0 to 10 °C for watching, depend
 
 \* Read in search-engine extracts, because we could not open the page itself.
 
-Treat this as a guide to what is typical, not as the limit for your set. The 2023 LG manual is the Latin American edition, the Samsung page is from its Latin American site, and the Philips page names one TV, the 55PFL5601/F7. **Your own manual decides.** Look for "Environment condition", "Storage temperature" or "Specifications" near the back.
+Treat this as a guide to what is typical, not as the limit for your set. The 2023 LG manual is the Latin American edition, the Samsung page is from its Latin American site, and the Philips page is shared by several products, among them the 55PFL5901/F7 and 43PFL6621/F7 TVs. **Your own manual decides.** Look for "Environment condition", "Storage temperature" or "Specifications" near the back.
 
 None of these sources says what breaks below the limit, or how fast. A TV may well survive a colder night. You would simply be outside the range its maker publishes.
 
@@ -148,6 +149,8 @@ If you brought the TV in from the car, the same rule applies. This includes a ne
 
 Only if the garage is warm enough for use, which is a stricter test than storage: 0 °C for LG, 5 °C for Philips and 10 °C for Samsung. Heat the space first, then let the TV catch up as described above.
 
+**Heat it safely.** Use an electric heater, or a fuel-burning one [specifically designed for indoor use](https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide/preventing-exposure.html). Never run a vehicle, generator or other engine, or an outdoor fuel-burning heater, in a closed garage. They give off carbon monoxide, which has no smell or colour and [can kill](https://www.cdc.gov/carbon-monoxide/about/index.html). Opening the garage door does not make a running engine safe.
+
 Some odd behaviour in the cold is expected:
 
 - **A small flicker at switch-on.** LG says this can happen when the product feels cold to the touch, and that nothing is wrong.
@@ -197,5 +200,6 @@ Checked on 2026-12-24. We opened every page below except those marked as search 
 - Samsung Canada: [The Terrace, 2020, 55-inch](https://www.samsung.com/ca/business/lifestyle-tvs/the-terrace/lst7t-the-terrace-outdoor-tv--2020-qn55lst7tafxzc/): -31 °C range and its condition. Samsung Australia: [Cold Weather Mode](https://www.samsung.com/au/support/tv-audio-video/use-cold-weather-mode-with-the-terrace/) (22 May 2024): motion blur below 10 °C
 - Sony: [Recommended storage temperature for a television](https://www.sony.com/electronics/support/articles/00028509) and Philips: [Operating and storage levels](https://www.philips.ca/c-f/XC000008990/what-are-the-recommended-operating-and-storage-humidity-and-temperature-levels-for-my-philips-product): both read in search-engine extracts only
 - Wikipedia climate tables, crediting Environment and Climate Change Canada, with weatherstats.ca for most coldest-night averages: [Kelowna](https://en.wikipedia.org/wiki/Kelowna), [Toronto Pearson](https://en.wikipedia.org/wiki/Climate_of_Toronto), [Halifax](https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia), [Montréal](https://en.wikipedia.org/wiki/Montreal), [Calgary](https://en.wikipedia.org/wiki/Calgary), [Ottawa](https://en.wikipedia.org/wiki/Ottawa), [Edmonton](https://en.wikipedia.org/wiki/Edmonton), [Québec City](https://en.wikipedia.org/wiki/Quebec_City), [Sudbury](https://en.wikipedia.org/wiki/Greater_Sudbury), [Saskatoon](https://en.wikipedia.org/wiki/Saskatoon), [Winnipeg](https://en.wikipedia.org/wiki/Winnipeg), [Muskoka Airport](https://en.wikipedia.org/wiki/Bracebridge,_Ontario)
-- Health Canada: [Addressing moisture and mould in your home](https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html) (January 2023): 30 to 50% humidity
+- Health Canada: [Addressing moisture and mould in your home](https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html) (January 2023): 30 to 50% humidity. [Carbon monoxide: Preventing exposure](https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide/preventing-exposure.html) (November 2024): heaters, vehicles and engines in garages
+- US Centers for Disease Control and Prevention: [Carbon Monoxide Poisoning Basics](https://www.cdc.gov/carbon-monoxide/about/index.html) (October 2026)
 - Wikipedia: [Dew point](https://en.wikipedia.org/wiki/Dew_point) (formula) and [Liquid-crystal display](https://en.wikipedia.org/wiki/Liquid-crystal_display) (low temperatures)
