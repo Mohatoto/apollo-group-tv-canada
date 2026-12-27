@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="40" y="52" font-size="34" font-weight="700" fill="#f1f5f9">How high is too high from 9 feet away?</text>
+<line x1="40" y1="610" x2="1160" y2="610" stroke="#94a3b8" stroke-width="4"/>
+<line x1="1010" y1="78" x2="1010" y2="610" stroke="#94a3b8" stroke-width="4"/>
+<polygon points="340.4,349.59999999999997 1010,349.59999999999997 1010,170.2" fill="#22d3ee" fill-opacity="0.18"/>
+<line x1="340.4" y1="349.59999999999997" x2="1010" y2="349.59999999999997" stroke="#22d3ee" stroke-width="4"/>
+<line x1="340.4" y1="349.59999999999997" x2="1010" y2="170.2" stroke="#fbbf24" stroke-width="4" stroke-dasharray="14 9"/>
+<rect x="996" y="265.9" width="14" height="167.4" fill="#4ade80"/>
+<rect x="996" y="76.8" width="14" height="167.4" fill="#f87171"/>
+<circle cx="340.4" cy="349.59999999999997" r="13" fill="#f1f5f9"/>
+<text x="325.4" y="397.59999999999997" font-size="25" fill="#e2e8f0">Eyes: 42 in</text>
+<text x="560" y="387.59999999999997" font-size="25" fill="#22d3ee">Level with your eyes</text>
+<text x="420" y="210" font-size="25" fill="#fbbf24">15-degree line</text>
+<text x="1022" y="156" font-size="21" font-weight="700" fill="#f87171">Over a mantel</text><text x="1022" y="184" font-size="20" fill="#f87171">centre 72.5 in</text>
+<text x="1022" y="346" font-size="21" font-weight="700" fill="#4ade80">Best height</text><text x="1022" y="374" font-size="20" fill="#4ade80">centre 42 in</text>
+<text x="1022" y="226" font-size="20" fill="#fbbf24">limit: 71 in</text>
+<text x="560" y="652" font-size="24" fill="#cbd5e1">9 feet from eyes to wall. Both TVs are 55 inches.</text>
+</svg>

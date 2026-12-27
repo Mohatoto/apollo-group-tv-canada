@@ -88,3 +88,9 @@
 - Sitemap and llms.txt entries added; links in from streaming-while-travelling (#before) and smart-tv-vs-streaming-stick (FAQ). Built with GUIDES_DATE=2026-11-23 so older guides keep their dates.
 - Status: branch pushed, NOT merged; awaiting SimoLife's independent review.
 - Review round 1 (94/100, no veto): chart footer and paragraph now state the averaging periods; two safety and standby wordings adjusted.
+
+## 2026-12-27
+- New guide "How High to Mount a TV: Height Chart in Inches and cm" (/guides/how-high-to-mount-tv/), ORDER-20261227-1. The body is the reviewed text, unchanged; sources are listed on the page (opened 2026-12-27).
+- Images: one Unsplash photo (Dario, Unsplash License) as hero and as 16:9, 4:3 and 1:1 share crops; one original diagram (content/guides/diagrams/tv-height-limit.svg).
+- Built with GUIDES_DATE=2026-11-23 and marked 18.4.4 so older guides keep their dates and markup. On existing pages only the generated "More guides" lists and the guides index changed.
+- Status: local branch claude/article-20261227, not pushed; awaiting the owner's approval of the text.
