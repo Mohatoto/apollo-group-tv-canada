@@ -13,6 +13,9 @@ const ROUTES = ['/', '/about-us/', '/faq/', '/contact/', '/privacy-policy/', '/r
 const NOINDEX = new Set(['/thank-you/']);
 // Statements that must not come back unless they become true (see commit history).
 const FORBIDDEN = [/credit card/i, /verified checkout/i, /256-bit/i, /bank-level/i, /\bofficial\b/i];
+// Owner decision 2026-12-31: this guide may say "official advice" once (Which? on the TV makers' advice). Any other use of the word still fails, here and on every other page.
+const OFFICIAL_ADVICE_PAGE = '/guides/how-to-clean-tv-screen/';
+const makesClaim = (f, route, text) => f.test(route === OFFICIAL_ADVICE_PAGE && f.source === '\\bofficial\\b' ? text.replace(/\bofficial advice\b/, ' ') : text);
 const MIME = { '.woff2': 'font/woff2',  '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.xml': 'application/xml', '.txt': 'text/plain', '.json': 'application/json' };
 
 function serve() {
@@ -79,9 +82,9 @@ function check(name, ok, detail = '') { results.push({ name, ok }); if (!ok) fai
     try { types = JSON.parse(blocks[0])['@graph'].map(n => n['@type']); } catch (e) { ldOk = false; }
     check(`${r} JSON-LD parses and has Organization + WebSite`, ldOk && types.includes('Organization') && types.includes('WebSite'), types.join(','));
     if (!NOINDEX.has(r)) check(`${r} main heading is in the HTML without JavaScript`, /<h1[\s>]/.test(text.split('<div id="root">')[1] || text.split('<body>')[1] || ''));
-    for (const f of FORBIDDEN) check(`${r} raw HTML has no "${f.source}" claim`, !f.test(text.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')));
+    for (const f of FORBIDDEN) check(`${r} raw HTML has no "${f.source}" claim`, !makesClaim(f, r, text.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')));
   }
-  for (const gdr of GUIDES.slice(1)) { const x = await get(base + gdr); const types = (() => { try { return JSON.parse(x.text.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'].map(n => n['@type']); } catch (e) { return []; } })(); check(`${gdr} has Article, FAQPage and BreadcrumbList data`, ['Article', 'FAQPage', 'BreadcrumbList'].every(k => types.includes(k)), types.join(',')); check(`${gdr} loads no JavaScript bundle`, !/<script[^>]+src=/.test(x.text)); }
+  for (const gdr of GUIDES.slice(1)) { const x = await get(base + gdr); const types = (() => { try { return JSON.parse(x.text.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'].map(n => n['@type']); } catch (e) { return []; } })(); const hasFaq = /<h[1-6][^>]*>(?:(?!<\/h[1-6]>)[\s\S])*?(?:frequently asked|\bfaqs?\b)/i.test(x.text); /* owner decision 2026-12-31: FAQPage is required only when the guide has a FAQ section */ check(`${gdr} has Article${hasFaq ? ', FAQPage' : ''} and BreadcrumbList data`, ['Article', 'BreadcrumbList'].concat(hasFaq ? ['FAQPage'] : []).every(k => types.includes(k)), types.join(',')); check(`${gdr} loads no JavaScript bundle`, !/<script[^>]+src=/.test(x.text)); }
   check('all titles are unique', titles.size === ROUTES.length, String(titles.size));
   check('all descriptions are unique', descs.size === ROUTES.length, String(descs.size));
 
@@ -115,7 +118,7 @@ function check(name, ok, detail = '') { results.push({ name, ok }); if (!ok) fai
       check(`${tag} no horizontal overflow`, d.overflow <= 1, d.overflow + 'px');
       check(`${tag} buttons and links have accessible names`, d.unnamed === 0, String(d.unnamed));
       if (!NOINDEX.has(r)) check(`${tag} exactly one H1`, d.h1 === 1, String(d.h1));
-      for (const f of FORBIDDEN) check(`${tag} no "${f.source}" claim in visible text`, !f.test(d.text));
+      for (const f of FORBIDDEN) check(`${tag} no "${f.source}" claim in visible text`, !makesClaim(f, r, d.text));
       if (vname === 'desktop') for (const h of d.links.filter(h => h.startsWith('/') )) { const x = await get(base + h.split('#')[0]); check(`${r} internal link works: ${h}`, x.status === 200, String(x.status)); }
       if (r === '/') {
         check(`${tag} payment section states the real method`, /How Payment Works/.test(d.text) && /Interac e-Transfer/.test(d.text));
